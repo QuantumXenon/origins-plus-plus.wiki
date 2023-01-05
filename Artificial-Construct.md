@@ -12,4 +12,4 @@ _Constructs are a combination of simple redstone components and complicated mach
 * Internal Compartment: You can store items in a chest-like compartment. These items do not drop on death.
 
 ***
-_This Origin was made by DOgDemO#3383_
+_This origin was made by DOgDemO#3383_
