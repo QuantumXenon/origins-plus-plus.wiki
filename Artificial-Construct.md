@@ -1,6 +1,7 @@
 Impact: ◉◉◉
 
 _Constructs are a combination of simple redstone components and complicated machinery to make a functional living being._
+
 **Powers:**
 * Artificial Consciousness: You are a battery powered machine. This battery slowly runs our over time. As the battery decreases, you will start to move slower until you cannot move at all. You can refill this battery by placing coal in your offhand.
 * Built-In Dispenser: You can shoot arrows from your offhand.
