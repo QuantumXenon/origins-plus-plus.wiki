@@ -2,7 +2,7 @@
 
 Welcome to the Origins++ wiki!
 
-Use the sidebar to browse the origins and their powers.
+Use the sidebar to browse the origins and view their powers.
 
 ***
 
