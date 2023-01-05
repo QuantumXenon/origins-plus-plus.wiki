@@ -9,3 +9,6 @@ These machines were built by a race long lost to time. Some were kept in a capsu
 * Deathless: You do not die, but you will power down when too low on steam. (You will die after 5 minutes of being powered down)
 * Unnatural: You don't need to eat. You can't regen naturally either.
 * Strong Elemental Attacks: Be warned! This uses a lot of steam!
+
+***
+_This origin was made by Sealey#0001_
