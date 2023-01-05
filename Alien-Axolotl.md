@@ -16,3 +16,6 @@ _You are an alien that prays to the Golden Space Gods and has crash-landed onto 
 * Poison Gills: Applies the poison effect on your opponent for a short period of time after hitting them.
 * Runaway: Natural slight speed boost.
 * Traitor: You take increased damage from weapons enchanted with Bane Of Arthropods.
+
+***
+_This origin was made by Overgrown#5799_
