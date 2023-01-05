@@ -2,7 +2,7 @@ Impact: ◉◉◉
 
 _You are an alien that prays to the Golden Space Gods and has crash-landed onto this planet._
 
-## **Powers**
+**Powers**
 * Adapted Oceaner: You can naturally breathe underwater.
 * A Reminder: Touching a Kelp Plant gives you Regeneration, Blindness and Slowness II.
 * Comfort: You can't sleep above Y = 63!
