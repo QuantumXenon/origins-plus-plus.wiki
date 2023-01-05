@@ -1,2 +1,2 @@
 - [[Home]]
-  - [Alien Axolotl]([https://github.com/<QuantumXenon>/origins-plus-plus](https://github.com/QuantumXenon/origins-plus-plus/wiki/Alien-Axolotl)
+  - [Alien Axolotl](https://github.com/QuantumXenon/origins-plus-plus/wiki/Alien-Axolotl)
