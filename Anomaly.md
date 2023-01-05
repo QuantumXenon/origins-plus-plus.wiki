@@ -1,7 +1,8 @@
 Impact: ◉◉◉
 
 _Once an ancient star, now unstable energy._
-### Powers
+
+**Powers:**
 * Eternity: Time for you to learn what it takes to exist yet not exist simultaneously... (Prevents sleep)
 * Moon's Grace: You belong in the night time! Take a leap, grab a sword and use that moonlight to your advantage!
 * Scorching Sun: The starlight in you greatly weakens you during the day, be careful until nightfall.
