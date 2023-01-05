@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-Once an ancient star, now unstable energy.
+_Once an ancient star, now unstable energy._
 
 * Eternity: Time for you to learn what it takes to exist yet not exist simultaneously... (Prevents sleep)
 * Moon's Grace: You belong in the night time! Take a leap, grab a sword and use that moonlight to your advantage!
