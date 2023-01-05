@@ -8,3 +8,6 @@ _Once an ancient star, now unstable energy._
 * Supernova: Your body is made of pure energy, so you are slightly transparent and you don't seem to have bones?..
 * Time? Space? Who dis?: Anomalies are highly unstable, but you can use this to your advantage; you can teleport where you want to go.
 * Unstable: Due to your unstable state, your body will periodically fade away causing hunger.
+
+***
+_This origin was made by Lucas22YT#1920_
