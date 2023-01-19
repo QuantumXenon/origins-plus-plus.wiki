@@ -4,6 +4,8 @@ Welcome to the Origins++ wiki!
 
 Use the sidebar to browse the origins to view their descriptions and powers.
 
+_Note: The Wiki is in the process of being transferred from [here](https://github.com/kgorins/origins-plus-plus-wiki)._
+
 ***
 
 _Thanks to Leo (aka OctoberPerson) for helping me to make the Wiki!_
