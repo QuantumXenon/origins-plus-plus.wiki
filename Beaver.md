@@ -8,4 +8,8 @@ _Beavers are large, semi-aquatic rodents in the genus 'castor' native to the tem
 * Logger: You gain haste when near logs and stripped logs.
 * Beaver Rage: You get Speed and Regeneration for a short time.
 * Razor Teeth: You deal extra damage due to your sharp teeth
-* Mouth Storage: You can store precious items in your mouth that do not drop ondeath.
+* Mouth Storage: You can store precious items in your mouth that do not drop on death.
+
+***
+
+_This origin was made by Overgrown#5799_
