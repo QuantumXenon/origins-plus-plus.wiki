@@ -1,4 +1,4 @@
-![Logo Banner](https://www.bisecthosting.com/images/CF/Origins_Plus_Plus/BH_NU_HEADER.webp)
+![Logo Banner](https://www.bisecthosting.com/images/CF/Origins_Plus_Plus/BH_NU_HEADER.png)
 
 Welcome to the Origins++ wiki!
 
