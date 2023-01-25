@@ -11,3 +11,7 @@ _This tough-skinned race relies on their strength alone to get by in life._
 * Heavyweight: Your unhealthy appetite has you move slower than usual.
 * Strong: Your base attack damage is much higher than average.
 * Tough: Your thick skin and weight reduces any received knockback or projectile damage.
+
+***
+
+_This origin was made by Dan's Other Clone#8773_
