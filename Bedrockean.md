@@ -24,3 +24,7 @@ _You are bedrock._
 * Deep Down: You spawn in the nether where there is double the amount of bedrock.
 * Strong: Due to you being made out of bedrock, you deal extra damage when using your fist.
 * Bright Sun: The sun is too bright for your cave adapted eyes.
+
+***
+
+_This origin was made by DarkStarEch0#6328_
