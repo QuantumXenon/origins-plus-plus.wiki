@@ -19,3 +19,7 @@ _A binturong is a bear cat of the trees._
 * Snorting Red: Binturongs can snort red dye for some reason
 * Thick Hide: A binturong's thick hide means that they are immune to all types of thorns and spikes
 * Agile Frame: Binturongs are too weak to wear netherite armour
+
+***
+
+_This origin was made by Fintris#6067_
