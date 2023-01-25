@@ -12,4 +12,8 @@ _A better version of the Blazeborn origin!_
 * No Place Like Home: When in the Nether you have Speed II, Strength, and no mobs will attack you.
 * It Sucks Up Here!: You gain Weakness when you are in the Overworld.
 * Particles: Flame particles emit from your body.
-* Flaming Body: Your body is made up of flames, so it can set enemies on fire justby your punches and you have flames around you.
+* Flaming Body: Your body is made up of flames, so it can set enemies on fire just by your punches and you have flames around you.
+
+***
+
+_This origin was made by Overgrown#5799_
