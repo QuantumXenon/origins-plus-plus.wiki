@@ -13,3 +13,7 @@ _Birds are small and very cute. They can also fly and chirp._
 * Small Appetite: As a small birb, you don't have to eat as much.
 * Smaller Body: Small birb has less hearts.
 * Tweet: [Save Toolbar Activator] Birbs love to repeat what other things near them say, and now with that ability, they can find where the sound is coming from to know where things are nearby!
+
+***
+
+_This origin was made by Bogdanasaurus#5637_
