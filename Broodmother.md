@@ -18,3 +18,7 @@ _The mother of the arachnid colonies, the broodmother is an elder being capable 
 * Spider Strength: Your anatomy allows you to be stronger.
 * Newborn Fighters: You can summon cave spiders.
 * Web Shot: Launch a web in the direction you're facing. Deals damage if it lands on the same block as an entity.
+
+***
+
+_This origin was made by Overgrown#5799_
