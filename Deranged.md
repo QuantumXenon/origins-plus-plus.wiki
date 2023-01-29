@@ -15,4 +15,4 @@ _You are an ordinary human, but you come from a rotten and horrible family that 
 * Tranquil: When your derangement bar is lesser than or equal to 25 it will put you in a tranquil state. While tranquil, you are as fit as a fiddle. Being tranquil gives you Speed 2 and, Jump 1 as well.
 
 ***
-_This origin was made by_
+_This origin was made by Stan#9651_
