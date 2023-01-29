@@ -8,7 +8,7 @@ _Dark Inquisitors made with eldritch and draconic magic in order to hunt demons 
 * Pathophagy: You are made to directly absorb material to repair yourself. Hurting something will restore hunger. However, you can't eat normal food as you are a synthetic creature
 * Phase Shift: You teleport after taking damage. (Up to once per minute)
 * Schrödinger's Vitality: Your HP is cut in half under the sun, it is uncertain your biology is living or dead.
-* Unstable: Made to adapt you take in potion effects one level stronger,however, this also applies to negative ones as you seem to be defective
+* Unstable: Made to adapt you take in potion effects one level stronger, however, this also applies to negative ones as you seem to be defective
 * Xenite Implants: Eldritch metal cancels out any G-Forces on your body, making you immune to fall damage.
 
 ***
