@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-A gooey alien species that is often confused with their terrestrial slimy cousins.
+_A gooey alien species that is often confused with their terrestrial slimy cousins._
 
 * Absorbent: Since your body passively absorbs water over time, being in water too long causes you to become slower.
 * Condensing: You're able to condense yourself to a quarter your usual size, but due to your high density (and smaller legs), you become slower.
