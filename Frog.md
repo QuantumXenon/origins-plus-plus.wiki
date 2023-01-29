@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-Your frog character has certain traits deriving from your frog ancestry.
+_Your frog character has certain traits deriving from your frog ancestry._
 
 * Jump: You can jump high.
 * Dehydration: When your exposed to the sun you will dehydrate and die.
