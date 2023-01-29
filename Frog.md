@@ -8,4 +8,4 @@ _Your frog character has certain traits deriving from your frog ancestry._
 * Powerful Toxin: Your skin produces a toxin that you can use to poison others.
 
 ***
-_This origin was made by_
+_This origin was made by GoofySullivan#9434_
