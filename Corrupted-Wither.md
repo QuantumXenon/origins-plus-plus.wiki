@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-You were experimented on by scientists and were exposed to dragons breath. You killed the scientists, but not before the experiment was complete...
+_You were experimented on by scientists and were exposed to dragons breath. You killed the scientists, but not before the experiment was complete..._
 
 * Hungry: Even thought you are a skeleton you still somehow need food and need it often...
 * Skirmish: You warp to another dimension becoming invulnerable to any kind of damage and become invisible, when enter/exiting the dimension you emit a sound.
