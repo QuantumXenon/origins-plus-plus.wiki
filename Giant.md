@@ -20,4 +20,4 @@ _The giants are an ancient race, becoming quite a rare sight in modern times. Th
 * Heavy: You fall 50% faster than normal, can't float in water, and can't ride any animals or vehicles
 
 ***
-_This origin was made by_
+_This origin was made by miniturebob#2679_
