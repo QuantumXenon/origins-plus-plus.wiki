@@ -19,4 +19,4 @@ _You are a necromancer with control over everything belonging in the afterlife._
 * Power Siphon: When at least 2 minions are nearby, they will sacrifice themselves to protect you from a fatal hit, dying to do so.
 
 ***
-_This origin was made by_
+_This origin was made by somnia ✦#3934_
