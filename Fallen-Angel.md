@@ -16,4 +16,4 @@ _After spending an eternity in hell, you finally escaped and are craving some re
 * Deadly Expulsion: You can launch extremely far due to your forced conditioning in Hell, forming a withering dust cloud as you launch.
 
 ***
-_This origin was made by_
+_This origin was made by 🎷Snail🎷#6132_
