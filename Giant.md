@@ -18,3 +18,6 @@ _The giants are an ancient race, becoming quite a rare sight in modern times. Th
 * Gargantuan Strength: You deal 33% more melee damage and 50% more knockback
 * Extremely Sturdy: You take 50% less fall damage, 33% less knockback, and mine 50% faster
 * Heavy: You fall 50% faster than normal, can't float in water, and can't ride any animals or vehicles
+
+***
+_This origin was made by_
