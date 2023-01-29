@@ -14,4 +14,4 @@ _You are one of the nether entities sent to the overworld to cause chaos and dis
 * Different World: In the world you came from, you never earned EXP from killing mobs. You gain coins instead; after you gain enough coins, you can get an emerald.
 
 ***
-_This origin was made by_
+_This origin was made by somnia ✦#3934_
