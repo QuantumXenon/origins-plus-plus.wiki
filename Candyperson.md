@@ -11,3 +11,6 @@ _A sugar-like entity that has a serious problem with sweet food!_
 * Sweet Kit: You start with some sugar related items
 * Sugar Recipe: Craft 9 sugar with 9 sweet berries in a crafting table
 * Sugar Eating: When you have sugar in your offhand, you eat it and get sugar effects
+
+***
+_This origin was made by_
