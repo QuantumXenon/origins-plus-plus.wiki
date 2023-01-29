@@ -11,4 +11,4 @@ _Mystery... puzzles... trickery... You make people live in fear of themselves an
 * Staring Contest: Staring at an entity for a long enough time will kill it. When you begin looking at it, it'll gain slowness & weakness. Later on, your stare will inflict blindness and nausea.
 
 ***
-_This origin was made by_
+_This origin was made by somnia ✦#3934_
