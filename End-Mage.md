@@ -12,4 +12,4 @@ _An ancient mage who studied the creatures of the end and tried to become one._
 * End Telekinesis: You can use telekinesis to attack your enemies.
 
 ***
-_This origin was made by_
+_This origin was made by Amaranth_Red#1669_
