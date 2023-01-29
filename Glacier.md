@@ -21,3 +21,6 @@ _A mystical creature born out of snow and ice. You were created out of the cold 
 * Snowflakes: Your body emits snowflakes.
 * Snowy Sprinter: When on snow and ice, you are able to run extremely fast.
 * Snow Damper: Falling on snow prevents you from taking fall damage.
+
+***
+_This origin was made by_
