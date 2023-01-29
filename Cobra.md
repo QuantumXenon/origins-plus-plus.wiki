@@ -11,4 +11,4 @@ _You are a small cobra, your fangs are full of poison and you are ready to attac
 * Heat Strength: You are naturally stronger because of the heat, you gain strength during the day and in the nether.
 
 ***
-_This origin was made by_
+_This origin was made by Overgrown#5799_
