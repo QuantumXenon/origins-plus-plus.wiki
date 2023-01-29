@@ -14,4 +14,4 @@ _You are the mother of all nature, a goddess of earth with a passion for the flo
 * Thorned Punch: You have thorns all over your body, and the ones on your fists are designed to have a weak poison.
 
 ***
-_This origin was made by_
+_This origin was made by Overgrown#5799_
