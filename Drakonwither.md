@@ -4,3 +4,6 @@ _The child of the wither and the dragon. You are an unnatural anomaly full of po
 
 * Wither Immunity: You are immune to the wither effect thanks to your (part) wither heritage.
 * Wither Skull: You can shoot a wither skull thanks to your wither heritage.
+
+***
+_This origin was made by_
