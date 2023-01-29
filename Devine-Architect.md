@@ -13,3 +13,6 @@ _Long ago before the formation of the Minecraft universe there were groups of ar
 * Phase: You can pass through blocks (but it's too unstable to phase for long).
 * Universal Blast: You can shoot a beam of condensed universal energy.
 * Unnatural Regeneration: Regeneration works differently for your kind.
+
+***
+_This origin was made by_
