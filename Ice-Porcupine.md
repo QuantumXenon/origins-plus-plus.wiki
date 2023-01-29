@@ -11,3 +11,6 @@ _Once a natural creature, you were corrupted by demonic energies, giving you com
 * Spike Throw: Fire several spikes that slow enemies.
 * Small Size: You one block tall but can jump and run faster and higher than most.
 * Vanish: Using your demonic powers, you manipulate your ice to bend light around you, going invisible for a short time.
+
+***
+_This origin was made by_
