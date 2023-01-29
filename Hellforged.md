@@ -9,4 +9,4 @@ _A being, created and forged within the darkest depths of hell. It thrives off o
 * Superheated: Because of your incredibly hot body, your attacks instantly set enemies alight.
 
 ***
-_This origin was made by_
+_This origin was made by that_vibe_dude#1364_
