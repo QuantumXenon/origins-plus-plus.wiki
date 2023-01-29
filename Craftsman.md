@@ -1,6 +1,6 @@
 Impact: ◉
 
-You are the heir of a long lineage of craftsmen and knights, so you are proficient in arts and crafts.
+_You are the heir of a long lineage of craftsmen and knights, so you are proficient in arts and crafts._
 
 * Axe Wielder: Learning from your family, you learned how to use axes more proficiently than others.
 * Crafting On The Road: Due to your specialization in crafting you don't require a crafting table to craft, being able to summon a crafting GUI.
