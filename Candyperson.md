@@ -13,4 +13,4 @@ _A sugar-like entity that has a serious problem with sweet food!_
 * Sugar Eating: When you have sugar in your offhand, you eat it and get sugar effects
 
 ***
-_This origin was made by_
+_This origin was made by Nugget#2961_
