@@ -23,4 +23,4 @@ _A mystical creature born out of snow and ice. You were created out of the cold 
 * Snow Damper: Falling on snow prevents you from taking fall damage.
 
 ***
-_This origin was made by_
+_This origin was made by Overgrown#5799_
