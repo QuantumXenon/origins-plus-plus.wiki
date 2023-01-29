@@ -14,4 +14,4 @@ _You lurk in the shadows, waiting for just the right moment to strike. Luckily f
 * Without a Trace: Your stealth bar refills instantly after scoring a kill.
 
 ***
-_This origin was made by_
+_This origin was made by somnia ✦#3934_
