@@ -10,3 +10,6 @@ _An ancient mage who studied the creatures of the end and tried to become one._
 * Mana Bar: You have a mana bar if you run out of mana you die.
 * Mana Bug: Mana Bugs will teleport to you if your mana is low
 * End Telekinesis: You can use telekinesis to attack your enemies.
+
+***
+_This origin was made by_
