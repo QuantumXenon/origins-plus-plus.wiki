@@ -13,4 +13,4 @@ _A practitioner of dark magic, you are an evil being that hates happiness and al
 * Slow Mage: You have permanent slowness.
 
 ***
-_This origin was made by_
+_This origin was made by Amaranth_Red#1669_
