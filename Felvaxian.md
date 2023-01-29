@@ -9,3 +9,6 @@ _A feline raven that can soar and pounce. A carnivorous hunter and high flyer._
 * Soaring Wings: As your wings have disappeared you can only soar
 * Tiger's Roar: The king of felines empowers you and lets you send out a terrifying roar
 * Unholy Aura: Your raven-like aura makes your skin dark and black
+
+***
+_This origin was made by_
