@@ -11,3 +11,6 @@ _You are a descendant of Cthulhu._
 * Amphibious: Since you have grown use to water, you get slowness on land (when it is not raining).
 * Water Lungs: You are granted with permanent Water Breathing.
 * Water Vision: You have perfect underwater vision.
+
+***
+_This origin was made by_
