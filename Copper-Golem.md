@@ -8,4 +8,4 @@ _Comprised entirely of copper, 'tis a sturdy machine._
 * Iron Fists: You have a small permanent damage boost.
 
 ***
-_This origin was made by_
+_This origin was made by DOgDemO#3383_
