@@ -7,3 +7,6 @@ _Ghosts of players who died in the nether, the only thing these spirits can reme
 * Miserable: Your melee attacks are weaker due to your depressed nature.
 * Nether Phasing: Being a ghost you can phase through blocks, though you can only do this in the nether and you can't phase through obsidian.
 * Tall: You are slightly taller than the average player.
+
+***
+_This origin was made by_
