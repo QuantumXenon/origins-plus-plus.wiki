@@ -10,3 +10,6 @@ _Dark Inquisitors made with eldritch and draconic magic in order to hunt demons 
 * Schrödinger's Vitality: Your HP is cut in half under the sun, it is uncertain your biology is living or dead.
 * Unstable: Made to adapt you take in potion effects one level stronger,however, this also applies to negative ones as you seem to be defective
 * Xenite Implants: Eldritch metal cancels out any G-Forces on your body, making you immune to fall damage.
+
+***
+_This origin was made by _
