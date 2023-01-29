@@ -8,4 +8,4 @@ _You were experimented on by scientists and were exposed to dragons breath. You 
 * Wieldy: You are a wither skeleton and thus deal an extra heart of damage with any type of sword.
 
 ***
-_This origin was made by_
+_This origin was made by Badaxe#2669_
