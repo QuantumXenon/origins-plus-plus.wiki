@@ -11,4 +11,4 @@ _A golem created by the illagers with gold and totems of undying._
 * Sinking Weight: You sink in water. You will also move slower, however you will not drown.
 
 ***
-_This origin was made by_
+_This origin was made by DOgDemO#3383_
