@@ -1,6 +1,6 @@
 Impact: ◉◉
 
-After training for years on end you have overworked yourself to the point of being unstoppable, the only beings that would be able to beat you are the bosses themselves.
+_After training for years on end you have overworked yourself to the point of being unstoppable, the only beings that would be able to beat you are the bosses themselves._
 
 * Curse of the Underworld: As you are a (half) god, you are cursed by the underworld when you are in the nether.
 * Fire Weakness: Fire represents demons (your adversaries), so you take extra fire damage.
