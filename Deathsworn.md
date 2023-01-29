@@ -17,3 +17,6 @@ _You are a necromancer with control over everything belonging in the afterlife._
 * Unleash Potential: Sacrifice your vitality to unleash a special ability of all your minions within 8 blocks. You will receive a book detailing each. Requires your SOUL to be higher than 50%, but doesn't consume SOUL.
 * Demonic Pact: Using the power of 5 SOUL Energy and a petrified heart in your hand, summon its bound mob to serve you. Some mobs have special abilities that can be used at will.
 * Power Siphon: When at least 2 minions are nearby, they will sacrifice themselves to protect you from a fatal hit, dying to do so.
+
+***
+_This origin was made by_
