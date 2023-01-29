@@ -10,4 +10,4 @@ _Your character has many abilities that will help with exploration._
 * The Sword of Evil's Bane: You wield a magic sword forged to destroy evil
 
 ***
-_This origin was made by_
+_This origin was made by GoofySullivan#9434_
