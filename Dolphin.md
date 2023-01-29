@@ -1,6 +1,6 @@
 Impact: ◉◉
 
-Dolphins are aquatic creatures that likes to jump out of the water, and are most likely found in the ocean.
+_Dolphins are aquatic creatures that likes to jump out of the water, and are most likely found in the ocean._
 
 * Water Particles: Since you are in the water so much, you get bubble particles around you.
 * Pescatarian: You can only eat raw fish, but it gives a lot more hunger bars than usual.
