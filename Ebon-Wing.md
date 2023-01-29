@@ -18,4 +18,4 @@ _Ebon-Wings are winged creatures often seen hunting for prey by themselves or wi
 * Withered: [Save Toolbar Activator] Gives Wither effect to players within 5 blocks. Kill 120 mobs to use this ability.
 
 ***
-_This origin was made by_
+_This origin was made by Overgrown#5799_
