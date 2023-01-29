@@ -9,3 +9,6 @@ _Mystery... puzzles... trickery... You make people live in fear of themselves an
 * Phase: You can pass through blocks (but it's too unstable to phase for long).
 * Good Sight: Sneak to see all players, even through walls. You also have permanent night vision.
 * Staring Contest: Staring at an entity for a long enough time will kill it. When you begin looking at it, it'll gain slowness & weakness. Later on, your stare will inflict blindness and nausea.
+
+***
+_This origin was made by_
