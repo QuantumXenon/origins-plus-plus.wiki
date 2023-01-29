@@ -1,6 +1,6 @@
 Impact: ◉◉
 
-You are one of the nether entities sent to the overworld to cause chaos and disruption. Your powers are tied to your injuries.
+_You are one of the nether entities sent to the overworld to cause chaos and disruption. Your powers are tied to your injuries._
 
 * Clouded Judgement: At 3 fury, you can no longer see your health.
 * Red Hot Chili: At 3 fury, you will begin burning.
