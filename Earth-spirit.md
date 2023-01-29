@@ -11,3 +11,6 @@ _A spiritual being that rises from the depths of earth taking the stones and soi
 * Spirit Vision: Everything you see is desaturated until you take form again.
 * Rock Form: Being rock-like you become one with the rocks. You gain numerous rock abilities and disabilities.
 * Spiritual Transformation: [Load Toolbar Activator] Leave your rock body and become spiritual.
+
+***
+_This origin was made by_
