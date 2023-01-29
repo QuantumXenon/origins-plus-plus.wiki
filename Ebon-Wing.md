@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-Ebon-Wings are winged creatures often seen hunting for prey by themselves or with Blood-Horns.
+_Ebon-Wings are winged creatures often seen hunting for prey by themselves or with Blood-Horns._
 
 * Blood Meter: Your Blood Meter fills up with every kill, upon reaching a certain number of kills, you will unlock abilities, but you will lose those abilities if the Blood Meter drops down below the set value for that ability. You lose blood by taking damage, this is called "Bleeding".
 * Daytime Hurt: Sunlight damages your form.
