@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-After spending an eternity in hell, you finally escaped and are craving some revenge.
+_After spending an eternity in hell, you finally escaped and are craving some revenge._
 
 * Strong Arms: You have strong arms and can mine stone with your fist.
 * Bloodthirsty: Due to your demonic nature, you are strong.
