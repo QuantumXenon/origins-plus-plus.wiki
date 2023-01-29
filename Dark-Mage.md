@@ -11,3 +11,6 @@ _A practitioner of dark magic, you are an evil being that hates happiness and al
 * Recover: Use mana to heal yourself.
 * Mana Bar: You have a mana bar which can be used to cast spells. If you run out of mana, you die.
 * Slow Mage: You have permanent slowness.
+
+***
+_This origin was made by_
