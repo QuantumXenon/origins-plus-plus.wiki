@@ -13,3 +13,6 @@ _You are an ordinary human, but you come from a rotten and horrible family that 
 * Insomnia: You have horrible nightmares when you fall asleep, because of this you've stopped sleeping altogether.
 * Persuasive: You've learned to convince and persuade many people over the years. Now, you can now use this to haggle with villagers to lower your prices.
 * Tranquil: When your derangement bar is lesser than or equal to 25 it will put you in a tranquil state. While tranquil, you are as fit as a fiddle. Being tranquil gives you Speed 2 and, Jump 1 as well.
+
+***
+_This origin was made by_
