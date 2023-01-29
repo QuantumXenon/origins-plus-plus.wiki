@@ -1,6 +1,6 @@
 Impact: ◉◉
 
-You are a descendant of Cthulhu.
+_You are a descendant of Cthulhu._
 
 * Camouflage: You change the color of your skin if you are in water or on land.
 * More Appetite: You get hungry more often.
