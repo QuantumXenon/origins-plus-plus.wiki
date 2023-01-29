@@ -11,3 +11,6 @@ _You are an ancient horsemen, harbinger of death and slavery using your binding 
 * Devourer: As a horsemen, you can't eat anything - only being able to absorb the souls in soul lanterns to give you nutrients.
 * Boned: When hit, you have a chance of dropping bones.
 * Cursed: Any items imbued with a curse can seal you inside the weapon and kill you
+
+***
+_This origin was made by_
