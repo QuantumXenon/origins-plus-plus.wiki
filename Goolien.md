@@ -12,7 +12,7 @@ _A gooey alien species that is often confused with their terrestrial slimy cousi
 * No Lungs: Having to survive in space, you've adapted to have no need to breathe air, and are able to go underwater without the fear of drowning.
 * SPLAT!: You take less velocity damage, but if the potential damage is severe enough, you become slow while you try to put yourself back together.
 * Sticky Grip: With your sticky skin, you're able to climb walls. However, this also makes it so you can't throw tridents as effectively, and can't use bows or crossbows whatsoever.
+* Stomach Body: You have increased saturation from meats thanks to how your body breaks down the matter and you don't get hunger or poison status effects. (You have no natural regeneration and you will always be at half hunger - eating food directly refills your hearts. You cannot eat when you are at full health).
 
 ***
-_This origin was made by_
-* Stomach Body: You have increased saturation from meats thanks to how your body breaks down the matter and you don't get hunger or poison status effects. (You have no natural regeneration and you will always be at half hunger - eating food directly refills your hearts. You cannot eat when you are at full health).
+_This origin was made by GooeyGummi#0026_
