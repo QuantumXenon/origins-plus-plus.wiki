@@ -1,4 +1,4 @@
-Comprised entirely of copper, 'tis a sturdy machine.
+_Comprised entirely of copper, 'tis a sturdy machine._
 
 * Iron Defense: You have a small permanent armor boost.
 * Sturdy: You have 12 hearts.
