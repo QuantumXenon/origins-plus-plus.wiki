@@ -13,4 +13,4 @@ _Dolphins are aquatic creatures that likes to jump out of the water, and are mos
 * Water Vision: Dolphins can see under water due to the way their eyes were made.
 
 ***
-_This origin was made by_
+_This origin was made by Overgrown#5799_
