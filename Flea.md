@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-A nasty little bloodsucking pest...
+_A nasty little bloodsucking pest..._
 
 * Bloodsucking: By punching your victims while NOT crouched, you can drain their blood and receive healing, saturation, or a small buff. This is your only way to feed.
 * Diseased Bite: By punching your victims while crouched, you can afflict them with a random negative effect.
