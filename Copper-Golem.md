@@ -6,3 +6,6 @@ _Comprised entirely of copper, 'tis a sturdy machine._
 * Oxidation: You oxidize over time in three stages. The more oxidized you are, the slower and weaker you will become. Place honeycomb in your offhand, and it will be consumed to undo oxidation.
 * Small: You are naturally half a block tall.
 * Iron Fists: You have a small permanent damage boost.
+
+***
+_This origin was made by_
