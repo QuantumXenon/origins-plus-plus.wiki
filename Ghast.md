@@ -9,4 +9,4 @@ _Ghosts of players who died in the nether, the only thing these spirits can reme
 * Tall: You are slightly taller than the average player.
 
 ***
-_This origin was made by_
+_This origin was made by SneakyTurtle#0961_
