@@ -8,4 +8,4 @@ _You are half-human, half-wither._
 * Wither Skull: Shoot wither skulls at your target.
 
 ***
-_This origin was made by_
+_This origin was made by TrolLikesPizza#6209_
