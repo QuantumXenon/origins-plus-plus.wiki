@@ -14,3 +14,6 @@ _After spending an eternity in hell, you finally escaped and are craving some re
 * Deja Vu: The thought of being back in that horrid place still haunts you, so you don't like to be under roofs, being a little slower in such cases.
 * Light Skin: You are Translucent due to you being a Demon.
 * Deadly Expulsion: You can launch extremely far due to your forced conditioning in Hell, forming a withering dust cloud as you launch.
+
+***
+_This origin was made by_
