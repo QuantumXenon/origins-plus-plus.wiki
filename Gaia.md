@@ -1,6 +1,6 @@
 Impact: ◉◉
 
-You are the mother of all nature, a goddess of earth with a passion for the flowers you've created.
+_You are the mother of all nature, a goddess of earth with a passion for the flowers you've created._
 
 * Floral Teaming: Your bond with flowers and nature means they give you their strength when you are around them. Different flowers offer different effects.
 * Floral Superiority: You gain Regeneration, Saturation and Speed when around a group of 3 or more flowers.
