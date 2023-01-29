@@ -8,3 +8,6 @@ _You are the heir of a long lineage of craftsmen and knights, so you are profici
 * Natural Fear: You take more damage from your natural enemy, the Pillagers.
 * Villager's Instinct: However much you train, you aren't able to get over your fear of the undead.
 * Sheltered Villager: You lived a sheltered life, as such you didn't leave the village growing up. You spawn in a village.
+
+***
+_This origin was made by_
