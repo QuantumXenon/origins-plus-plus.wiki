@@ -13,4 +13,4 @@ _Once a natural creature, you were corrupted by demonic energies, giving you com
 * Vanish: Using your demonic powers, you manipulate your ice to bend light around you, going invisible for a short time.
 
 ***
-_This origin was made by_
+_This origin was made by Overgrown#5799_
