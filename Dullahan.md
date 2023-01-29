@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-You are an ancient horsemen, harbinger of death and slavery using your binding chains and horse to kill your victims.
+_You are an ancient horsemen, harbinger of death and slavery using your binding chains and horse to kill your victims._
 
 * Binding Chain: [Load Toolbar Activator] You can stab a chain into your enemies dealing bleed damage
 * Nightmare Steed: Conjure a speedy nightmare steed that will either last 2 minutes or dies when you die.
