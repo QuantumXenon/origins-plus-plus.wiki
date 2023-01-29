@@ -7,3 +7,6 @@ _A being, created and forged within the darkest depths of hell. It thrives off o
 * Cooled Off: You swim slowly and take damage while in water.
 * Strong Swim: Because of your powerful metal arms, you can swim through lava with ease.
 * Superheated: Because of your incredibly hot body, your attacks instantly set enemies alight.
+
+***
+_This origin was made by_
