@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-A practitioner of dark magic, you are an evil being that hates happiness and all living beings.
+_A practitioner of dark magic, you are an evil being that hates happiness and all living beings._
 
 * Weak: You deal 70% less physical damage.
 * Dislocate: You can teleport anywhere within a 25 block range.
