@@ -13,4 +13,4 @@ _A spiritual being that rises from the depths of earth taking the stones and soi
 * Spiritual Transformation: [Load Toolbar Activator] Leave your rock body and become spiritual.
 
 ***
-_This origin was made by_
+_This origin was made by FirTool#0089_
