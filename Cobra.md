@@ -9,3 +9,6 @@ _You are a small cobra, your fangs are full of poison and you are ready to attac
 * Poison Shot: Shoots a Poison Arrow wherever you are looking at.
 * Scale Armor: Your scales provide natural protection, giving you 1 bar of armor.
 * Heat Strength: You are naturally stronger because of the heat, you gain strength during the day and in the nether.
+
+***
+_This origin was made by_
