@@ -12,3 +12,6 @@ _You are one of the nether entities sent to the overworld to cause chaos and dis
 * Uncontrollable: You take +1♥ damage from entities if you have less than 2 Fury.
 * Torrent of Abuse: The higher your fury is, the more damage you deal with attacks.
 * Different World: In the world you came from, you never earned EXP from killing mobs. You gain coins instead; after you gain enough coins, you can get an emerald.
+
+***
+_This origin was made by_
