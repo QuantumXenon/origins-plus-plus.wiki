@@ -14,4 +14,4 @@ _Born in the frozen north, and a descendant of the ice queen, the ice king has g
 * Frost Appearing: Warp to the entity you are looking at. If you miss then it will warp you to the closest entity.
 
 ***
-_This origin was made by_
+_This origin was made by E_da_gamer#1541_
