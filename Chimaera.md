@@ -1,3 +1,5 @@
+Impact: ◉◉◉
+
 _Dark Inquisitors made with eldritch and draconic magic in order to hunt demons and the undead. You are what we in the biz call 'chaotic good' However, beware that, when fighting monsters, you yourself do not become a monster..._
 
 * Anoxic: You are made to hunt monsters on foreign worlds, thus you do not need Oxygen
