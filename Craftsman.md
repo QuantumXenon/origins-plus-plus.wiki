@@ -10,4 +10,4 @@ _You are the heir of a long lineage of craftsmen and knights, so you are profici
 * Sheltered Villager: You lived a sheltered life, as such you didn't leave the village growing up. You spawn in a village.
 
 ***
-_This origin was made by Luna Bold (PMC)_
+_This origin was made by AshBuny (PMC)_
