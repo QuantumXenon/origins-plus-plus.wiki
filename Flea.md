@@ -9,3 +9,6 @@ _A nasty little bloodsucking pest..._
 * Nimble: Being small has its perks. Prickly plants, high falls, and crash landings don't hurt.
 * Smallest Heart: Being a miserable tiny insect means you only have four hearts of health.
 * Smallest Stomach: You do not need much food to keep going.
+
+***
+_This origin was made by_
