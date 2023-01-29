@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-You are a strong, large, carrion eater with a temper!
+_You are a strong, large, carrion eater with a temper!_
 
 * Carrion Eater: You do not suffer from the hunger condition, and in fact benefit from it.
 * Large Build: You tower over humans, making their armour too small for you
