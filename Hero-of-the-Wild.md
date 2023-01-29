@@ -8,3 +8,6 @@ _Your character has many abilities that will help with exploration._
 * Roll: [Load Toolbar Activator] You can roll to escape enemies.
 * Sink in water: You never learnt how to swim
 * The Sword of Evil's Bane: You wield a magic sword forged to destroy evil
+
+***
+_This origin was made by_
