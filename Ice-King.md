@@ -12,3 +12,6 @@ _Born in the frozen north, and a descendant of the ice queen, the ice king has g
 * Pyrophobia: You take more damage from everything fire, including lava, lightning, explosions, and fireworks.
 * Melting and Freezing: When you respawn, your size gets randomly chosen between 3 and 1 blocks tall. Your max health is affected by your size as well.
 * Frost Appearing: Warp to the entity you are looking at. If you miss then it will warp you to the closest entity.
+
+***
+_This origin was made by_
