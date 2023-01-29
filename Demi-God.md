@@ -10,3 +10,6 @@ _After training for years on end you have overworked yourself to the point of be
 * Revenge From The Gods: You are weakened and take more damage from the Gods themselves (the bosses).
 * Phase: You can pass through blocks (but it's too unstable to phase for long).
 * A Raw Diet: You can only eat raw food.
+
+***
+_This origin was made by_
