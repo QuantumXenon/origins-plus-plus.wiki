@@ -12,4 +12,4 @@ _Dark Inquisitors made with eldritch and draconic magic in order to hunt demons 
 * Xenite Implants: Eldritch metal cancels out any G-Forces on your body, making you immune to fall damage.
 
 ***
-_This origin was made by_
+_This origin was made by Dark_Warchief#6251_
