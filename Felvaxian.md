@@ -11,4 +11,4 @@ _A feline raven that can soar and pounce. A carnivorous hunter and high flyer._
 * Unholy Aura: Your raven-like aura makes your skin dark and black
 
 ***
-_This origin was made by_
+_This origin was made by TrizzyTNT#6112_
