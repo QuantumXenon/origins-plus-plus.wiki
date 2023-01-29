@@ -1,6 +1,6 @@
 Impact: ◉◉
 
-A feline raven that can soar and pounce. A carnivorous hunter and high flyer.
+_A feline raven that can soar and pounce. A carnivorous hunter and high flyer._
 
 * Feline Legs: Your legs not only make you jump higher but let you run faster
 * Pounce: You strong legs have given you the ability jump high
