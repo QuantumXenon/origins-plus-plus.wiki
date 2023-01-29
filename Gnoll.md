@@ -8,4 +8,4 @@ _You are a strong, large, carrion eater with a temper!_
 * Rage: Being reduced to under half your health will send you into a rage, increasing your knockback resistance, speed, and toughness.
 
 ***
-_This origin was made by_
+_This origin was made by Luna Bold (PMC)_
