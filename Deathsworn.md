@@ -1,6 +1,6 @@
 Impact: ◉◉◉
 
-You are a necromancer with control over everything belonging in the afterlife.
+_You are a necromancer with control over everything belonging in the afterlife._
 
 * Relocation: [Sneak + Left-Click] a minion to turn it into a Petrified Heart again.
 * Execute Order: Single out a mob for all of your minions to target.
