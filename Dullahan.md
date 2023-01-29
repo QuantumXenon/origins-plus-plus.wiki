@@ -13,4 +13,4 @@ _You are an ancient horsemen, harbinger of death and slavery using your binding 
 * Cursed: Any items imbued with a curse can seal you inside the weapon and kill you
 
 ***
-_This origin was made by_
+_This origin was made by Devmon#7314_
