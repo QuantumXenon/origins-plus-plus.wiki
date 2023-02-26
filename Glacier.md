@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _A mystical creature born out of snow and ice. You were created out of the cold and have lived long enough to know that the cold can kill all._
 
+**Powers:**
 * Chilly Person: If you're inside the powder snow block, you don't take freezing damage.
 * Cold Blooded: When in hot biomes and Nether, you cannot use your special abilities.
 * Cold Feet: You are able to walk on water by turning it into ice.
