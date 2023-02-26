@@ -1,4 +1,4 @@
-[![Logo Banner](https://www.bisecthosting.com/images/CF/Origins_Plus_Plus/BH_NU_HEADER.png)](https://www.curseforge.com/minecraft/mc-mods/origins-plus-plus)
+![Logo Banner](https://www.bisecthosting.com/images/CF/Origins_Plus_Plus/BH_NU_HEADER.png)
 
 Welcome to the Origins++ wiki!
 
