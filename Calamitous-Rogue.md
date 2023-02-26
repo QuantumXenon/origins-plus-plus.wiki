@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _You lurk in the shadows, waiting for just the right moment to strike. Luckily for you, unlike the average rogue you've learned different weapon disciplines for ambushes._
 
+**Powers:**
 * Big Game Hunter: Killing withers, ender dragons, illagers, and iron golems gives you bonus emeralds. However, other entities have a 20% chance to not drop anything.
 * Bounty Target: The villagers put a bounty on you, so they won't trade with you unless you use Smooth Talk on them.
 * Bad DPS: As an assassin, you suffer from reduced damage if your stealth bar isn't full.
