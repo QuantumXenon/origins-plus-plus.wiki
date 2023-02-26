@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _You are one of the nether entities sent to the overworld to cause chaos and disruption. Your powers are tied to your injuries._
 
+**Powers:**
 * Clouded Judgement: At 3 fury, you can no longer see your health.
 * Red Hot Chili: At 3 fury, you will begin burning.
 * X-Slash: You are able to unleash a strong attack in a X-shaped cross in front of you, dealing damage to everything inside, including you. The attack's shape will change to a +-shaped cross upon reaching 3 fury.
