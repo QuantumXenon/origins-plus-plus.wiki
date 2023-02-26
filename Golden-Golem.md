@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _A golem created by the illagers with gold and totems of undying._
 
+**Powers:**
 * Stronger: You have a small damage bonus.
 * Gilded: You take on a gold-like color.
 * Golem's Light: You have a power bar that goes up to ten. With [Primary], You can use three to increase speed temporarily, or with [Primary + Shift, you can use five to increase strength. If the bar is max, it is like holding a totem of undying.
