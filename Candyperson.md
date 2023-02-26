@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _A sugar-like entity that has a serious problem with sweet food!_
 
+**Powers:**
 * Cake Master: You are able to craft a cake with 9 sugar in a crafting table
 * Cookie Master: You are able to craft a cookie with 4 sugars in a crafting table
 * Favorite Food: Eating cookies gives you more saturation than normal
