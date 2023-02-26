@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _Dark Inquisitors made with eldritch and draconic magic in order to hunt demons and the undead. You are what we in the biz call 'chaotic good' However, beware that, when fighting monsters, you yourself do not become a monster..._
 
+**Powers:**
 * Anoxic: You are made to hunt monsters on foreign worlds, thus you do not need Oxygen
 * Chimeric: You are heavily mutated and made for a high risk combat, you won't use shields as they slow you down. Fire is something you need to deal with as you are critically weak to it
 * Miasma: Let loose your bioweapon to rot away whatever caught your ire.
