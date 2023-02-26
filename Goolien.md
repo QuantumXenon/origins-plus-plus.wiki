@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _A gooey alien species that is often confused with their terrestrial slimy cousins._
 
+**Powers:**
 * Absorbent: Since your body passively absorbs water over time, being in water too long causes you to become slower.
 * Condensing: You're able to condense yourself to a quarter your usual size, but due to your high density (and smaller legs), you become slower.
 * Flammable: Your chemical composition makes you extremely flammable, and thus you take increased fire damage, and can only be put out with water or powder snow.
