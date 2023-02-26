@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _Once a natural creature, you were corrupted by demonic energies, giving you command over ice._
 
+**Powers:**
 * Cold Adapted: In cold biomes, you gain more speed, and in hot biomes you gain hunger.
 * Cold Aura: You cause water to freeze around you.
 * Ice Body: You take double fire damage.
