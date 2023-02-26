@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _The giants are an ancient race, becoming quite a rare sight in modern times. Their history remains unknown with few left to keep it alive._
 
+**Powers:**
 * Giant Heritage: Leather armor gives you as much protection as iron armor
 * Super Sized: You're twice the size of a regular person
 * Excessive Power: Bows and crossbows break after use
