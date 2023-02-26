@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _An ancient mage who studied the creatures of the end and tried to become one._
 
+**Powers:**
 * Hidden Knowledge: You can turn a book into a End Book using [Primary + Shift] with a book on your offhand.
 * End Rage: [Secondary + Shift] You can give strength and speed to everyone near you with your. (6 Block Range)
 * I Need More HP!: You only have 8 hearts.
