@@ -8,4 +8,4 @@ _Note: The wiki is in the process of being transferred from [here](https://githu
 
 ***
 
-_[Thanks to Leo (aka OctoberPerson) for helping me to make the Wiki!](https://github.com/kgorins/origins-plus-plus-wiki)_
+_Thanks to [Leo (aka OctoberPerson)](https://github.com/kgorins/origins-plus-plus-wiki) for helping me to make the Wiki!_
