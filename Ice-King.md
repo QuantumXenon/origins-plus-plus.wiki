@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _Born in the frozen north, and a descendant of the ice queen, the ice king has grown accustomed to the cold._
 
+**Powers:**
 * Blue Skin: Since you're made of ice you're blue and slightly transparent!
 * At Home: When you are in any cold biome, you will get buffs.
 * Freeze Immune: You don't take any freezing damage.
