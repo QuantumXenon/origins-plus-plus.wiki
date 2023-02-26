@@ -1,5 +1,6 @@
 _Comprised entirely of copper, 'tis a sturdy machine._
 
+**Powers:**
 * Iron Defense: You have a small permanent armor boost.
 * Sturdy: You have 12 hearts.
 * Copper Machine: You cannot eat regular food. Instead, you can consume copper by placing it in your offhand. Raw copper gives two points, copper ingot gives 3, and a copper block gives 10.
