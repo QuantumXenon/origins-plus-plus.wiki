@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _You are a descendant of Cthulhu._
 
+**Powers:**
 * Camouflage: You change the color of your skin if you are in water or on land.
 * More Appetite: You get hungry more often.
 * Fire Weakness: Fire represents everything you are against for, so it deals triple damage to you.
