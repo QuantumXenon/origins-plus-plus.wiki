@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _You are a necromancer with control over everything belonging in the afterlife._
 
+**Powers:**
 * Relocation: [Sneak + Left-Click] a minion to turn it into a Petrified Heart again.
 * Execute Order: Single out a mob for all of your minions to target.
 * Blood Magician: Your blood sacrifices reduced your max health. Summoning minions reduces it even further, if you stay near them.
