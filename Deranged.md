@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _You are an ordinary human, but you come from a rotten and horrible family that hurt you when you were young. You came to think that this was the norm, and then you became mentally unsound._
 
+**Powers:**
 * Blinding: Any arrow you shoot, will cause slowness II.
 * Breathing: You calm yourself, empty your mind, and then start to breathe. Breathing decreases your derangement bar by 25.
 * Tranquilizer: You can launch 3 darts anywhere in the direction you are looking. This dart will cause slowness II.
