@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _Your frog character has certain traits deriving from your frog ancestry._
 
+**Powers:**
 * Jump: You can jump high.
 * Dehydration: When your exposed to the sun you will dehydrate and die.
 * Amphibian: You can breath under water.
