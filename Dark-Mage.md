@@ -2,6 +2,7 @@ Impact: ◉◉◉
 
 _A practitioner of dark magic, you are an evil being that hates happiness and all living beings._
 
+**Powers:**
 * Weak: You deal 70% less physical damage.
 * Dislocate: You can teleport anywhere within a 25 block range.
 * Disruption: Attack spell that crushes enemies.
