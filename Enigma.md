@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _Mystery... puzzles... trickery... You make people live in fear of themselves and question their own sanity._
 
+**Powers:**
 * Behind You: [Save Toolbar Activator] Nothing can evade you... Use this ability to teleport behind anyone.
 * Clone: Summon a clone at your place and become invisible. If either of you get hit, become visible again and create an explosion that deals damage at the clone, killing it. Press the same key while your clone is alive to kill it.
 * Hated: They all betray us. Villagers won't trade with us, and we can't tame anyone.
