@@ -2,6 +2,7 @@ Impact: ◉◉
 
 _Your character has many abilities that will help with exploration._
 
+**Powers:**
 * Energy Wave: While holding your sword you're able to shot an energy attack
 * Epona: [Save Toolbar Activator] You can call your loyal horse to help on your travels
 * Fast Metabolism: You spend so much time running and climbing that your body exhausts faster
