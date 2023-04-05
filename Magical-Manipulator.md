@@ -2,7 +2,7 @@ Impact: ◉◉◉
 
 _These folks specialize in magic that utilize all types of various elements, some of which you can find from the creatures and environment around you, while others you create yourself._
 
- **Powers:**
+**Powers:**
 
 * Magic Wielder: You can wield various types of magical attacks. Cycle through the different abilities by using [Secondary], and use [Sneak] too to cycle in the opposite direction. Use [Primary] to activate an ability. Every ability uses up a specific ammo type (see below) - put items in your offhand to be use as ammo.
 > OFFENSIVE ABILITIES: 
