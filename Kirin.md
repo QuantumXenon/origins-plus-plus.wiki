@@ -1,0 +1,11 @@
+Impact: ◉◉◉
+
+_Like the feline and fox origins, but better._
+
+**Powers:**
+* Cat Size: You are cat sized; a block tall.
+* Climb: [Save Toolbar Activator] You are fast at will and can climb blocks.
+* Dislike Of Water: You hate the water, gaining Slowness and Weakness.
+* Exhaustion: You get hungry faster.
+* Jump Boost: You can launch yourself extremely far due to your strong legs and nature.
+* Unrivaled Speed: As a special ability, you gain high speed for a short time
