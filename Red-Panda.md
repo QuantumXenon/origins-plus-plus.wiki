@@ -1,0 +1,13 @@
+Impact: ◉◉
+
+_The cutest origin there is! You 'prowl' the jungle as the most adorable predator._
+
+**Powers:**
+* Bamboo Eater: You are able to consume bamboo!
+* Cute!: You can freeze all mobs in 30 block radius because of how adorable you are.
+* Strict Diet: You can only eat bamboo.
+* Fur: Your fur makes you so fluffy! but it also means you take 50% more fire damage
+* Jungle Native: Your homeland is the jungle, therefore you spawn in one.
+* Lazy: You move slower during the day because of your laziness.
+* Nocturnal: You spend most of your waking hours at night, allowing you to see better in the dark.
+* Sharp Claws: Your claws and agility allow you to scale and climb blocks.
