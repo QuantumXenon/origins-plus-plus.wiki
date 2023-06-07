@@ -14,4 +14,4 @@ _Note: Some powers/descriptions on the wiki might be out of date. Refer to the i
 
 ***
 
-_Thanks to [Leo (aka OctoberPerson)](https://github.com/kgorins) for helping me to make the Wiki and all the [original creators](https://gist.github.com/QuantumXenon/a5639e49221abdb1dcd9009bcafa8a98)!_
+_Thanks to [Leo (aka OctoberPerson)](https://github.com/kgorins) for helping me to make the Wiki and all the [original creators](https://gist.github.com/QuantumXenon/a5639e49221abdb1dcd9009bcafa8a98) for the origins!_
