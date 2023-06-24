@@ -4,7 +4,7 @@ Welcome to the Origins++ wiki!
 
 Use the sidebar to browse the origins to view their descriptions and powers.
 
-_Note: Some powers/descriptions on the wiki might be out of date. Refer to the in-game descriptions for the most up-to-date information._
+_Note: Some descriptions on the wiki might be out of date. Refer to the in-game descriptions for the most up-to-date information._
 
 ***
 
