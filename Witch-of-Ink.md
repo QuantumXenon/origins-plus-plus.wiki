@@ -25,3 +25,6 @@ _You saw 'The Canvas': a legendary artifact that has enlightened you. Your only 
 * Painted Armor: One of your creations is a set of armor painted with a grey color, which grants you innate armor. However, other armor is barely effective.
 * Fiction Realization: Fire a ray that reanimates the first painting it hits, turning the entities in them alive. They will be passive to you. (Doesn't work for all paintings)
 * Coven of Witches: Witches are passive to you.
+
+***
+_This origin was made by somnia ✦#3934_
