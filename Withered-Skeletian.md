@@ -10,3 +10,6 @@ _You are a wither skeleton, your body is strong and your bones rattle like those
 * Undead Body: You take increased damage that ignores armor from weapons enchanted with Smite.
 * Unnatural Height: You are naturally three blocks tall.
 * Withering Presence: Applies the wither effect on your opponent for a short period of time after hitting them.
+
+***
+_This origin was made by Overgrown#5799_
