@@ -15,3 +15,6 @@ _When a Heart of the Sea falls into the ocean, it can get tangled up into kelp, 
 * Conduit Channeling: Your Heart of the sea core can tap into the energies of raw prismarine blocks, giving you strength and speed while standing on it.
 * Thin: You are thinner than others, making you able to fit in tight spaces.
 * Miniature Conduit: [Load Toolbar Activator] With your core being a heart of the sea, you permanently have the effects of a conduit when in water.
+
+***
+_This origin was made by The Pinky#5282_
