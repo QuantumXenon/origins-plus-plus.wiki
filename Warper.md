@@ -12,3 +12,6 @@ _Teleport to your heart's content._
 * End Home: You come from and belong to the end.
 * Teleport: [Load Toolbar Activator] Teleport wherever you're looking (within 64 blocks).
 * Weak: Your health is reduced to 5 hearts.
+
+***
+_This origin was made by Devmon#7314_
