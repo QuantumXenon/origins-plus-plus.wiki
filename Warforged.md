@@ -7,3 +7,6 @@ _Warforged are made from wood and metal, but they can feel pain and emotion. Bui
 * Rust: You start to rust when wet, causing you to get weakness and slowness in water.
 * Night Vision: You have night vision, allowing you to see in the dark
 * Weaponized Body: Your body is a weapon, allowing you to do more damage to enemies
+
+***
+_This origin was made by Tetromine#2313_
