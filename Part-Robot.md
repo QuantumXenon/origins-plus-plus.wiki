@@ -17,3 +17,6 @@ _You are part-human, part-robot._
 * More Health: Due to your steel metal skin you have 5 more hearts of health.
 * Unexhausted: Because you are a robot you won't get exhausted or hungry at all.
 * Water Breather: You're a robot so you don't need any oxygen.
+
+***
+_This origin was made by DatRobotix#1122_
