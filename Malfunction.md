@@ -8,3 +8,6 @@ _A bug in the system has given you stupidly useful trolling powers._
 * Aura: You naturally have particles around you.
 * Phase: You can pass through blocks (but it's too unstable to phase for long).
 * Unstable Teleportation: When you take damage from anything other than water, you'll randomly teleport.
+
+***
+_This origin was made by QuackMeansQuack#3162_
