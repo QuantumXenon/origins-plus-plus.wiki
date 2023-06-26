@@ -12,3 +12,6 @@ _Inspired by the war god in Passerine._
 * Strong: You have a lot of experience in wars, sou you have extra health.
 * Swordsman: Swords feel natural, you are very skilled with bladed weaponry this deal more damage with it. But you are inexperienced with any ranged weapons so you don't use them.
 * Warrior: Adrenaline rushes through your veins when the thought of a good battle comes to mind. (Get Strength)
+
+***
+_This origin was made by Overgrown#5799_
