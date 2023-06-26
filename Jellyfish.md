@@ -10,3 +10,6 @@ _Jellyfish are creatures which use their stings to paralyze and poison their pre
 * Ship Dweller: You spawn in shipwrecks.
 * Stinger: Your touch paralyzes and poisons upon contact.
 * Water Vision: You can see perfectly underwater.
+
+***
+_This origin was made by Overgrown#5799_
