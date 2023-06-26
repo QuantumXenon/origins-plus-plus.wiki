@@ -9,3 +9,6 @@ _The sense of adventure and the excitement of new things guide you. You became a
 * Wanderer's Gear: Wearing leather armor gives you additional armor, speed, and an attack damage buff.
 * Cowardice: During the night you become faster but also weaker. Weakness can be combated by holding a shield at the expense of losing your speed boost.
 * Born Trader: You are merchant, prices go down when you're around.
+
+***
+_This origin was made by AshBuny (PMC)_
