@@ -21,4 +21,4 @@ _You used to be a normal villager but you grew wise and old and decided to use y
 * Why use them?: You can't use totems cause why should you? You cheat death by yourself!
 
 ***
-_This origin was made by _Inverted#4614_
+_This origin was made by \_Inverted#4614_
