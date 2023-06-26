@@ -15,3 +15,6 @@ _An evolved form of the inchling, adapted to the cold._
 * Ice Shooter: you can shoot shards of ice
 * Inchling-Sized: You're inchling sized!
 * Water Breath: You get water breathing. 
+
+***
+_This origin was made by ArcticBonn#0648_
