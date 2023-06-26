@@ -14,3 +14,6 @@ _A harbinger of death, villagers fear them, pillagers respect them, Wailing Ones
 * Dark Vision: You can see in the dark.
 * Touch Of Death: Applies wither to anyone you hit.
 * Wail: Sing your Death Knell to damage and wither all who stand in front of you!
+
+***
+_This origin was made by Overgrown#5799_
