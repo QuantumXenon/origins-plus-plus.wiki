@@ -18,3 +18,6 @@ _These strange creatures have been around for centuries and are facing extinctio
 * Sturdy Skin: As you skin is very hard you are immune to sweet berries and cacti.
 * Undead: You count as an undead mob
 * Wither Hands: Your claws are filled with a dangerous disease so melee damage infects enemies with your sickly disease.
+
+***
+_This origin was made by \_Inverted#4614_
