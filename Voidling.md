@@ -47,3 +47,6 @@ _You have slain The Beast, and have grown stronger, learning to shape the void._
 - Voidborne Form: Your body has grown stronger, causing you to be able to step into the light but becoming more transparent the further you stray from the Void.
 - Winged Boost: You've learnt to dash in direction you're looking with the wings The Void has gifted you.
 - Winged Limits: You struggle to stay afloat when your health or hunger is too low, or when you're wearing heavy armor. Flying boosts will exhaust you more and propel you less when wearing heavy armor.
+
+***
+_This origin was made by Overgrown#5799_
