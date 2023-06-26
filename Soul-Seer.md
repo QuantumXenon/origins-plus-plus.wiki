@@ -14,3 +14,6 @@ _You are a mostly soul-like being, though you have many skills and flaws relying
 * Soul Steal: Thanks to your soul-like body, you fill Food and fuel your Soul-Well with strikes.
 * Spirit Walk: Due to your soul-like body, you can instantly travel through the world towards any entity you can see.
 * Weak Form: As a soul-like being, you are weak to the physical world. Your health is half of what those with flesh have.
+
+***
+_This origin was made by Jackspyro123#4541_
