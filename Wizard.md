@@ -19,3 +19,6 @@ _You used to be a normal villager but you grew wise and old and decided to use y
 * Ghost Summoner: Vexes love you cause you are a kind wizard and will protect you.
 * Relatives: Villagers recognize you as a wise wizard thus lowering their trades.
 * Why use them?: You can't use totems cause why should you? You cheat death by yourself!
+
+***
+_This origin was made by _Inverted#4614_
