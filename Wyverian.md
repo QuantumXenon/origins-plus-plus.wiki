@@ -11,3 +11,6 @@ _A descendant from the powerful dragon called the wyvern._
 * Height: Similar to most other dragons, you are taller than most
 * Heavy Wings: Your wings get heavier when they're wet, causing you to get weakness and slowness in water.
 * Gift of Flight: You can use your large wings to flap!
+
+***
+_This origin was made by Quetzalcoatll_#1191_
