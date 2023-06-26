@@ -12,3 +12,6 @@ _You are a small critter of the night. You hunt and are filthy to others._
 * Tail Whip: You are able to give your attacks strong knockback.
 * Toxicity Evolved: Immune to poison effects caused by food.
 * Vicious Bite: You can use your inherent rat abilities to deliver a powerful bite.
+
+***
+_This origin was made by Overgrown#5799_
