@@ -42,3 +42,6 @@ _You have mastered the art of illusion and have unlocked your true potential_
 - Scary: Iron golems will attack you on sight, and villagers will have significantly higher prices when traded with.
 - Inexperienced: You are inexperienced at using swords, so they do less damage
 - Pillager Hate: Because you are a pillager, villagers won't trade with you
+
+***
+_This origin was made by allo#9733_
