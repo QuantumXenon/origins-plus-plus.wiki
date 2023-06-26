@@ -14,3 +14,6 @@ _You are a powerful, undead being._
 * Evoker Fangs: You summon up to 3 evoker fangs on enemies around you, but only at night!
 * Sunlight Terror: Your skin is fragile when it comes to daylight, causing you to burn when under it. The longer you stay under it, the weaker and slower you get.
 * Weakened By All: You take triple damage from all mobs.
+
+***
+_This origin was made by Overgrown#5799_
