@@ -28,3 +28,6 @@ _After killing the ender dragon, you've grown to your final form: a small mushro
 * Spore Spreader+: After evolving, you spread stronger spores around you that inflict all nearby entities with poison II and wither in a 6 block radius.
 * Updraft+: Blast more spores into your cap to launch you higher upwards.
 * Wind-Catching Cap: You're faster in the air.
+
+***
+_This origin was made by h. 🍄#6125_
