@@ -9,3 +9,6 @@ _These dinosaur-like creatures are descendants of velociraptors. Nowadays, they 
 * Pounce: You can jump forward into the direction you are looking at.
 * Small: As a descendant of the velociraptor, you are slightly smaller than the average human.
 * Smaller Body: Because your body is smaller, you are more fragile.
+
+***
+_This origin was made by Bogdanasaurus#5637_
