@@ -9,3 +9,6 @@ _You're a small arcane creature, protected by a strange magical spell. You don't
 * Dwarf-like stature: You're about 1.4 blocks tall.
 * Empowered: While wearing a full set of armor with Thorns 3, you receive 40% less damage.
 * Piercing Thorns: You're protected by a strange magical aura. When hit, the attacker will get damaged by one heart, this cannot be blocked by any type of armor or shield. You're also immune to thorns based damage.
+
+***
+_This origin was made by Beacon#4672_
