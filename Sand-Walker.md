@@ -9,3 +9,6 @@ _The sand-walker is a creature of the desert and sand, forever walking amongst t
 * No Hunger: From you times in the desert and living with husks, you have gained immunity to hunger.
 * Made of Sand: Your skin blends in with the sand.
 * Sand Shifting: You can shift through the sand like air.
+
+***
+_This origin was made by LordEnder_Kitty#1078_
