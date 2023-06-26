@@ -10,3 +10,6 @@ _You are one with the shadows._
 * No Food: You're a shadow, so you can't eat food.
 * The Weakness of the Sun: The Sun produces a lot of light, meaning you are weak to it. You gain slowness and weakness when exposed to the harsh rays of the Sun.
 * Weak: Your health is reduced to 7 hearts.
+
+***
+_This origin was made by QuackMeansQuack#3162_
