@@ -12,3 +12,6 @@ _A practitioner of healing magic, the light mage is invaluable when it comes to 
 * Illuminate: You can make all entities within 80 blocks glow and you give night vision to those within 8 blocks by using [Secondary + Shift].
 * Unskilled: You can't use ranged weapons.
 * Mana Bar: You have a mana bar - If you run out of mana you die.
+
+***
+_This origin was made by Amaranth_Red#1669_
