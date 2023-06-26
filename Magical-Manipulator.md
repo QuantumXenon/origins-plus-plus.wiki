@@ -18,3 +18,6 @@ _These folks specialize in magic that utilize all types of various elements, som
 - Golem Reinforcement: (Ammo: 1 Iron Block
 - Agility Over Defense: You prefer being able to move around rather than wearing heavy armour. You cannot wear chestplates or leggings of any kind. However, your base movement speed is higher than that of a normal player.
 - Untrained Warrior: You're not very good with physical weapons so you have permanent weakness 2 when using swords or axes
+
+***
+_This origin was made by QuackMeansQuack#3162_
