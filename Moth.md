@@ -10,3 +10,6 @@ _The light calls to you._
 * Light Affinity: Due to your infatuation with light, you gain various buffs around different light sources.
 * Overwhelming Light: Your eyes are only used to darkness and low light, the sun is too much for you to comprehend. You feel overwhelmed and weakened in its presence.
 * Short: You are smaller than usual.
+
+***
+_This origin was made by Overgrown#5799_
