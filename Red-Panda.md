@@ -11,3 +11,6 @@ _The cutest origin there is! You 'prowl' the jungle as the most adorable predato
 * Lazy: You move slower during the day because of your laziness.
 * Nocturnal: You spend most of your waking hours at night, allowing you to see better in the dark.
 * Sharp Claws: Your claws and agility allow you to scale and climb blocks.
+
+***
+_This origin was made by blips#0569_
