@@ -11,3 +11,6 @@ _You are a powerful technomancer. Armed with the power and knowledge of the godf
 * Items: As a Technomancer, your powers are bound to the Staff of Aldo, a powerful staff first designed by the Godfather of Technomancy, Aldo Aarif. Use the staff in your offhand and hold the Conduits in your mainhand to cast spells.
 * Technomancer's Curse: Learning Technomancy is a craft of patience and sacrifice. No longer in your prime, your body worn by time, you move slower and have fewer hearts than most.
 * Tech Mana: As a Technomancer, your power to perform spells comes from natural energy sources. \"Tech Mana\" as it is commonly known, is your natural source used to cast spells but these are often bounded to more technologically advance Conduits. You gain Tech Mana naturally, as the world often brings little bits of electrical energy which you can use and convert into Mana, but this process is slow. Standing on top of Redstone-type blocks will absorb its energy and give you mana quicker.
+
+***
+_This origin was made by Overgrown#5799_
