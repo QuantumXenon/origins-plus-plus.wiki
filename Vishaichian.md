@@ -13,3 +13,6 @@ _An ancient warrior of great skill in combat._
 * Better Health: You have 4 more hearts.
 * Jump: You jump higher.
 * Extra Strength: You are a skilled warrior, and therefore you deal +4 melee attack damage.
+
+***
+_This origin was made by Overgrown#5799_
