@@ -90,3 +90,6 @@ _You were just a normal human but you stole the powers from the original 9 origi
 * Strong Arms: You deal 1 more damage.
 * Unwieldy: You can’t use shields, bows or crossbows.
 * Shulker Like: You are pink, have 7 hearts, are 1 block tall and are slightly wider.
+
+***
+_This origin was made by Rezbow#6227_
