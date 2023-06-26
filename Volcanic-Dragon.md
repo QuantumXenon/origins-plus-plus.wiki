@@ -12,3 +12,6 @@ _You are a dragon born out of volcanic energy._
 * Freezing Internals: You gain slowness and weakness in cold biomes.
 * Two Extra Hearts: Because of your lineage, you get 2 more hearts.
 * Volcanic Dash: You are able to boost with the flames that surround you.
+
+***
+_This origin was made by Overgrown#5799_
