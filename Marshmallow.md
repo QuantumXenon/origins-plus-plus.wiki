@@ -8,3 +8,6 @@ _Soft, fluffy and yummy!_
 * Flammable: You take 1.5x fire damage
 * Dense: You cannot swim and sink in water
 * Tiny: You're a block tall
+
+***
+_This origin was made by Purple_LT#0011_
