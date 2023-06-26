@@ -15,3 +15,6 @@ _You are a legendary creature born from the heavens._
 * So Much Weight: Because you're heavier, you take more fall damage.
 * Sparkly: Your scales reflect in the light.
 * Winged Boost: You can propel yourself forward with your wings to get high speed.
+
+***
+_This origin was made by Overgrown#5799_
