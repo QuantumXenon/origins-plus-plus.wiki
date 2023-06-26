@@ -14,3 +14,6 @@ _You was once a strong warrior for the draconian race that lived in the end, how
 * Warrior: You deal extra damage with your sword due to your past being a warrior in the end.
 * Weakened Health: Due to your small nature, your health was weakened. you have two less hearts
 * Weapon of the End: As a member of the draconian army, you were blessed with your own sword and shield which were personalised for yourself
+
+***
+_This origin was made by Ghost Lights#5558 _
