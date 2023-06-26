@@ -17,3 +17,6 @@ _Archangels corrupted by the devil during the war. The curse stripped off their 
 * Translucent: The ghastly curse makes you slightly translucent.
 * Water Loathing: The density of water restricts your movements. You swim three times slower.
 * Weakened: The cold weakens your protection against the curse. The decay by the curse deals damage to you.
+
+***
+_This origin was made by !OHYtheAwesome#9282_
