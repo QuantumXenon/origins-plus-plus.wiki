@@ -18,3 +18,5 @@ _You are an illager experiment, something between their normal kind and the mass
 * Relatives: Other pillagers are passive towards you because you are a relative to them.
 * Tough: Your natural bulk gives you increased health and armor.
 * Undead Fighters: You can summon a vex to fight for you, but they will die after some time.
+
+***Overgrown#5799_
