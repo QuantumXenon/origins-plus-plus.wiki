@@ -14,3 +14,6 @@ _You are a spirit, lost in the overworld for reasons unknown to you. Your though
 * Shaking: You are always shaking. The thought of the approaching night always on your mind.
 * Morphing: You can switch between Small, Normal and Large size.
 * The Darkness: At night you are afraid of the dark, so you get slowness and weakness. (Unless you have night vision)
+
+***
+_This origin was made by Overgrown#5799_
