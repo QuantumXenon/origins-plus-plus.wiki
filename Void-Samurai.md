@@ -16,3 +16,6 @@ _A human trapped in the void for what felt like an eternity, who has finally ret
 * Magic Weakness: You take extra magic damage,
 * Purify: Your attacks link your target to the void, cleansing them of impurities
 * Nimble: You move a little faster than most
+
+***
+_This origin was made by Dimsunset#7190_
