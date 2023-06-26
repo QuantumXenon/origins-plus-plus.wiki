@@ -10,3 +10,6 @@ _Sprinter boi go zoom!_
 * Skinny: You have two less hearts than normal.
 * Sniper: You can use bows and crossbows to their maximum output, dealing more damage, knock back, and shooting from further away.
 * Steroids: [Save Toolbar Activator] If you are holding nothing in your main hand, you can restore 10 HP.
+
+***
+_This origin was made by Overgrown#5799_
