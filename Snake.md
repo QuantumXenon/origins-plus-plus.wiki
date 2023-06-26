@@ -7,3 +7,6 @@ _You are #1 snek now._
 * Snek Health: You have the health of a snek.
 * Intimidation!: You can intimidate your enemies by hissing.
 * Snekling Lunge: [Sneak + Jump] Sneks can lunge onto prey
+
+***
+_This origin was made by Palindrome#5286_
