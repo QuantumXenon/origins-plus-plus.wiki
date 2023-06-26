@@ -10,3 +10,6 @@ _You are an infinite shape. That is all._
 * Not Meant For Melee: You have Weakness 3.
 * Stolen Ability: Shoot a barrage of shulker bullets.
 * Warped Health: You only have 7 hearts.
+
+***
+_This origin was made by BlueBen8#8888_
