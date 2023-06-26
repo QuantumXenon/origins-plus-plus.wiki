@@ -18,3 +18,6 @@ _Archdemons exiled after the rebellion. Weakened by the retribution, the betraye
 * Predatory: "As a predatory demonic being, you can only consume the flesh of your prey.
 * Punished: The retribution has weakened you greatly. Explosions, magic and lightning bolts deal 3x damage to you.
 * Sluggish Arms: Your sluggish arms affect your break speed and attack speed by 25%
+
+***
+_This origin was made by !OHYtheAwesome#9282_
