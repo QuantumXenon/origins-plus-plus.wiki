@@ -9,3 +9,6 @@ _Like the feline and fox origins, but better._
 * Exhaustion: You get hungry faster.
 * Jump Boost: You can launch yourself extremely far due to your strong legs and nature.
 * Unrivaled Speed: As a special ability, you gain high speed for a short time
+
+***
+_This origin was made by Overgrown#5799_
