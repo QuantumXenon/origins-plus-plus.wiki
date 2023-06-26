@@ -9,3 +9,6 @@ _Oozy, fiery, bouncy, what's not to love?_
 * Like Lava: You move swiftly through lava.
 * Flexible: Kinetic damage is absorbed by your gelatinous form and does no harm to you.
 * Spicy Hands: Take a guess.
+
+***
+_This origin was made by agent#8449_
