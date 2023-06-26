@@ -12,3 +12,6 @@ _Rift Mages are known as 'The Immortals' in legends. Their control over space an
 * Picky: You can only eat ender pearls, as a half-enderman being.
 * Purpur Recipe: With an amethyst shard and stone bricks, you can create a purpur block.
 * Dissolving Skin: Water breaks down your skin, making you get hungry very fast. When there is no hunger to deplete, health will be taken instead.
+
+***
+_This origin was made by somnia ✦#3934_
