@@ -14,4 +14,4 @@ _Note: Some descriptions on the wiki might be out of date. Refer to the in-game 
 
 ***
 
-_Thanks to [Leo (aka OctoberPerson)](https://github.com/kgorins) for helping me to make the Wiki and [all the original creators](https://gist.github.com/QuantumXenon/a5639e49221abdb1dcd9009bcafa8a98) for the origins!_
+_Thanks to [Leo (aka OctoberPerson)](https://github.com/kgorins) for helping me to make the Wiki and [all the original creators](https://gist.github.com/QuantumXenon/d7ec9ceee0f8897410cff5088307f028) for the origins!_
