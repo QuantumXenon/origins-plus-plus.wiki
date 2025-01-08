@@ -4,7 +4,7 @@ _An evolved form of the inchling, adapted to the cold._
 
 **Powers:**
 * Blue Transparent Skin: Since you're made of ice you're blue and transparent!
-* Cold Buff: you are buffed in cold biomes.
+* Cold Buff: You are buffed in cold biomes.
 * At Home in the Tundra: You Deal more damage over all in cold biomes.
 * Snow Spawn: Since you're made of ice you spawn in a snow biome
 * Pyrophobia: You take double fire damage.
