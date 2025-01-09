@@ -1,10 +1,10 @@
 ![Logo Header](https://www.bisecthosting.com/images/CF/Origins_Plus_Plus/BH_NU_HEADER.png)
 
-Welcome to the Origins++ wiki!
+Welcome to the Origins++ Wiki!
 
-Use the sidebar to browse the origins to view their descriptions and powers.
+Use the sidebar to navigate and explore detailed descriptions and powers for each origin.
 
-_Note: Some descriptions on the wiki might be out of date. Refer to the in-game descriptions for the most up-to-date information._
+_Note: Some descriptions on the wiki may be outdated. For the most accurate information, please refer to the in-game descriptions._
 
 ***
 
@@ -14,4 +14,4 @@ _Note: Some descriptions on the wiki might be out of date. Refer to the in-game 
 
 ***
 
-_Thanks to [Leo (aka OctoberPerson)](https://github.com/kgorins) for helping me to make the Wiki and [all the original creators](https://gist.github.com/QuantumXenon/d7ec9ceee0f8897410cff5088307f028) for the origins!_
+_A big thank you to [Leo (aka OctoberPerson)](https://github.com/kgorins) for assisting in creating the Wiki and to [all the original creators](https://gist.github.com/QuantumXenon/d7ec9ceee0f8897410cff5088307f028) for their origins!_
