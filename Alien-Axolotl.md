@@ -5,6 +5,7 @@ _You are an alien that prays to the Golden Space Gods and has crash-landed onto 
 **Powers:**
 * Adapted Oceaner: You can naturally breathe underwater.
 * A Reminder: Touching a Kelp Plant gives you Regeneration, Blindness and Slowness II.
+* Britle Bones: You take more damage from falling and flying into blocks.
 * Comfort: You can't sleep above Y = 63!
 * Finally, Some Good Freaking Food: Dried Kelp gives more hunger.
 * Exalted Height: You are naturally three blocks tall.
