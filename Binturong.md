@@ -51,4 +51,4 @@ A binturong's thick hide means that they are immune to all types of thorns and s
 Binturongs are too weak to wear netherite armor.
 
 ***
-_This origin was made by Fintris#6067._
+_This origin was originally made by Fintris#6067._
