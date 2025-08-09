@@ -1,17 +1,33 @@
-Impact: ◉◉
+_As a descendant of the great Cthulhu, you wield ancient, otherworldly powers._
 
-_You are a descendant of Cthulhu._
+### Powers
 
-**Powers:**
-* Camouflage: You change the color of your skin if you are in water or on land.
-* More Appetite: You get hungry more often.
-* Fire Weakness: Fire represents everything you are against for, so it deals triple damage to you.
-* Gift Of The Skies: You can launch yourself in the air, in the direction you are looking at.
-* Extra Reach: You have extra reach.
-* Morphing: You can switch between Small, Normal and Large size
-* Amphibious: Since you have grown use to water, you get slowness on land (when it is not raining).
-* Water Lungs: You are granted with permanent Water Breathing.
-* Water Vision: You have perfect underwater vision.
+#### <u>Camouflage</u>
+You change the color of your skin if you are in water or on land.
+
+#### <u>More Appetite</u>
+You get hungry more often.
+
+#### <u>Fire Weakness</u>
+Fire represents everything you are against so it deals significantly more damage to you.
+
+#### <u>Gift Of The Skies</u>
+You can launch yourself in the air, in the direction you are looking at.
+
+#### <u>Extra Reach</u>
+You have extra reach.
+
+#### <u>Morphing</u>
+You can switch between small, normal and large sizes.
+
+#### <u>Amphibious</u>
+Since you have grown used to water, you get Slowness on land (when it is not raining).
+
+#### <u>Water Lungs</u>
+You are granted with permanent Water Breathing.
+
+#### <u>Water Vision</u>
+You have perfect underwater vision.
 
 ***
-_This origin was made by Overgrown#5799_
+_This origin was made by Overgrown#5799._

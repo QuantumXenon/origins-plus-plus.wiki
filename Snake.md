@@ -1,12 +1,18 @@
-Impact: ◉◉
-
 _You are #1 snek now._
 
- **Powers:**
-* Snek Bite: You are a poisonous snek.
-* Snek Health: You have the health of a snek.
-* Intimidation!: You can intimidate your enemies by hissing.
-* Snekling Lunge: [Sneak + Jump] Sneks can lunge onto prey
+### Powers
+
+#### <u>Snek Bite</u>
+You are a poisonous snek.
+
+#### <u>Snek Health</u>
+You have the health of a snek.
+
+#### <u>Intimidation!</u>
+You can intimidate your enemies by hissing.
+
+#### <u>Snekling Lunge</u>
+[Shift + Jump] Sneks can lunge onto prey.
 
 ***
-_This origin was made by Palindrome#5286_
+_This origin was made by Palindrome#5286._

@@ -1,13 +1,21 @@
-Impact: ◉◉◉
+_Spirits of players who died in the Nether, yearning to find a way back home._
 
-_Ghosts of players who died in the nether, the only thing these spirits can remember is that they were trying to find a way back home._
+### Powers
 
-**Powers:**
-* Fire Charge: You're able to shoot a fireball. The cooldown is drastically reduced in the nether.
-* Float: You can float (but it's too exhausting to fly for long).
-* Miserable: Your melee attacks are weaker due to your depressed nature.
-* Nether Phasing: Being a ghost you can phase through blocks, though you can only do this in the nether and you can't phase through obsidian.
-* Tall: You are slightly taller than the average player.
+#### <u>Fire Charge</u>
+You are able to shoot a fireball. The cooldown is drastically reduced in the Nether.
+
+#### <u>Float</u>
+[Save Toolbar Activator] You can float (but it is too exhausting to fly for long).
+
+#### <u>Miserable</u>
+Your melee attacks are weaker due to your depressed nature.
+
+#### <u>Nether Phasing</u>
+Being a ghost, you can phase through most blocks when you are in the Nether (this costs hunger and is toggled on when you have a red overlay).
+
+#### <u>Tall</u>
+You are slightly taller than the average player.
 
 ***
-_This origin was made by SneakyTurtle#0961_
+_This origin was made by SneakyTurtle#0961._

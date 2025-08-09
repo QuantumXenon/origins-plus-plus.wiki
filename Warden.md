@@ -1,10 +1,18 @@
-Impact: ◉◉◉
+_A formidable warden bearing traits of its ancient ancestry._
 
-_Your warden character has certain traits deriving from your ancestry._
+### Powers
 
-**Powers:**
-* Almost Blind: You cannot see very well as you have evolved to live in total darkness
-* Echolocation: You can shriek to detect nearby mobs and cause them to glow
-* Big and Strong: You have extra hearts and permanent strength
-* Phase: You can pass through blocks (but it's too unstable to phase for long).
-* Warden's Body: You are shaped like a warden: tall and wide.
+#### <u>Almost Blind</u>
+You cannot see well when not in darkness as you have evolved to live in pitch black. When in very dark spaces, you can see normally.
+
+#### <u>Echolocation</u>
+You can shriek to detect nearby mobs and cause them to glow.
+
+#### <u>Big and Strong</u>
+You have additional hearts and permanent Strength.
+
+#### <u>Phase</u>
+You can pass through blocks (but it is too unstable to phase for long).
+
+#### <u>Warden's Body</u>
+You are shaped like a warden: tall and wide.

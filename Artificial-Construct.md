@@ -1,16 +1,33 @@
-Impact: ◉◉◉
+_A creation born from the blend of simple redstone components and complex machinery to form a living being._
 
-_Constructs are a combination of simple redstone components and complicated machinery to make a functional living being._
+### Powers
 
-**Powers:**
-* Artificial Consciousness: You are a battery powered machine. This battery slowly runs our over time. As the battery decreases, you will start to move slower until you cannot move at all. You can refill this battery by placing coal in your offhand.
-* Built-In Dispenser: You can shoot arrows from your offhand.
-* Inorganic: Since you are a machine, you cannot heal naturally, but you can heal your self with iron nuggets (put an iron nugget in your offhand to consume it).
-* Gooey Interior: Due to a lot of your insides being made of slime and honey, you take slightly less fall damage.
-* Metal Shell: Your outer shell is made of metal, so you have some armor and a gray-ish tint.
-* Redstone Powered: You are unable to eat, but your hunger will never reach zero. You are also immune to poison.
-* Piston Arms: Due to having pistons in your arms you have extended reach.
-* Internal Compartment: You can store items in a chest-like compartment. These items do not drop on death.
+#### <u>Artificial Consciousness</u>
+You are a battery-powered machine. This battery slowly runs out over time. As the battery decreases, you will start to move slower until you cannot move at all. You can refill this battery by placing coal, charcoal, or redstone in your offhand.
+
+#### <u>Built-In Dispenser</u>
+You can shoot arrows from your offhand.
+
+#### <u>Inorganic</u>
+Since you are a machine, you cannot heal naturally, but you can heal yourself with iron nuggets (small increase) or iron/copper ingots (medium increase) in your offhand.
+
+#### <u>Gooey Interior</u>
+Due to a lot of your insides being made of slime and honey, you take slightly less fall damage.
+
+#### <u>Metal Shell</u>
+Your outer shell is made of metal, so you additional armor and a grayish tint.
+
+#### <u>Redstone Powered</u>
+You are unable to eat, but your hunger will never reach zero. You are also immune to Poison.
+
+#### <u>Piston Arms</u>
+Due to having pistons in your arms, you have extended reach.
+
+#### <u>Internal Compartment</u>
+You can store items in a chest-like compartment. These items do not drop on death.
+
+#### <u>No Need For Air</u>
+You do not require air to survive, allowing you to survive underwater indefinitely.
 
 ***
-_This origin was made by DOgDemO#3383_
+_This origin was made by DOgDemO#3383._

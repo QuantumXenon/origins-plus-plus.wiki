@@ -1,14 +1,24 @@
-Impact: ◉◉◉
+_A small arcane creature, protected by a strange magical spell. You do not know where you came from; you just know you exist._
 
-_You're a small arcane creature, protected by a strange magical spell. You don't know where you came from, you just know you exist._
+### Powers
 
-**Powers:**
-* Punching Bag: Being hit so many times has weakened you a lot. You have 3 less hearts, and deal 40% less damage.
-* Magical Conductor: Your body needs magic to live! Wearing any type of armor that isn't gold will slowly wither you away. Since golden armor is very weak, you've come up with a solution. By using gold blocks instead of gold ingots, you can make a reinforced golden armor piece.
-* Curse of Decay: Wearing, holding, or being hit by anything with a curse enchantment will affect you with Wither.
-* Dwarf-like stature: You're about 1.4 blocks tall.
-* Empowered: While wearing a full set of armor with Thorns 3, you receive 40% less damage.
-* Piercing Thorns: You're protected by a strange magical aura. When hit, the attacker will get damaged by one heart, this cannot be blocked by any type of armor or shield. You're also immune to thorns based damage.
+#### <u>Magical Conductor</u>
+Your body needs magic to live! Wearing any type of armor that is not golden will slowly wither you away. Since golden armor is very weak, you have come up with a solution. By using gold blocks instead of gold ingots, you can make a reinforced golden armor piece.
+
+#### <u>Curse of Decay</u>
+Wearing, holding, or being hit by anything with a curse enchantment will affect you with Wither.
+
+#### <u>Dwarf-Like Stature</u>
+You are shorter than humans.
+
+#### <u>Empowered</u>
+While wearing a full set of armor with Thorns III, you receive 40% less damage.
+
+#### <u>Punching Bag</u>
+Being hit so many times has significantly weakened you, so you deal less damage.
+
+#### <u>Piercing Thorns</u>
+You are protected by a strange magical aura. When hit, the attacker will get damaged by one heart; this cannot be blocked by any type of armor or shield. You are also immune to thorns-based damage.
 
 ***
-_This origin was made by Beacon#4672_
+_This origin was made by Beacon#4672._

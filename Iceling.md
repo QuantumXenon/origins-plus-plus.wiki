@@ -1,20 +1,42 @@
-Impact: ◉◉◉
+_An evolved form of the inchling, perfectly suited to the cold._
 
-_An evolved form of the inchling, adapted to the cold._
+### Powers
 
-**Powers:**
-* Blue Transparent Skin: Since you're made of ice you're blue and transparent!
-* Cold Buff: You are buffed in cold biomes.
-* At Home in the Tundra: You Deal more damage over all in cold biomes.
-* Snow Spawn: Since you're made of ice you spawn in a snow biome
-* Pyrophobia: You take double fire damage.
-* Frosty Touch: You're able to collect snow and with your bare hands.
-* Heat Exhaustion: Your body doesn't like warm environments making you loose hunger faster when in warm biomes like Deserts or the Nether.
-* Small: Since you're small you are immune to multiple things
-* Small Appetite: As you are smaller, you do not need to eat as much.
-* Ice Shooter: you can shoot shards of ice
-* Inchling-Sized: You're inchling sized!
-* Water Breath: You get water breathing. 
+#### <u>Blue Transparent Skin</u>
+Since you are made of ice, you are blue and transparent!
+
+#### <u>Cold Buff</u>
+you are buffed in cold biomes.
+
+#### <u>At Home in the Tundra</u>
+You deal more damage in cold biomes.
+
+#### <u>Pyrophobia</u>
+You take much more fire damage.
+
+#### <u>Frosty Touch</u>
+You are able to collect snow and ice with your bare hands.
+
+#### <u>Heat Exhaustion</u>
+Your body does not like warm environments making you loose hunger faster when in warm biomes like deserts or the Nether.
+
+#### <u>Small</u>
+Since you are small, you are immune to cacti, sweet berries, and Thorns.
+
+#### <u>Small Appetite</u>
+As you are smaller, you do not need to eat as much.
+
+#### <u>Ice Shooter</u>
+You can shoot shards of ice.
+
+#### <u>Inchling-Sized</u>
+You are inchling-sized!
+
+#### <u>Snow Spawn</u>
+Since you are made of ice, you spawn in a snowy biome.
+
+#### <u>Water Breath</u>
+You get Water Breathing as you have no nose.
 
 ***
-_This origin was made by ArcticBonn#0648_
+_This origin was made by ArcticBonn#0648._

@@ -1,14 +1,24 @@
-Impact: ◉
+_Heir to a long lineage of skilled artisans and knights, you excel in craftsmanship._
 
-_You are the heir of a long lineage of craftsmen and knights, so you are proficient in arts and crafts._
+### Powers
 
-**Powers:**
-* Axe Wielder: Learning from your family, you learned how to use axes more proficiently than others.
-* Crafting On The Road: Due to your specialization in crafting you don't require a crafting table to craft, being able to summon a crafting GUI.
-* Homely Forge: Spending your time on the forge you became immune to heat and fire. You still take damage in lava.
-* Natural Fear: You take more damage from your natural enemy, the Pillagers.
-* Villager's Instinct: However much you train, you aren't able to get over your fear of the undead.
-* Sheltered Villager: You lived a sheltered life, as such you didn't leave the village growing up. You spawn in a village.
+#### <u>Axe Wielder</u>
+Learning from your family, you learnt how to use axes more proficiently than others.
+
+#### <u>Crafting On The Road</u>
+Due to your specialization in crafting, you do not require a crafting table to craft, being able to summon a crafting GUI.
+
+#### <u>Homely Forge </u>
+Spending your time in the forge, you became immune to heat and fire. You still take damage in lava.
+
+#### <u>Natural Fear</u>
+You take more damage from your natural enemy, the Pillagers.
+
+#### <u>Villager's Instinct</u>
+However much you train, you are not able to get over your fear of the undead.
+
+#### <u>Sheltered Villager</u>
+You lived a sheltered life; you never left the village growing up, so you spawn in a village.
 
 ***
-_This origin was made by AshBuny (PMC)_
+_This origin was made by AshBuny (PMC)._

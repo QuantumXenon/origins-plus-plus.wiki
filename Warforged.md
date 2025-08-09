@@ -1,12 +1,18 @@
-Impact: ◉◉◉
+_Created as weapons of war, these sentient beings of wood and metal now seek purpose beyond battle._
 
-_Warforged are made from wood and metal, but they can feel pain and emotion. Built as weapons, they must now find a purpose beyond war._
+### Powers
 
-**Powers:**
-* Robotic Body: You're immune to poison
-* Rust: You start to rust when wet, causing you to get weakness and slowness in water.
-* Night Vision: You have night vision, allowing you to see in the dark
-* Weaponized Body: Your body is a weapon, allowing you to do more damage to enemies
+#### <u>Robotic Body</u>
+You are immune to Poison.
+
+#### <u>Rust</u>
+You start to rust when wet, causing you to get Slowness and Weakness in water.
+
+#### <u>Night Vision</u>
+You have night vision, allowing you to see in the dark.
+
+#### <u>Weaponized Body</u>
+Your body is a weapon, allowing you to do more damage to enemies.
 
 ***
-_This origin was made by Tetromine#2313_
+_This origin was made by Tetromine#2313._

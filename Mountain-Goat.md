@@ -1,12 +1,18 @@
-Impact: ◉
+_Fiercely territorial, they often ram unfamiliar people off of their cliff habitats._
 
-_Protective of their homes, they often ram unfamiliar people off cliffs where they live._
+### Powers
 
-**Powers:**
-* High Jump: You can activate a higher jump, but you'll lose hunger a lot faster. You also take extra fire damage.
-* Ram: You're able to lunge forward at a high speed. Attacking something while lunging at it will deal extra damage and knock it into the air.
-* Thick Coat: It's easier to live in colder biomes with your thick wool coat, making you faster. In hot biomes however, you overheat and become slower.
-* Tough: You have 3 extra hearts.
+#### <u>High Jump</u>
+You can activate a higher jump, but you lose hunger a lot faster. You also take extra fire damage.
+
+#### <u>Ram</u>
+You are able to lunge forward at a high speed. Attacking something while lunging at it will deal extra damage and knock it into the air.
+
+#### <u>Thick Coat</u>
+It is easier to live in colder biomes with your thick wool coat, making you faster. In hot biomes, however, you overheat and become slower.
+
+#### <u>Tough</u>
+You have more health than a human.
 
 ***
-_This origin was made by SneakyTurtle#0961_
+_This origin was made by SneakyTurtle#0961._

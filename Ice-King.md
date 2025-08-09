@@ -1,18 +1,36 @@
-Impact: ◉◉◉
+_Hailing from the frozen north and descending from the legendary Ice Queen, you has grown accustomed to the cold._
 
-_Born in the frozen north, and a descendant of the ice queen, the ice king has grown accustomed to the cold._
+### Powers
 
-**Powers:**
-* Blue Skin: Since you're made of ice you're blue and slightly transparent!
-* At Home: When you are in any cold biome, you will get buffs.
-* Freeze Immune: You don't take any freezing damage.
-* Frostbreath: You Breathe ICE!
-* Frostwalker: You can toggle frost walker, with a 3 minute stamina, than a recharge time.
-* BEST BUDDIES!: You will heal when near a snow golem
-* Heat Stroke: Your body doesn't like warm environments making you loose hunger faster, and be more weak.
-* Pyrophobia: You take more damage from everything fire, including lava, lightning, explosions, and fireworks.
-* Melting and Freezing: When you respawn, your size gets randomly chosen between 3 and 1 blocks tall. Your max health is affected by your size as well.
-* Frost Appearing: Warp to the entity you are looking at. If you miss then it will warp you to the closest entity.
+#### <u>Blue Skin</u>
+Since you are made of ice, you are blue and slightly transparent!
+
+#### <u>At Home</u>
+When you are in any cold biome, you will get buffs.
+
+#### <u>Freeze Immune</u>
+You do not take any freezing damage.
+
+#### <u>Frost-Breath</u>
+You Breathe ICE!
+
+#### <u>Frost Walker</u>
+You can toggle frost walker for three minutes, with a cooldown.
+
+#### <u>BEST BUDDIES!</u>
+You will heal when near a snow golem.
+
+#### <u>Heat Stroke</u>
+Your body does not like warm environments, making you lose hunger faster and making your body weaker.
+
+#### <u>Pyrophobia</u>
+You take more damage from everything fire, including lava, lightning, explosions, and fireworks.
+
+#### <u>Melting and Freezing</u>
+When you respawn, your size gets randomly chosen between one and three blocks tall. Your max health is affected by your size as well.
+
+#### <u>Frost Appearing</u>
+Warp to the entity you are looking at. If you miss, then you will warp to the closest entity instead.
 
 ***
-_This origin was made by E_da_gamer#1541_
+_This origin was made by E_da_gamer#1541._

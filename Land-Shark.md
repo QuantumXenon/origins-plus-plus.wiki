@@ -1,14 +1,24 @@
-Impact: ◉◉
+_A ferocious predator at home in both water and land._
 
-_A shark that can survive both in water and on land._
+### Powers
 
-**Powers:**
-* Fins: You get slowness 2 while on land.
-* Gill-Lungs: You can breathe on land and in water.
-* Greedy: You get hungry 1.5x faster, and get the hunger effect on land.
-* Lunge: Lunge forward, acts like riptide.
-* Razor Teeth: You do +3 attack damage.
-* Speedy Boi: You get dolphins grace while submerged in water.
+#### <u>Fins</u>
+You get Slowness II while on land.
+
+#### <u>Gill-Lungs</u>
+You can breathe on land and in water.
+
+#### <u>Greedy</u>
+You get hungry faster and get the Hunger status effect on land.
+
+#### <u>Lunge</u>
+Lunge forwards (acts like Riptide).
+
+#### <u>Razor Teeth</u>
+You deal extra attack damage.
+
+#### <u>Speedy Boi</u>
+You get Dolphins Grace while submerged in water.
 
 ***
-_This origin was made by BlueBen8#8888_
+_This origin was made by BlueBen8#8888._

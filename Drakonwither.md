@@ -1,13 +1,12 @@
-Impact: ◉◉
+_The child of the Wither and the Ender Dragon, you are an unnatural anomaly full of powers unknown to man. Alive for hundreds of years and once worshipped by many._
 
-_The child of the wither and the dragon. You are an unnatural anomaly full of powers unknown to man. Alive for hundreds of years and once worshiped by many._
+### Powers
 
-**Powers:**
-* Carnivore: Your diet is restricted to meat, you can't eat vegetables.
-* Gift of the Winds: Every 30 seconds, you are able to launch about 20 blocks up into the air.
-* Winged: You have Elytra wings without needing to equip any.
-* Wither Immunity: You are immune to the wither effect thanks to your (part) wither heritage.
-* Wither Skull: You can shoot a wither skull thanks to your wither heritage.
+#### <u>Wither Immunity</u>
+You are immune to the Wither effect thanks to your (part) wither heritage.
+
+#### <u>Wither Skull</u>
+You can shoot a wither skull where you are looking.
 
 ***
-_This origin was made by LordEnder_Kitty#1078_
+_This origin was made by LordEnder_Kitty#1078._

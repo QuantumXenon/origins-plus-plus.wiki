@@ -1,12 +1,18 @@
-Impact: ◉◉◉
+_A hybrid entity with the power of both human and wither lineage._
 
-_You are half-human, half-wither._
+### Powers
 
-**Powers:**
-* Unstable Soul: Because your body is half-wither, your Soul needs more energy to stay stable.
-* Wither Immunity: You are immune to the effects of other withers.
-* Hungry: You feed off the souls of those you kill.
-* Wither Skull: Shoot wither skulls at your target.
+#### <u>Unstable Soul</u>
+Because your body is half-wither, your soul needs more energy to stay stable.
+
+#### <u>Wither Immunity</u>
+You are immune to the effects of other withers.
+
+#### <u>Hungry</u>
+You feed off the souls of those you kill.
+
+#### <u>Wither Skull</u>
+Shoot wither skulls at your target.
 
 ***
-_This origin was made by TrolLikesPizza#6209_
+_This origin was made by TrolLikesPizza#6209._

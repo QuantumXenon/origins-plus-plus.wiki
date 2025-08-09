@@ -1,15 +1,24 @@
-Impact: ◉◉◉
+_Ethereal aquatic creatures that paralyze prey with venomous stings._
 
-_Jellyfish are creatures which use their stings to paralyze and poison their prey._
+### Powers
 
-**Powers:**
-* Aquatic Agriculture: You find dried kelp delicious and nutritious!
-* Dry: You'll dry out if you're to long out of water.
-* Hold Breath: While underwater to hold your breath for 5 minutes and walk on land. You'll still get dry after some time.
-* Little Blob: You are a tiny little blob.
-* Ship Dweller: You spawn in shipwrecks.
-* Stinger: Your touch paralyzes and poisons upon contact.
-* Water Vision: You can see perfectly underwater.
+#### <u>Aquatic Agriculture</u>
+You find dried kelp delicious and nutritious!
+
+#### <u>Dry</u>
+You dry out if you are out of water for too long.
+
+#### <u>Little Blob</u>
+You are a tiny little blob.
+
+#### <u>Ship Dweller</u>
+You spawn in warm oceans.
+
+#### <u>Stinger</u>
+Your touch paralyzes and poisons upon contact.
+
+#### <u>Water Vision</u>
+You can see perfectly underwater.
 
 ***
-_This origin was made by Overgrown#5799_
+_This origin was made by Overgrown#5799._

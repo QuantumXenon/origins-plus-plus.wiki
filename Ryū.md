@@ -1,20 +1,42 @@
-Impact: ◉◉◉
+_A celestial being born of divine origins, embodying majesty and power._
 
-_You are a legendary creature born from the heavens._
+### Powers
 
-**Powers:**
-* All Knowing: Because you are a dragon, you have better vision. You can see mobs within a 25-block radius for a short time
-* Better Odds: You're used to most harming potions, you have a 50% chance to not take damage from poison, harming, or weakness potions.
-* Big Body: You're 2.5 blocks tall.
-* Dark Color: Your scales are tinted gray, making you appear with a slight gray color.
-* Friendly Eyes: Endermen are used to you, looking at an enderman will not anger them.
-* Healing Potions?: You're only used to potions that cause damage; healing potions won't affect you.
-* Heavy Scales: You struggle to stay afloat when your health or hunger is too low, or when you're wearing heavy armor.
-* Lift Off: You're able to launch yourself into the air.
-* Natural Protection: Your scales provide natural protection, giving you 2 more hearts.
-* So Much Weight: Because you're heavier, you take more fall damage.
-* Sparkly: Your scales reflect in the light.
-* Winged Boost: You can propel yourself forward with your wings to get high speed.
+#### <u>All Knowing</u>
+Because you are a type of dragon, you have better vision. You can see mobs within a 32-block radius for a short time.
+
+#### <u>Better Odds</u>
+You are used to Poison, Slowness, and Weakness potions, so you have a chance to be cleansed of their effects.
+
+#### <u>Big Body</u>
+You are taller than humans.
+
+#### <u>Dark Color</u>
+Your scales are tinted gray, making you appear with a slight gray color.
+
+#### <u>Friendly Eyes</u>
+Endermen are used to you, so looking at an enderman will not anger them.
+
+#### <u>Healing Potions?</u>
+You are only used to potions that cause damage; healing potions do not affect you.
+
+#### <u>Heavy Scales</u>
+Your winged boost is reduced when your health or hunger is too low.
+
+#### <u>Lift Off</u>
+You are able to launch yourself into the air.
+
+#### <u>Natural Protection</u>
+Your scales provide natural protection, giving you additional health.
+
+#### <u>So Much Weight</u>
+Because you are heavier, you take more fall damage.
+
+#### <u>Sparkly</u>
+Your scales reflect in the light.
+
+#### <u>Winged Boost</u>
+You can propel yourself forward with your wings to get high speed.
 
 ***
-_This origin was made by Overgrown#5799_
+_This origin was made by Overgrown#5799._
