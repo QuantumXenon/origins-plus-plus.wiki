@@ -20,4 +20,4 @@ _These folks specialize in magic that utilize all types of various elements, som
 - Untrained Warrior: You're not very good with physical weapons so you have permanent weakness 2 when using swords or axes
 
 ***
-_This origin was made by QuackMeansQuack#3162_
+_This origin was made by Matt-E🍉🍉🍉#2152_
