@@ -33,4 +33,4 @@ Flame particles emit from your body.
 Your body is made up of flames, so it can set enemies on fire just by punching them, and you have flames around you.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
