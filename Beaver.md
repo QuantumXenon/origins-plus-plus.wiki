@@ -21,4 +21,4 @@ You deal extra damage due to your sharp teeth
 You can store precious items in your mouth that do not drop on death.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
