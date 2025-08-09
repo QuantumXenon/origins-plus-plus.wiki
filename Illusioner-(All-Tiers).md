@@ -1,6 +1,4 @@
 ## Illusioner Novice
-Impact: ◉◉◉
-
 _You were made but never used so now it's time to take revenge! (Evolve with 'Take Aim')_
 
 **Powers:**
@@ -14,8 +12,6 @@ _You were made but never used so now it's time to take revenge! (Evolve with 'Ta
 ***
 
 ## Illusioner Apprentice
-Impact: ◉◉◉
-
 _After mastering the art of the bow, you have become an Illusioner Apprentice have now unlocked new powers (Evolve with 'We Need to Go Deeper')_
 
 **Powers:**
@@ -30,8 +26,6 @@ _After mastering the art of the bow, you have become an Illusioner Apprentice ha
 ***
 
 ## Illusioner Master
-Impact: ◉◉◉
-
 _You have mastered the art of illusion and have unlocked your true potential_
 
 **Powers:**
@@ -44,4 +38,4 @@ _You have mastered the art of illusion and have unlocked your true potential_
 - Pillager Hate: Because you are a pillager, villagers won't trade with you
 
 ***
-_This origin was made by allo#9733_
+_This origin was made by allo#9733._
