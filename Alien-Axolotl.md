@@ -45,4 +45,4 @@ Natural slight speed boost.
 You take increased damage from weapons enchanted with Bane of Arthropods.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
