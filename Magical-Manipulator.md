@@ -1,23 +1,30 @@
-Impact: ◉◉◉
+_Specialists in elemental magic, harnessing the energies of the creatures and environment around you._
 
-_These folks specialize in magic that utilize all types of various elements, some of which you can find from the creatures and environment around you, while others you create yourself._
+### Powers
 
-**Powers:**
+#### <u>Magic Wielder</u>
+You can wield various types of magical attacks. Cycle through the different abilities by using [Secondary]. Use [Primary] to activate an ability. Every ability uses up a specific ammo type (see below)—put items in your offhand to be used as ammo.
 
-* Magic Wielder: You can wield various types of magical attacks. Cycle through the different abilities by using [Secondary], and use [Sneak] too to cycle in the opposite direction. Use [Primary] to activate an ability. Every ability uses up a specific ammo type (see below) - put items in your offhand to be use as ammo.
-> OFFENSIVE ABILITIES: 
+> OFFENSIVE ABILITIES:
 - Anti-Gravity Arrow (Ammo: 1 Arrow)
 - Ghast Fireball (Ammo: 1 Fire Charge)
 - Spectral Energy Shot (Ammo: 1 Block Glowstone)
 - Ender-Dragon Fireball (Ammo: 3 Dragon’s Breath)
 
-> DEFENSIVE ABILITIES: 
+> DEFENSIVE ABILITIES:
 - Dirt Enclosure: (Ammo: 16 Dirt)
 - Energy Shield: (Ammo: 1 Golden Apple)
 - Resistance Buff: (Ammo: 1 Shield)
-- Golem Reinforcement: (Ammo: 1 Iron Block
-- Agility Over Defense: You prefer being able to move around rather than wearing heavy armour. You cannot wear chestplates or leggings of any kind. However, your base movement speed is higher than that of a normal player.
-- Untrained Warrior: You're not very good with physical weapons so you have permanent weakness 2 when using swords or axes
+- Golem Reinforcement: (Ammo: 1 Iron Block)
+
+#### <u>Spell Ingredient</u>
+You cannot eat golden apples as you use them for your spells.
+
+#### <u>Agility Over Defense</u>
+You prefer being able to move around rather than wearing heavy armor. You cannot wear chestplates or leggings of any kind. However, your base movement speed is higher than that of a normal player.
+
+#### <u>Untrained Warrior</u>
+You are not very good with physical weapons, so you have permanent Weakness II when using swords or axes.
 
 ***
-_This origin was made by Matt-E🍉🍉🍉#2152_
+_This origin was made by Matt-E🍉🍉🍉#2152._
