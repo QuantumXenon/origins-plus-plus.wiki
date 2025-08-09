@@ -69,4 +69,4 @@ Due to you being made out of bedrock, you deal extra damage when using your fist
 The sun is too bright for your cave-adapted eyes.
 
 ***
-_This origin was made by DarkStarEch0#6328._
+_This origin was originally made by DarkStarEch0#6328._
