@@ -1,26 +1,26 @@
-_A small yet venomous cobra, ready to strike with its poisonous fangs._
+A small yet venomous cobra, ready to strike with its poisonous fangs.
 
 ### Powers
 
-#### <u>Cobra's Touch</u>
+- `Cobra's Touch` ::
 To defend yourself, you poison people you attack.
 
-#### <u>Cold Weakness</u>
+- `Cold Weakness` ::
 You do not like cold. Staying in a cold place will start to lower your temperature. A 'Cold' bar will start to increase. Having some Cold will give you Slowness plus slightly blue skin. Reaching max Cold will increase the Slowness level and blue tone, and you will start to take damage. Cold will naturally decrease after leaving the cold place.
 
-#### <u>Green Skin</u>
+- `Green Skin` ::
 Your skin has turned green from the mass of scales covering your body.
 
-#### <u>One Block Tall</u>
+- `One Block Tall` ::
 You are one block tall.
 
-#### <u>Poison Shot</u>
+- `Poison Shot` ::
 Shoots a Poison Arrow wherever you are looking at.
 
-#### <u>Scale Armor</u>
+- `Scale Armor` ::
 Your scales provide natural protection, giving you a slight armor boost.
 
-#### <u>Heat Strength</u>
+- `Heat Strength` ::
 You are naturally stronger because of the heat; you gain Strength during the day and in the Nether.
 
 ***

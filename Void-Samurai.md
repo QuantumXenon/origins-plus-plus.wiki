@@ -1,44 +1,44 @@
-_A human trapped in the void for what felt like an eternity, who has finally returned, (but only partially)..._
+A human trapped in the void for what felt like an eternity, who has finally returned, (but only partially)...
 
 ### Powers
 
-#### <u>I Need to be Nimble!</u>
+- `I Need to be Nimble!` ::
 You cannot use armor with protection values above chainmail.
 
-#### <u>Channel Divinity</u>
+- `Channel Divinity` ::
 When crouched, you regain divinity, which is used to use your abilities and enhanced attacks (you cannot attack during this time).
 
-#### <u>Curse of Tangibility</u>
+- `Curse of Tangibility` ::
 When under the effect of Slowness, you get Weakness 100.
 
-#### <u>Displace</u>
+- `Displace` ::
 You can become invisible for a short while.
 
-#### <u>Intangible</u>
+- `Intangible` ::
 Automatically dodges the first attack you receive (with a cooldown).
 
-#### <u>Frail</u>
+- `Frail` ::
 You have slightly less health than a human.
 
-#### <u>No Food</u>
+- `No Food` ::
 You cannot eat food.
 
-#### <u>Magic-Less</u>
+- `Magic-Less` ::
 You are unable to use potions.
 
-#### <u>Viscous Strikes</u>
+- `Viscous Strikes` ::
 Your attacks deal extra damage.
 
-#### <u>Magic Weakness</u>
+- `Magic Weakness` ::
 You take extra magic damage.
 
-#### <u>Purify</u>
+- `Purify` ::
 Your attacks link your target to the void, cleansing them of impurities.
 
-#### <u>Nimble</u>
+- `Nimble` ::
 You move a little faster than most
 
-#### <u>Shields? Useless!</u>
+- `Shields? Useless!` ::
 You cannot use shields or ranged weapons.
 
 ***

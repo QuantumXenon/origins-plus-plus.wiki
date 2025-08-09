@@ -1,32 +1,32 @@
-_An evil practitioner of dark magic, driven by hatred for happiness and life itself._
+An evil practitioner of dark magic, driven by hatred for happiness and life itself.
 
 ### Powers
 
-#### <u>Weak</u>
+- `Weak` ::
 You deal significantly less physical damage.
 
-#### <u>Dislocate</u>
+- `Dislocate` ::
 You can teleport anywhere within a 25-block range.
 
-#### <u>Disruption</u>
+- `Disruption` ::
 Attack spell that crushes enemies.
 
-#### <u>I Need More HP!</u>
+- `I Need More HP!` ::
 You have much less health than a human.
 
-#### <u>Hidden Knowledge</u>
+- `Hidden Knowledge` ::
 [Primary] + [Shift] You can turn a book in your offhand into a Mage Spell Book.
 
-#### <u>Unskilled</u>
+- `Unskilled` ::
 You cannot use ranged weapons.
 
-#### <u>Recover</u>
+- `Recover` ::
 [Secondary + Shift] Use mana to heal yourself.
 
-#### <u>Mana Bar</u>
+- `Mana Bar` ::
 You have a mana bar that can be used to cast spells. If you run out of mana, you die.
 
-#### <u>Slow Mage</u>
+- `Slow Mage` ::
 You have permanent Slowness.
 
 ***

@@ -1,41 +1,41 @@
-_A celestial being born of divine origins, embodying majesty and power._
+A celestial being born of divine origins, embodying majesty and power.
 
 ### Powers
 
-#### <u>All Knowing</u>
+- `All Knowing` ::
 Because you are a type of dragon, you have better vision. You can see mobs within a 32-block radius for a short time.
 
-#### <u>Better Odds</u>
+- `Better Odds` ::
 You are used to Poison, Slowness, and Weakness potions, so you have a chance to be cleansed of their effects.
 
-#### <u>Big Body</u>
+- `Big Body` ::
 You are taller than humans.
 
-#### <u>Dark Color</u>
+- `Dark Color` ::
 Your scales are tinted gray, making you appear with a slight gray color.
 
-#### <u>Friendly Eyes</u>
+- `Friendly Eyes` ::
 Endermen are used to you, so looking at an enderman will not anger them.
 
-#### <u>Healing Potions?</u>
+- `Healing Potions?` ::
 You are only used to potions that cause damage; healing potions do not affect you.
 
-#### <u>Heavy Scales</u>
+- `Heavy Scales` ::
 Your winged boost is reduced when your health or hunger is too low.
 
-#### <u>Lift Off</u>
+- `Lift Off` ::
 You are able to launch yourself into the air.
 
-#### <u>Natural Protection</u>
+- `Natural Protection` ::
 Your scales provide natural protection, giving you additional health.
 
-#### <u>So Much Weight</u>
+- `So Much Weight` ::
 Because you are heavier, you take more fall damage.
 
-#### <u>Sparkly</u>
+- `Sparkly` ::
 Your scales reflect in the light.
 
-#### <u>Winged Boost</u>
+- `Winged Boost` ::
 You can propel yourself forward with your wings to get high speed.
 
 ***

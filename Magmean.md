@@ -1,26 +1,26 @@
-_Oozy, fiery, bouncy—what's not to love?_
+Oozy, fiery, bouncy—what's not to love?
 
 ### Powers
 
-#### <u>Internal Furnace</u>
+- `Internal Furnace` ::
 Your body cannot digest any kind of food, only absorb lava.
 
-#### <u>Bouncy</u>
+- `Bouncy` ::
 You bounce on any block (as if it was a slime block)
 
-#### <u>Fissile</u>
+- `Fissile` ::
 When hit, you have a small chance of dropping magma cream.
 
-#### <u>External Fuel Source</u>
+- `External Fuel Source` ::
 While unable to eat typical foods, by submerging yourself in lava, you can refuel.
 
-#### <u>Like Lava</u>
+- `Like Lava` ::
 You move swiftly through lava.
 
-#### <u>Flexible</u>
+- `Flexible` ::
 Kinetic damage is absorbed by your gelatinous form and does no harm to you.
 
-#### <u>Spicy Hands</u>
+- `Spicy Hands` ::
 Take a guess.
 
 ***

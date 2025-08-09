@@ -1,17 +1,17 @@
-_Your frog character has certain traits deriving from your frog ancestry._
+Your frog character has certain traits deriving from your frog ancestry.
 
 ### Powers
 
-#### <u>Dehydration</u>
+- `Dehydration` ::
 When you are exposed to the sun, you will dehydrate and start to burn if exposed for too long. You can rehydrate in water.
 
-#### <u>Jump</u>
+- `Jump` ::
 You can jump high.
 
-#### <u>Powerful Toxin</u>
+- `Powerful Toxin` ::
 Your skin produces a toxin that you can use to poison others.
 
-#### <u>Amphibian</u>
+- `Amphibian` ::
 You can breathe underwater.
 
 ***

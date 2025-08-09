@@ -1,32 +1,32 @@
-_Graceful aquatic creatures known for their playful nature and affinity for the ocean._
+Graceful aquatic creatures known for their playful nature and affinity for the ocean.
 
 ### Powers
 
-#### <u>Water Particles</u>
+- `Water Particles` ::
 Since you are in the water so much, you get bubble particles around you.
 
-#### <u>Pescatarian</u>
+- `Pescatarian` ::
 You can only eat fish, but it gives a lot more hunger bars than usual.
 
-#### <u>Ocean Spawn</u>
+- `Ocean Spawn` ::
 Your natural spawn is in the ocean.
 
-#### <u>Dolphin Jump</u>
+- `Dolphin Jump` ::
 Like a dolphin, you can jump out of the water.
 
-#### <u>Slow and Weak on Land</u>
+- `Slow and Weak on Land` ::
 Because you are not used to being on land, you get Slowness and Weakness while not in water.
 
-#### <u>Fast Swimmer</u>
+- `Fast Swimmer` ::
 Dolphins are really fast swimmers, causing you to have Speed II while in water.
 
-#### <u>Dolphin Wrangler</u>
+- `Dolphin Wrangler` ::
 Dolphins usually travel in groups, causing you to be able to spawn a dolphin.
 
-#### <u>Water Breathing</u>
+- `Water Breathing` ::
 Due to the way your lungs are formed, you can hold your breath underwater permanently.
 
-#### <u>Water Vision</u>
+- `Water Vision` ::
 Dolphins can see underwater due to the way their eyes were made.
 
 ***

@@ -1,29 +1,29 @@
-_Dark Inquisitors made with eldritch and draconic magic to hunt demons and the undead. You are what we in the biz call 'chaotic good'; however, beware that, when fighting monsters, you yourself do not become a monster..._
+Dark Inquisitors made with eldritch and draconic magic to hunt demons and the undead. You are what we in the biz call 'chaotic good'; however, beware that, when fighting monsters, you yourself do not become a monster...
 
 ### Powers
 
-#### <u>Anoxic</u>
+- `Anoxic` ::
 You are made to hunt monsters on foreign worlds; thus, you do not need oxygen.
 
-#### <u>Chimeric</u>
+- `Chimeric` ::
 You are heavily mutated and made for high-risk combat; you avoid using shields as they slow you down. Fire is something you need to deal with as you are critically weak to it.
 
-#### <u>Miasma</u>
+- `Miasma` ::
 Let loose your bioweapon to rot away whatever caught your ire.
 
-#### <u>Pathophagy</u>
+- `Pathophagy` ::
 You are made to directly absorb material to repair yourself. Hurting something will restore hunger; however, you cannot eat normal food as you are a synthetic creature.
 
-#### <u>Phase Shift</u>
+- `Phase Shift` ::
 You teleport after taking damage (up to once per minute).
 
-#### <u>Schrödinger's Vitality</u>
+- `Schrödinger's Vitality` ::
 Your HP is cut in half under the sun, as it is uncertain if your biology is living or dead.
 
-#### <u>Unstable</u>
+- `Unstable` ::
 Made to adapt, you take in potion effects one level stronger; however, this also applies to negative ones, as you seem to be defective.
 
-#### <u>Xenite Implants</u>
+- `Xenite Implants` ::
 Eldritch metal cancels out any G-forces on your body, making you immune to fall damage.
 
 ***

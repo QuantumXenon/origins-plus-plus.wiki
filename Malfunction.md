@@ -1,20 +1,20 @@
-_A glitch in the matrix has given you stupidly useful trolling powers._
+A glitch in the matrix has given you stupidly useful trolling powers.
 
 ### Powers
 
-#### <u>Entity Teleportation</u>
+- `Entity Teleportation` ::
 [Save Toolbar Activator] You can teleport the last entity you punched to you. Use [Shift] too to teleport to it instead.
 
-#### <u>Float</u>
+- `Float` ::
 You can float (but it is too exhausting to fly for long).
 
-#### <u>Aura</u>
+- `Aura` ::
 You naturally have particles around you.
 
-#### <u>Phase</u>
+- `Phase` ::
 You can pass through blocks (but it is too unstable to phase for long).
 
-#### <u>Unstable Teleportation</u>
+- `Unstable Teleportation` ::
 When you take damage from anything (other than water), you randomly teleport nearby.
 
 ***

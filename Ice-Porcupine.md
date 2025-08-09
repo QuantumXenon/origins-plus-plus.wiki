@@ -1,32 +1,32 @@
-_Once a natural creature, you were corrupted by demonic energies, giving you command over ice._
+Once a natural creature, you were corrupted by demonic energies, giving you command over ice.
 
 ### Powers
 
-#### <u>Cold Adapted</u>
+- `Cold Adapted` ::
 In cold biomes, you gain Speed, and in hot biomes you are afflicted with Hunger.
 
-#### <u>Cold Aura</u>
+- `Cold Aura` ::
 You cause water to freeze around you.
 
-#### <u>Ice Body</u>
+- `Ice Body` ::
 You take much more fire damage.
 
-#### <u>Ice Claws</u>
+- `Ice Claws` ::
 You deal slightly more damage when hitting with an empty hand.
 
-#### <u>Ice Spikes</u>
+- `Ice Spikes` ::
 You are covered by thorns.
 
-#### <u>Icy Spawn</u>
+- `Icy Spawn` ::
 You spawn in a snowy biome.
 
-#### <u>Spike Throw</u>
+- `Spike Throw` ::
 Fire several spikes that slow enemies.
 
-#### <u>Small Size</u>
+- `Small Size` ::
 You one block tall but can jump and run faster and higher than most.
 
-#### <u>Vanish</u>
+- `Vanish` ::
 Using your demonic powers, you manipulate your ice to bend light around you, going invisible for a short time.
 
 ***

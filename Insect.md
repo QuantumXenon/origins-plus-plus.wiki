@@ -1,29 +1,29 @@
-_People adapted to coexist with insects._
+People adapted to coexist with insects.
 
 ### Powers
 
-#### <u>Bite</u>
+- `Bite` ::
 You gain life by hitting other entities.
 
-#### <u>Flap</u>
+- `Flap` ::
 When jumping in the air, you are launched slightly in the direction of your cursor. You also glide for a short time after.
 
-#### <u>Weak</u>
+- `Weak` ::
 You have reduced health compared to a human.
 
-#### <u>Bite-Sized</u>
+- `Bite-Sized` ::
 You are smaller than the average person due to evolution.
 
-#### <u>Insect's Step</u>
+- `Insect's Step` ::
 Walk on water (and lava).
 
-#### <u>Hydrophobic</u>
+- `Hydrophobic` ::
 You are very small; water slows you down.
 
-#### <u>Light Body</u>
+- `Light Body` ::
 Your small stature allows you to move quicker.
 
-#### <u>Water Slowness</u>
+- `Water Slowness` ::
 You are very small, so water slows you down.
 
 ***

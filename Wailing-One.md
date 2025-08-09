@@ -1,38 +1,38 @@
-_Eerie banshees, harbingers of death whose presence and cries always bring death and are a reminder that all things must eventually end. They are feared by villagers and revered by illagers._
+Eerie banshees, harbingers of death whose presence and cries always bring death and are a reminder that all things must eventually end. They are feared by villagers and revered by illagers.
 
 ### Powers
 
-#### <u>As Soft As A Wisp</u>
+- `As Soft As A Wisp` ::
 Crouch while falling to fall more slowly.
 
-#### <u>Feast On Life</u>
+- `Feast On Life` ::
 You gain life by damaging or killing others.
 
-#### <u>Float</u>
+- `Float` ::
 You can float (but it is too exhausting to fly for long).
 
-#### <u>Ghost!</u>
+- `Ghost!` ::
 Villagers will not trade with you, and Iron Golems attack you on sight.
 
-#### <u>Phase</u>
+- `Phase` ::
 You can pass through blocks (but it is too unstable to phase for long).
 
-#### <u>Wicked Spirit</u>
+- `Wicked Spirit` ::
 Smite works against you; iron and gold items deal extra damage to you, and you cannot wear iron or gold armor.
 
-#### <u>Spiteful Resistance</u>
+- `Spiteful Resistance` ::
 Any mobs/players that hit you with melee attacks will receive Slowness and Weakness.
 
-#### <u>Swamp Spawn</u>
+- `Swamp Spawn` ::
 You spawn in a swamp.
 
-#### <u>Dark Vision</u>
+- `Dark Vision` ::
 You can see in the dark.
 
-#### <u>Touch Of Death</u>
+- `Touch Of Death` ::
 Applies Wither to anyone you hit.
 
-#### <u>Wail</u>
+- `Wail` ::
 Sing your Death Knell to damage and wither all who stand in front of you!
 
 ***

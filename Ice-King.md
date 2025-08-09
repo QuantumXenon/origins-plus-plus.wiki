@@ -1,35 +1,35 @@
-_Hailing from the frozen north and descending from the legendary Ice Queen, you has grown accustomed to the cold._
+Hailing from the frozen north and descending from the legendary Ice Queen, you has grown accustomed to the cold.
 
 ### Powers
 
-#### <u>Blue Skin</u>
+- `Blue Skin` ::
 Since you are made of ice, you are blue and slightly transparent!
 
-#### <u>At Home</u>
+- `At Home` ::
 When you are in any cold biome, you will get buffs.
 
-#### <u>Freeze Immune</u>
+- `Freeze Immune` ::
 You do not take any freezing damage.
 
-#### <u>Frost-Breath</u>
+- `Frost-Breath` ::
 You Breathe ICE!
 
-#### <u>Frost Walker</u>
+- `Frost Walker` ::
 You can toggle frost walker for three minutes, with a cooldown.
 
-#### <u>BEST BUDDIES!</u>
+- `BEST BUDDIES!` ::
 You will heal when near a snow golem.
 
-#### <u>Heat Stroke</u>
+- `Heat Stroke` ::
 Your body does not like warm environments, making you lose hunger faster and making your body weaker.
 
-#### <u>Pyrophobia</u>
+- `Pyrophobia` ::
 You take more damage from everything fire, including lava, lightning, explosions, and fireworks.
 
-#### <u>Melting and Freezing</u>
+- `Melting and Freezing` ::
 When you respawn, your size gets randomly chosen between one and three blocks tall. Your max health is affected by your size as well.
 
-#### <u>Frost Appearing</u>
+- `Frost Appearing` ::
 Warp to the entity you are looking at. If you miss, then you will warp to the closest entity instead.
 
 ***

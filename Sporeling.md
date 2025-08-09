@@ -1,50 +1,50 @@
-_A tiny, floaty, mushroom-person that came out of the ground and started doing stuff. (Evolve with 'Free the End')_
+A tiny, floaty, mushroom-person that came out of the ground and started doing stuff. (Evolve with 'Free the End')
 
 ### Powers
 
-#### <u>Decay</u>
+- `Decay` ::
 Your attacks cause undead mobs to decompose faster for a short amount of time after being hit.
 
-#### <u>Decomposer</u>
+- `Decomposer` ::
 Since you are a decomposer, you are immune to the Wither, Poison, and Hunger status effects.
 
-#### <u>Pyrophobia</u>
+- `Pyrophobia` ::
 You take much more fire damage.
 
-#### <u>Fragile Cap</u>
+- `Fragile Cap` ::
 You have less health.
 
-#### <u>Slightly Less Fragile Cap</u>
+- `Slightly Less Fragile Cap` ::
 You have less health, but at least you have more than before.
 
-#### <u>Jockey</u>
+- `Jockey` ::
 You can ride on other players.
 
-#### <u>Sensitive Cap</u>
+- `Sensitive Cap` ::
 Due to your fragile mushroom cap, you can only wear armor up to iron level.
 
-#### <u>Slightly Less Sensitive Cap</u>
+- `Slightly Less Sensitive Cap` ::
 Now that you are larger, you can handle armor up to diamond level.
 
-#### <u>Spore Spreader</u>
+- `Spore Spreader` ::
 Secondary Ability: Spread spores around you that poison all nearby entities in a 4-block radius.
 
-#### <u>Spore Spreader+</u>
+- `Spore Spreader+` ::
 After evolving, you spread stronger spores around you that inflict all nearby entities with Poison II and Wither in a 6-block radius.
 
-#### <u>Tiny</u>
+- `Tiny` ::
 You are tiny because you are only a spore.
 
-#### <u>Small</u>
+- `Small` ::
 You are not a spore anymore, but you are still a small mushroom.
 
-#### <u>Wind-Catching Cap</u>
+- `Wind-Catching Cap` ::
 You are faster in the air.
 
-#### <u>Updraft</u>
+- `Updraft` ::
 Blast spores into your cap to launch you upwards.
 
-#### <u>Updraft+</u>
+- `Updraft+` ::
 Blast more spores into your cap to launch you higher upwards.
 
 ***

@@ -1,17 +1,17 @@
-_A hybrid entity with the power of both human and wither lineage._
+A hybrid entity with the power of both human and wither lineage.
 
 ### Powers
 
-#### <u>Unstable Soul</u>
+- `Unstable Soul` ::
 Because your body is half-wither, your soul needs more energy to stay stable.
 
-#### <u>Wither Immunity</u>
+- `Wither Immunity` ::
 You are immune to the effects of other withers.
 
-#### <u>Hungry</u>
+- `Hungry` ::
 You feed off the souls of those you kill.
 
-#### <u>Wither Skull</u>
+- `Wither Skull` ::
 Shoot wither skulls at your target.
 
 ***

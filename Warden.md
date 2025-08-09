@@ -1,17 +1,17 @@
-_A formidable warden bearing traits of its ancient ancestry._
+A formidable warden bearing traits of its ancient ancestry.
 
 ### Powers
 
-#### <u>Almost Blind</u>
+- `Almost Blind` ::
 You cannot see well when not in darkness as you have evolved to live in pitch black. When in very dark spaces, you can see normally.
 
-#### <u>Echolocation</u>
+- `Echolocation` ::
 You can shriek to detect nearby mobs and cause them to glow.
 
-#### <u>Big and Strong</u>
+- `Big and Strong` ::
 You have additional hearts and permanent Strength.
 
-#### <u>Phase</u>
+- `Phase` ::
 You can pass through blocks (but it is too unstable to phase for long).
 
 #### <u>Warden's Body</u>

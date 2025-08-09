@@ -1,11 +1,11 @@
-_The child of the Wither and the Ender Dragon, you are an unnatural anomaly full of powers unknown to man. Alive for hundreds of years and once worshipped by many._
+The child of the Wither and the Ender Dragon, you are an unnatural anomaly full of powers unknown to man. Alive for hundreds of years and once worshipped by many.
 
 ### Powers
 
-#### <u>Wither Immunity</u>
+- `Wither Immunity` ::
 You are immune to the Wither effect thanks to your (part) wither heritage.
 
-#### <u>Wither Skull</u>
+- `Wither Skull` ::
 You can shoot a wither skull where you are looking.
 
 ***

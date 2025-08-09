@@ -1,14 +1,14 @@
-_Legend has it that Ninetails came into being when nine wizards possessing sacred powers merged into one._
+Legend has it that Ninetails came into being when nine wizards possessing sacred powers merged into one.
 
 ### Powers
 
-#### <u>Launch</u>
+- `Launch` ::
 Propel yourself in the direction you are looking.
 
-#### <u>Pocket</u>
+- `Pocket` ::
 You can store up to [9] items in your mouth that you keep upon death.
 
-#### <u>Willow Wisp</u>
+- `Willow Wisp` ::
 [Save Toolbar Activator] You are able to shoot fireballs.
 
 ***

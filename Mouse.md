@@ -1,23 +1,23 @@
-_A nimble and resourceful scavenger._
+A nimble and resourceful scavenger.
 
 ### Powers
 
-#### <u>A Mouse's Lifespan</u>
+- `A Mouse's Lifespan` ::
 You are very small; your frail body makes it so you have much less health than a human.
 
-#### <u>Mischievous</u>
+- `Mischievous` ::
 Mice are quick; you can travel greater distances in a short amount of time.
 
-#### <u>Friendly Kinship</u>
+- `Friendly Kinship` ::
 Zombies, Skeletons, and Creepers are all your allies and will not attack you.
 
-#### <u>Mouse-Sized</u>
+- `Mouse-Sized` ::
 You are very short.
 
-#### <u>Riding</u>
+- `Riding` ::
 Mount any entity.
 
-#### <u>Yoink</u>
+- `Yoink` ::
 When hit by an opponent, there is a chance to replace their currently held item with a wooden hoe.
 
 ***

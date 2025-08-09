@@ -1,23 +1,23 @@
-_A golem comprised entirely of copper, 'tis a sturdy machine._
+A golem comprised entirely of copper, 'tis a sturdy machine.
 
 ### Powers
 
-#### <u>Iron Defense</u>
+- `Iron Defense` ::
 You have a small permanent armor boost.
 
-#### <u>Sturdy</u>
+- `Sturdy` ::
 You have slightly more health than a human.
 
-#### <u>Copper Machine</u>
+- `Copper Machine` ::
 You cannot eat regular food. Instead, you can consume copper by placing it in your offhand. Raw copper gives [2] points, copper ingots give [3], and copper blocks (+ non-oxidized variants) give [10].
 
-#### <u>Oxidation</u>
+- `Oxidation` ::
 You oxidize over time in three stages. The more oxidized you are, the slower and weaker you will become. Place honeycomb in your offhand, and it will be consumed to undo oxidation.
 
-#### <u>Small</u>
+- `Small` ::
 You are naturally half a block tall.
 
-#### <u>Copper Fists</u>
+- `Copper Fists` ::
 You have a small permanent damage boost.
 
 ***

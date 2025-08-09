@@ -1,20 +1,20 @@
-_A formidable, temperamental scavenger, known for its brute strength and fearsome presence._
+A formidable, temperamental scavenger, known for its brute strength and fearsome presence.
 
 ### Powers
 
-#### <u>Carrion Eater</u>
+- `Carrion Eater` ::
 You do not suffer from the Hunger status effect, and in fact benefit from it.
 
-#### <u>Carrion Eater</u>
+- `Carrion Eater` ::
 You do not suffer from the Hunger status effect, and in fact benefit from it.
 
-#### <u>Large Build</u>
+- `Large Build` ::
 You tower over humans, making their armor too small for you.
 
-#### <u>Low-Light Vision</u>
+- `Low-Light Vision` ::
 When exposed to moonlight, you can see clearly at night.
 
-#### <u>Rage</u>
+- `Rage` ::
 Being reduced to under half your health will send you into a rage, increasing your knockback resistance, speed, and toughness.
 
 ***

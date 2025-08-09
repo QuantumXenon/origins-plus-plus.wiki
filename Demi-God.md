@@ -1,29 +1,29 @@
-_Through relentless training, you’ve transcended mortal limits, rivaling even the strongest foes._
+Through relentless training, you’ve transcended mortal limits, rivaling even the strongest foes.
 
 ### Powers
 
-#### <u>Curse of the Underworld</u>
+- `Curse of the Underworld` ::
 As you are a (half) god, you are cursed by the underworld when you are in the Nether.
 
-#### <u>Fire Weakness</u>
+- `Fire Weakness` ::
 Fire represents demons (your adversaries), so you take extra fire damage.
 
-#### <u>God Punch</u>
+- `God Punch` ::
 You are a skilled soldier, and therefore you possess abilities to gain Strength for a short while.
 
-#### <u>God Speed</u>
+- `God Speed` ::
 Because of your nature, you are naturally faster than most (when not in the Nether).
 
-#### <u>Descendant of the Gods</u>
+- `Descendant of the Gods` ::
 Because you are descended from gods, you have extra health.
 
-#### <u>Revenge From The Gods</u>
+- `Revenge From The Gods` ::
 You are weakened and take more damage from the gods themselves (the bosses).
 
-#### <u>Phase</u>
+- `Phase` ::
 You can pass through blocks (but it is too unstable to phase for long).
 
-#### <u>A Raw Diet</u>
+- `A Raw Diet` ::
 You can only eat raw food.
 
 ***

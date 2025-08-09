@@ -1,29 +1,29 @@
-_This tough-skinned race relying on brute strength to navigate through life._
+This tough-skinned race relying on brute strength to navigate through life.
 
 ### Powers
 
-#### <u>Delicious</u>
+- `Delicious` ::
 The smell of bacon encourages your attackers to deal far more damage. Be careful around fire!
 
-#### <u>Savory</u>
+- `Savory` ::
 All food is far more saturating.
 
-#### <u>Hog Sounds</u>
+- `Hog Sounds` ::
 Being in Hog-Wild state will play audio cues every once in a while.
 
-#### <u>Hog-Wild</u>
+- `Hog-Wild` ::
 If at or below half health, you will enter a rage state, boosting both your speed and attack damage.
 
-#### <u>Cloven Hands</u>
+- `Cloven Hands` ::
 Your lack of fingers prevents you from using shields and projectile weapons.
 
-#### <u>Heavyweight</u>
+- `Heavyweight` ::
 Your unhealthy appetite has you move slower than usual.
 
-#### <u>Strong</u>
+- `Strong` ::
 Your base attack damage is much higher than average.
 
-#### <u>Tough</u>
+- `Tough` ::
 Your thick skin and weight reduces any received knockback or projectile damage.
 
 ***

@@ -1,26 +1,26 @@
-_Enlightened by 'The Canvas', your only purpose is to create a world made entirely of paint and simple colors._
+Enlightened by 'The Canvas', your only purpose is to create a world made entirely of paint and simple colors.
 
 ### Powers
 
-#### <u>Art Affinity</u>
+- `Art Affinity` ::
 Being near paintings satisfies your inner artist, replenishing your hunger slowly.
 
-#### <u>Artistry</u>
+- `Artistry` ::
 You learnt a special recipe to make the constant painting easier on your resources. You can craft wool with just two string.
 
-#### <u>Overflowing Power</u>
+- `Overflowing Power` ::
 Colored dusts float around you.
 
-#### <u>Eraser</u>
+- `Eraser` ::
 Erase the color of the entity you are looking at. Use [Shift] too to self-cast.
 
-#### <u>Guertena's Curse</u>
+- `Guertena's Curse` ::
 You take significantly more fire damage.
 
-#### <u>Frail</u>
+- `Frail` ::
 Due to neglecting your physical health, you have slightly fewer hearts than a human.
 
-#### <u>Magic Brush</u>
+- `Magic Brush` ::
 With the respective dye in hand, click to fire a ray of red, blue or green energy that colors entities around the impact. (Syntax is Attacker -> Target) 
 
 > Blue -> Blue or Red -> Red pulls the target entity to the attacker.
@@ -33,19 +33,19 @@ With the respective dye in hand, click to fire a ray of red, blue or green energ
 >
 > Green -> Blue steals health from the target entity to restore health for the attacker.
 
-#### <u>Subficiphilia</u>
+- `Subficiphilia` ::
 Food restores no hunger for you, as you are beyond it. Only paintings satisfy you.
 
-#### <u>Show-Off</u>
+- `Show-Off` ::
 You cannot stand your colorful nature being suppressed, so you are immune to Invisibility.
 
-#### <u>Painted Armor</u>
+- `Painted Armor` ::
 One of your creations is a set of armor painted with a gray color, which grants you innate armor. However, other armor is barely effective.
 
-#### <u>Fiction Realization</u>
+- `Fiction Realization` ::
 Fire a ray that reanimates the first painting it hits, turning the entities in them alive. They will be passive to you. (This does not work for all paintings)
 
-#### <u>Coven of Witches</u>
+- `Coven of Witches` ::
 Witches are passive to you.
 
 ***

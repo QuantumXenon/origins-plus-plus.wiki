@@ -1,23 +1,23 @@
-_Descendants of velociraptors, nowadays these creatures can be found hunting in packs or resting._
+Descendants of velociraptors, nowadays these creatures can be found hunting in packs or resting.
 
 ### Powers
 
-#### <u>Bite Force</u>
+- `Bite Force` ::
 Your strong bite allows you to deal a little more damage.
 
-#### <u>Strong Legs</u>
+- `Strong Legs` ::
 You jump higher when you are sprinting due to your strong legs.
 
-#### <u>Light</u>
+- `Light` ::
 Since you are a fairly light creature, you cannot wear armor that is too heavy, so you cannot wear anything above iron armor.
 
-#### <u>Pounce</u>
+- `Pounce` ::
 You can jump forward into the direction you are looking at.
 
-#### <u>Small</u>
+- `Small` ::
 As a descendant of the velociraptor, you are slightly smaller than the average human.
 
-#### <u>Smaller Body</u>
+- `Smaller Body` ::
 Because your body is smaller, you are more fragile.
 
 ***

@@ -1,32 +1,32 @@
-_A dreamer captivated by the infinite expanse of the stars._
+A dreamer captivated by the infinite expanse of the stars.
 
 ### Powers
 
-#### <u>Equinox</u>
+- `Equinox` ::
 During the night time, you gain Speed II and Strength II.
 
-#### <u>Fragile Flame</u>
+- `Fragile Flame` ::
 You take more fire and lava damage.
 
-#### <u>Hellish Will</u>
+- `Hellish Will` ::
 You are immune to the Wither status effect.
 
-#### <u>Monster Mender</u>
+- `Monster Mender` ::
 While in dark places, attack much faster.
 
-#### <u>Photosynthesis</u>
+- `Photosynthesis` ::
 You cannot wear a helmet.
 
-#### <u>Starguard</u>
+- `Starguard` ::
 When holding a Nether Star, you gain Resistance II.
 
-#### <u>Starlight Mode</u>
+- `Starlight Mode` ::
 Gain immunity to your daytime slowness and receive Invisibility and Night Vision; however, you are unable to attack.
 
-#### <u>Starstalker</u>
+- `Starstalker` ::
 You get phantom phase.
 
-#### <u>Sunburn</u>
+- `Sunburn` ::
 During the daytime you suffer from Slowness and Weakness.
 
 ***

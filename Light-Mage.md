@@ -1,38 +1,38 @@
-_A practitioner of healing magic, the light mage excels in support but lacks physical prowess._
+A practitioner of healing magic, the light mage excels in support but lacks physical prowess.
 
 ### Powers
 
-#### <u>Ally</u>
+- `Ally` ::
 [Secondary + Shift] You can give Saturation, Regeneration and Resistance to everyone within 6 blocks.
 
-#### <u>Hidden Knowledge</u>
+- `Hidden Knowledge` ::
 [Primary + Shift] You can turn a book into a Mage Book with a book in your offhand.
 
-#### <u>Clear</u>
+- `Clear` ::
 [Primary + Shift] You can remove status effects from nearby entities (within 12 blocks).
 
-#### <u>Cure</u>
+- `Cure` ::
 You can cast a healing spell that deals damage to the undead (within 80 blocks).
 
-#### <u>Weak</u>
+- `Weak` ::
 You deal much less physical damage.
 
-#### <u>Diminish</u>
+- `Diminish` ::
 You can cast a debuff spell that also affects you. (Range: 80 blocks)
 
-#### <u>I Need More HP!</u>
+- `I Need More HP!` ::
 You have reduced health compared to a human.
 
-#### <u>Illuminate</u>
+- `Illuminate` ::
 [Secondary + Shift] You can make all entities (within 80 blocks) glow and give night vision to those within 8 blocks.
 
-#### <u>Hidden Knowledge</u>
+- `Hidden Knowledge` ::
 [Primary] + [Shift] You can turn a book in your offhand into a Mage Spell Book.
 
-#### <u>Unskilled</u>
+- `Unskilled` ::
 You cannot use ranged weapons.
 
-#### <u>Mana Bar</u>
+- `Mana Bar` ::
 You have a mana bar—if you run out of mana, you die.
 
 ***

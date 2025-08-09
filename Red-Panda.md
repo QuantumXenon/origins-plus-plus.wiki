@@ -1,29 +1,29 @@
-_The 'prowl' as the jungle’s most adorable predator._
+The 'prowl' as the jungle’s most adorable predator.
 
 ### Powers
 
-#### <u>Bamboo Eater</u>
+- `Bamboo Eater` ::
 You are able to consume bamboo!
 
-#### <u>Cute!</u>
+- `Cute!` ::
 You can freeze all mobs in a 30-block radius because of how adorable you are.
 
-#### <u>Strict Diet</u>
+- `Strict Diet` ::
 You can only eat bamboo.
 
-#### <u>Fur</u>
+- `Fur` ::
 Your fur makes you so fluffy! but it also means you take more fire damage.
 
-#### <u>Jungle Native</u>
+- `Jungle Native` ::
 Your homeland is the jungle; therefore, you spawn in one.
 
-#### <u>Lazy</u>
+- `Lazy` ::
 You move slower during the day because of your laziness.
 
-#### <u>Nocturnal</u>
+- `Nocturnal` ::
 You spend most of your waking hours at night, allowing you to see better in the dark.
 
-#### <u>Sharp Claws</u>
+- `Sharp Claws` ::
 Your claws and agility allow you to scale and climb blocks.
 
 ***

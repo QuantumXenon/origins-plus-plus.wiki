@@ -1,35 +1,35 @@
-_Inspired by the war god in Passerine._
+Inspired by the war god in Passerine.
 
 ### Powers
 
-#### <u>Axe God</u>
+- `Axe God` ::
 You deal more damage with axes.
 
-#### <u>Born In Fire</u>
+- `Born In Fire` ::
 You are connected to fire, so you have permanent Fire Resistance.
 
-#### <u>Hungry</u>
+- `Hungry` ::
 It is very hunger-consuming to fight so much.
 
-#### <u>Moonlight Darkness</u>
+- `Moonlight Darkness` ::
 Sun = fire and fire = good, so you are weakened during nighttime when there is no sun.
 
-#### <u>Ranged Weapons Inexperience</u>
+- `Ranged Weapons Inexperience` ::
 You are inexperienced with any ranged weapons, so you avoid using them.
 
-#### <u>Not a Ranged Specialist</u>
+- `Not a Ranged Specialist` ::
 You are more skilled using swords and axes. Bows deal more damage to you.
 
-#### <u>Ph1LzA Reference</u>
+- `Ph1LzA Reference` ::
 Elytrians deal much more damage when attacking you.
 
-#### <u>Strong</u>
+- `Strong` ::
 You have a lot of experience in wars, so you have extra health.
 
-#### <u>Swordsman</u>
+- `Swordsman` ::
 Swords feel natural—you are very skilled with bladed weaponry, so deal more damage with it.
 
-#### <u>Warrior</u>
+- `Warrior` ::
 Adrenaline rushes through your veins when the thought of a good battle comes to mind, causing you to deal more damage.
 
 ***

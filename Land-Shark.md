@@ -1,23 +1,23 @@
-_A ferocious predator at home in both water and land._
+A ferocious predator at home in both water and land.
 
 ### Powers
 
-#### <u>Fins</u>
+- `Fins` ::
 You get Slowness II while on land.
 
-#### <u>Gill-Lungs</u>
+- `Gill-Lungs` ::
 You can breathe on land and in water.
 
-#### <u>Greedy</u>
+- `Greedy` ::
 You get hungry faster and get the Hunger status effect on land.
 
-#### <u>Lunge</u>
+- `Lunge` ::
 Lunge forwards (acts like Riptide).
 
-#### <u>Razor Teeth</u>
+- `Razor Teeth` ::
 You deal extra attack damage.
 
-#### <u>Speedy Boi</u>
+- `Speedy Boi` ::
 You get Dolphins Grace while submerged in water.
 
 ***

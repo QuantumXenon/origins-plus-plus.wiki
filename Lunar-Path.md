@@ -1,38 +1,38 @@
-_An undead being with immense power tied to the moonlit path._
+An undead being with immense power tied to the moonlit path.
 
 ### Powers
 
-#### <u>Chains Of Death</u>
+- `Chains Of Death` ::
 Shoot chains in the directions you are looking at. They will penetrate through all mobs in their path. All mobs affected will be inflicted with Wither. Use [Shift] too to make it so if this chain comes in contact with the ground, it will cause an explosion.
 
-#### <u>Cursed Being</u>
+- `Cursed Being` ::
 You take increased damage that ignores armor from weapons enchanted with Smite.
 
-#### <u>Exiled</u>
+- `Exiled` ::
 Villager prices are heightened, and Iron Golems attack you on sight.
 
-#### <u>From Beyond The Grave</u>
+- `From Beyond The Grave` ::
 [Load Toolbar Activator] Your inherent ability to perform necromancy allows you to call forth an armored skeleton, and an armored zombie from beyond the grave to fight along your side.
 
-#### <u>Great Deal</u>
+- `Great Deal` ::
 Your drop rates are increased!
 
-#### <u>Night Boost</u>
+- `Night Boost` ::
 At night-time you get buffs.
 
-#### <u>No Daylight Water</u>
+- `No Daylight Water` ::
 You take damage from water but only during the day.
 
-#### <u>Pluck</u>
+- `Pluck` ::
 Because the iron is very conductive, it makes it so the sword is fuelled with dark energy, making it deal as much damage as a netherite sword.
 
-#### <u>Evoker Fangs</u>
+- `Evoker Fangs` ::
 You summon evoker fangs on up to [3] nearby enemies, but only at night!
 
-#### <u>Sunlight Terror</u>
+- `Sunlight Terror` ::
 Your skin is fragile when it comes to daylight, causing you to burn when under it. The longer you stay under it, the weaker and slower you get.
 
-#### <u>Weakened By All</u>
+- `Weakened By All` ::
 You take double damage from all mobs.
 
 ***

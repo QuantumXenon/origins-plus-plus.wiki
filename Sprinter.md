@@ -1,26 +1,26 @@
-_A speedster who dashes through life in a blur._
+A speedster who dashes through life in a blur.
 
 ### Powers
 
-#### <u>Adrenaline Boost</u>
+- `Adrenaline Boost` ::
 You gain Speed, Strength, and Regeneration, but get down to two hearts when it wears off.
 
-#### <u>Burns</u>
+- `Burns` ::
 You take more damage to fire and lava.
 
-#### <u>Light Feet</u>
+- `Light Feet` ::
 You are only slowed down to standard sprinting speed by soul sand.
 
-#### <u>Nimble</u>
+- `Nimble` ::
 You have permanent Speed III.
 
-#### <u>Skinny</u>
+- `Skinny` ::
 You have two less hearts than normal.
 
-#### <u>Sniper</u>
+- `Sniper` ::
 You can use bows and crossbows to their maximum output, dealing more damage, knockback, and shooting from further away.
 
-#### <u>Steroids</u>
+- `Steroids` ::
 [Save Toolbar Activator] If you are holding nothing in your mainhand, you can restore 10 HP.
 
 ***

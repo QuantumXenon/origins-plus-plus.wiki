@@ -1,23 +1,23 @@
-_A majestic blend of feline and fox origins, elevated with unmatched grace and power._
+A majestic blend of feline and fox origins, elevated with unmatched grace and power.
 
 ### Powers
 
-#### <u>Cat Size</u>
+- `Cat Size` ::
 You are cat sized; a block tall.
 
-#### <u>Climb</u>
+- `Climb` ::
 [Save Toolbar Activator] You are fast at will and can climb blocks.
 
-#### <u>Dislike Of Water</u>
+- `Dislike Of Water` ::
 You hate the water, gaining Slowness and Weakness.
 
-#### <u>Exhaustion</u>
+- `Exhaustion` ::
 You get hungry faster.
 
-#### <u>Jump Boost</u>
+- `Jump Boost` ::
 You can launch yourself due to your strong legs and nature.
 
-#### <u>Unrivaled Speed</u>
+- `Unrivaled Speed` ::
 As a special ability, you gain high speed for a short time.
 
 ***

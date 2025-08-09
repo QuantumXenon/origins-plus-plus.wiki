@@ -1,32 +1,32 @@
-_A master of teleportation, warp to your heart's content._
+A master of teleportation, warp to your heart's content.
 
 ### Powers
 
-#### <u>Personalized Ender Chest</u>
+- `Personalized Ender Chest` ::
 [Save Toolbar Activator] You can access a custom "Ender Chest" to store items that do not drop on death.
 
-#### <u>Teleport Clutch</u>
+- `Teleport Clutch` ::
 Press the sneak key to stop your fall. Make sure to time it correctly.
 
-#### <u>Reliable Food Source</u>
+- `Reliable Food Source` ::
 Due to your time spent in the End, you can eat end blocks.
 
-#### <u>Passive Endermen</u>
+- `Passive Endermen` ::
 Endermen will not become aggressive towards you (unless you attack them).
 
-#### <u>Portality</u>
+- `Portality` ::
 [Primary/Secondary] You can summon a portal. When you have two portals, you can teleport between them by standing close to them. (Works across dimensions.)
 
-#### <u>Unstable</u>
+- `Unstable` ::
 When you take damage from anything other than water, you randomly teleport nearby.
 
-#### <u>End Home</u>
+- `End Home` ::
 You come from and belong to the End.
 
-#### <u>Teleport</u>
+- `Teleport` ::
 [Load Toolbar Activator] Teleport wherever you are looking (within 32 blocks).
 
-#### <u>Weak</u>
+- `Weak` ::
 You have much less health than a human.
 
 ***

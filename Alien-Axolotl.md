@@ -1,47 +1,47 @@
-_You are an alien who reveres the Golden Space Gods and has crash-landed onto this planet._
+You are an alien who reveres the Golden Space Gods and has crash-landed onto this planet.
 
 ### Powers
 
-#### <u>A Reminder</u>
+- `A Reminder` ::
 Touching kelp gives you Regeneration, Blindness, and Slowness.
 
-#### <u>Adapted Oceaner</u>
+- `Adapted Oceaner` ::
 You can naturally breathe underwater.
 
-#### <u>Comfort</u>
+- `Comfort` ::
 You cannot sleep above Y=63!
 
-#### <u>Finally, Some Good Freaking Food</u>
+- `Finally, Some Good Freaking Food` ::
 Dried Kelp fills you up more.
 
-#### <u>Exalted Height</u>
+- `Exalted Height` ::
 You are naturally three blocks tall.
 
-#### <u>Fire Weakness</u>
+- `Fire Weakness` ::
 Fire brings back bad memories, so you take extra fire damage.
 
-#### <u>Weak Heart</u>
+- `Weak Heart` ::
 You have two less hearts.
 
-#### <u>Infamy of the Dead</u>
+- `Infamy of the Dead` ::
 Being close to a gold block or soul sand gives you great speed.
 
-#### <u>REJECT DEATH RETURN TO SPACE-MANITY!</u>
+- `REJECT DEATH RETURN TO SPACE-MANITY!` ::
 You start to float whenever you are low on health (with no Slow Falling).
 
-#### <u>Nether Weakness</u>
+- `Nether Weakness` ::
 You are weaker and slower in the Nether.
 
-#### <u>Parasitic Nature</u>
+- `Parasitic Nature` ::
 Dealing damage to wolves gives you Strength for a short while.
 
-#### <u>Poison Gills</u>
+- `Poison Gills` ::
 Inflicts Poison on your opponent for a short period of time after hitting them.
 
-#### <u>Runaway</u>
+- `Runaway` ::
 Natural slight speed boost.
 
-#### <u>Traitor</u>
+- `Traitor` ::
 You take increased damage from weapons enchanted with Bane of Arthropods.
 
 ***

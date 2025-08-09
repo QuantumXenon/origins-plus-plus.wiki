@@ -1,32 +1,32 @@
-_A magnificent dragon formed from the raw energy of volcanoes._
+A magnificent dragon formed from the raw energy of volcanoes.
 
 ### Powers
 
-#### <u>Fast Metabolism</u>
+- `Fast Metabolism` ::
 Hunger goes down a bit quicker.
 
-#### <u>Hot Blooded</u>
+- `Hot Blooded` ::
 Immune to Wither & Poison Effects.
 
-#### <u>Lava Breath</u>
+- `Lava Breath` ::
 You shoot a lava fireball.
 
-#### <u>Scale Armor</u>
+- `Scale Armor` ::
 Your scales are hard and tough to cut through, giving you natural armor.
 
-#### <u>Natural Strength</u>
+- `Natural Strength` ::
 You are stronger by nature.
 
-#### <u>Volcanic Spawn</u>
+- `Volcanic Spawn` ::
 Your natural home is near lava. So, you spawn in the Nether.
 
-#### <u>Freezing Internals</u>
+- `Freezing Internals` ::
 You gain Slowness and Weakness in cold biomes.
 
-#### <u>Two Extra Hearts</u>
+- `Two Extra Hearts` ::
 Because of your lineage, you have slightly more health.
 
-#### <u>Volcanic Dash</u>
+- `Volcanic Dash` ::
 You are able to boost with the flames that surround you.
 
 ***

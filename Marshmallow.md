@@ -1,17 +1,17 @@
-_Soft, fluffy, and yummy!_
+Soft, fluffy, and yummy!
 
 ### Powers
 
-#### <u>Less Hearts</u>
+- `Less Hearts` ::
 You are tiny and have less health.
 
-#### <u>Buoyant</u>
+- `Buoyant` ::
 You float on water, but take damage from it as it dissolves you.
 
-#### <u>Flammable</u>
+- `Flammable` ::
 You take additional fire damage.
 
-#### <u>Sugary</u>
+- `Sugary` ::
 Drink honey bottles or use [Primary] with a honey block in your offhand to increase your sugar level. As you get more sugary, you increase in size, health, and attack damage, but get slower.
 
 ***

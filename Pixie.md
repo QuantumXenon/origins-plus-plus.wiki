@@ -1,14 +1,14 @@
-_Playful and mischievous, you are an elf-like spirit._
+Playful and mischievous, you are an elf-like spirit.
 
 ### Powers
 
-#### <u>Bite Sized</u>
+- `Bite Sized` ::
 You are now four times smaller with five less hearts.
 
-#### <u>Pixies Blessing</u>
+- `Pixies Blessing` ::
 Being a being of pure fondness gives you permanent luck and a warming aura.
 
-#### <u>Magical Boost</u>
+- `Magical Boost` ::
 You do not need to use fireworks, as you can gain a forwards and upwards boost using your magic.
 
 ***

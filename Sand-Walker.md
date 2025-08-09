@@ -1,23 +1,23 @@
-_A nomad of the dunes, forever traversing the endless desert sands._
+A nomad of the dunes, forever traversing the endless desert sands.
 
 ### Powers
 
-#### <u>Cold Hatred</u>
+- `Cold Hatred` ::
 Your innate land is the hot desert, so you are at a disadvantage in the cold.
 
-#### <u>Flesh Eater</u>
+- `Flesh Eater` ::
 There is not a lot to eat in the desert, so you have grown to like rotten and raw flesh and get more nutrients from it, but cooked meats do not taste as good to you and so nourish you less.
 
-#### <u>Heat Resistance</u>
+- `Heat Resistance` ::
 Your time in the hot desert has made you immune to fire.
 
-#### <u>No Hunger</u>
+- `No Hunger` ::
 From your time in the desert living with Husks, you have gained immunity to the Hunger status effect.
 
-#### <u>Made of Sand</u>
+- `Made of Sand` ::
 Your skin blends in with the sand.
 
-#### <u>Sand Shifting</u>
+- `Sand Shifting` ::
 You can phase through sandy blocks.
 
 ***

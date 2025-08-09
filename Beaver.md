@@ -1,23 +1,23 @@
-_Beavers are large, semi-aquatic rodents in the genus §ocastor§r that are native to the temperate northern hemisphere._
+Beavers are large, semi-aquatic rodents in the genus §ocastor§r that are native to the temperate northern hemisphere.
 
 ### Powers
 
-#### <u>Aquatic</u>
+- `Aquatic` ::
 You have Dolphin's Grace when underwater.
 
-#### <u>Lazy</u>
+- `Lazy` ::
 You gain Mining Fatigue when you have more than a stack of logs in your inventory.
 
-#### <u>Logger</u>
+- `Logger` ::
 You gain Haste when near logs and stripped logs.
 
-#### <u>Beaver Rage</u>
+- `Beaver Rage` ::
 You get Speed and Regeneration for a short time.
 
-#### <u>Razor Teeth</u>
+- `Razor Teeth` ::
 You deal extra damage due to your sharp teeth
 
-#### <u>Mouth Storage</u>
+- `Mouth Storage` ::
 You can store precious items in your mouth that do not drop on death.
 
 ***

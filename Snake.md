@@ -1,17 +1,17 @@
-_You are #1 snek now._
+You are #1 snek now.
 
 ### Powers
 
-#### <u>Snek Bite</u>
+- `Snek Bite` ::
 You are a poisonous snek.
 
-#### <u>Snek Health</u>
+- `Snek Health` ::
 You have the health of a snek.
 
-#### <u>Intimidation!</u>
+- `Intimidation!` ::
 You can intimidate your enemies by hissing.
 
-#### <u>Snekling Lunge</u>
+- `Snekling Lunge` ::
 [Shift + Jump] Sneks can lunge onto prey.
 
 ***

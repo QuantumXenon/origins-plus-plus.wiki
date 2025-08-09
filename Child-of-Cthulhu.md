@@ -1,32 +1,32 @@
-_As a descendant of the great Cthulhu, you wield ancient, otherworldly powers._
+As a descendant of the great Cthulhu, you wield ancient, otherworldly powers.
 
 ### Powers
 
-#### <u>Camouflage</u>
+- `Camouflage` ::
 You change the color of your skin if you are in water or on land.
 
-#### <u>More Appetite</u>
+- `More Appetite` ::
 You get hungry more often.
 
-#### <u>Fire Weakness</u>
+- `Fire Weakness` ::
 Fire represents everything you are against so it deals significantly more damage to you.
 
-#### <u>Gift Of The Skies</u>
+- `Gift Of The Skies` ::
 You can launch yourself in the air, in the direction you are looking at.
 
-#### <u>Extra Reach</u>
+- `Extra Reach` ::
 You have extra reach.
 
-#### <u>Morphing</u>
+- `Morphing` ::
 You can switch between small, normal and large sizes.
 
-#### <u>Amphibious</u>
+- `Amphibious` ::
 Since you have grown used to water, you get Slowness on land (when it is not raining).
 
-#### <u>Water Lungs</u>
+- `Water Lungs` ::
 You are granted with permanent Water Breathing.
 
-#### <u>Water Vision</u>
+- `Water Vision` ::
 You have perfect underwater vision.
 
 ***

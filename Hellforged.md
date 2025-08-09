@@ -1,20 +1,20 @@
-_Born in hellfire in the darkest depths of hell, this entity thrives off intense heat but freezes rapidly in colder environments._
+Born in hellfire in the darkest depths of hell, this entity thrives off intense heat but freezes rapidly in colder environments.
 
 ### Powers
 
-#### <u>Heat Powered</u>
+- `Heat Powered` ::
 You take damage if you aren’t on fire or submerged in lava.
 
-#### <u>Impervious Eyes</u>
+- `Impervious Eyes` ::
 You can see in lava much better than a normal human.
 
-#### <u>Cooled Off</u>
+- `Cooled Off` ::
 You swim slowly and take damage while in water.
 
-#### <u>Strong Swim</u>
+- `Strong Swim` ::
 Because of your powerful metal arms, you can swim through lava with ease.
 
-#### <u>Superheated</u>
+- `Superheated` ::
 Because of your incredibly hot body, your attacks instantly set enemies alight.
 
 ***

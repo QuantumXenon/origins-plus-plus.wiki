@@ -1,29 +1,29 @@
-_A proud descendant of the majestic wyvern, steeped in power._
+A proud descendant of the majestic wyvern, steeped in power.
 
 ### Powers
 
-#### <u>Claws</u>
+- `Claws` ::
 You have large, powerful claws, allowing you to do more damage to enemies.
 
-#### <u>Nocturnal</u>
+- `Nocturnal` ::
 You have night vision, allowing you to see in the dark.
 
-#### <u>Hotblooded</u>
+- `Hotblooded` ::
 You are immune to Poison.
 
-#### <u>Venomous</u>
+- `Venomous` ::
 You can breathe out large clouds of poison.
 
-#### <u>Weak Body</u>
+- `Weak Body` ::
 Because you are a descendant of wyverns, you have a weaker body and thus cannot wear armor with protection higher than chainmail.
 
-#### <u>Height</u>
+- `Height` ::
 Similar to most other dragons, you are taller than most.
 
-#### <u>Heavy Wings</u>
+- `Heavy Wings` ::
 Your wings get heavier when they are wet, causing you to be afflicted with Slowness and Weakness in water.
 
-#### <u>The Gift of Flight</u>
+- `The Gift of Flight` ::
 You can use your large wings to flap!
 
 ***

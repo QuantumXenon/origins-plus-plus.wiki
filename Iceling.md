@@ -1,41 +1,41 @@
-_An evolved form of the inchling, perfectly suited to the cold._
+An evolved form of the inchling, perfectly suited to the cold.
 
 ### Powers
 
-#### <u>Blue Transparent Skin</u>
+- `Blue Transparent Skin` ::
 Since you are made of ice, you are blue and transparent!
 
-#### <u>Cold Buff</u>
+- `Cold Buff` ::
 you are buffed in cold biomes.
 
-#### <u>At Home in the Tundra</u>
+- `At Home in the Tundra` ::
 You deal more damage in cold biomes.
 
-#### <u>Pyrophobia</u>
+- `Pyrophobia` ::
 You take much more fire damage.
 
-#### <u>Frosty Touch</u>
+- `Frosty Touch` ::
 You are able to collect snow and ice with your bare hands.
 
-#### <u>Heat Exhaustion</u>
+- `Heat Exhaustion` ::
 Your body does not like warm environments making you loose hunger faster when in warm biomes like deserts or the Nether.
 
-#### <u>Small</u>
+- `Small` ::
 Since you are small, you are immune to cacti, sweet berries, and Thorns.
 
-#### <u>Small Appetite</u>
+- `Small Appetite` ::
 As you are smaller, you do not need to eat as much.
 
-#### <u>Ice Shooter</u>
+- `Ice Shooter` ::
 You can shoot shards of ice.
 
-#### <u>Inchling-Sized</u>
+- `Inchling-Sized` ::
 You are inchling-sized!
 
-#### <u>Snow Spawn</u>
+- `Snow Spawn` ::
 Since you are made of ice, you spawn in a snowy biome.
 
-#### <u>Water Breath</u>
+- `Water Breath` ::
 You get Water Breathing as you have no nose.
 
 ***

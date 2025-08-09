@@ -1,50 +1,50 @@
-_A necromancer with dominion over the afterlife, commanding the forces of death._
+A necromancer with dominion over the afterlife, commanding the forces of death.
 
 ### Powers
 
-#### <u>Relocation</u>
+- `Relocation` ::
 [Shift + Left-Click] a minion to turn it into a Petrified Heart again.
 
-#### <u>Execute Order</u>
+- `Execute Order` ::
 Single out a mob for all of your minions to target.
 
-#### <u>Blood Magician</u>
+- `Blood Magician` ::
 Your blood sacrifices reduced your max health. Summoning minions reduces it even further if you stay near them.
 
-#### <u>Resupply</u>
+- `Resupply` ::
 Your minions will automatically pick up items on the ground to use as gear.
 
-#### <u>Display of Loyalty</u>
+- `Display of Loyalty` ::
 [Shift + Right-Click] a minion to make it wait for you patiently, freezing it in place. Do it again to unfreeze a minion.
 
-#### <u>Occultist's Eulogy</u>
+- `Occultist's Eulogy` ::
 Mobs you summon will not attempt to attack you.
 
-#### <u>Cursed Nights</u>
+- `Cursed Nights` ::
 Your SOUL bar regenerates slowly at night.
 
-#### <u>Wrong Class</u>
+- `Wrong Class` ::
 You barely deal any damage with swords and axes.
 
-#### <u>Stains of the Occult</u>
+- `Stains of the Occult` ::
 Villagers refuse to trade with you.
 
-#### <u>Heart-Stopping</u>
+- `Heart-Stopping` ::
 Most hostile mobs you kill drop petrified hearts, containing their vital data. SOUL is needed to summon bound mobs.
 
-#### <u>Submit!</u>
+- `Submit!` ::
 [Save Toolbar Activator] You can fire a ray of dark energy at will to deal light magic damage. The damage increases as your expertise in necromancy increases.
 
-#### <u>SOUL Energy</u>
+- `SOUL Energy` ::
 Like all occultists, you use SOUL energy for your demonic rituals. Accumulate it by killing mobs.
 
-#### <u>Unleash Potential</u>
+- `Unleash Potential` ::
 Sacrifice your vitality to command your nearby minions (within 8 blocks) to unleash a unique ability (depending on what mob they are). Requires your SOUL to be higher than 50%, but does not consume SOUL.
 
-#### <u>Demonic Pact</u>
+- `Demonic Pact` ::
 Using the power of [5] SOUL Energy and a petrified heart in your hand, summon its bound mob to serve you. Some mobs have special abilities that can be used at will.
 
-#### <u>Power Siphon</u>
+- `Power Siphon` ::
 When at least two minions are nearby, they will sacrifice themselves to protect you from a fatal hit, dying to do so.
 
 ***

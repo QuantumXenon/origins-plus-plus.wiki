@@ -1,23 +1,23 @@
-_Ethereal aquatic creatures that paralyze prey with venomous stings._
+Ethereal aquatic creatures that paralyze prey with venomous stings.
 
 ### Powers
 
-#### <u>Aquatic Agriculture</u>
+- `Aquatic Agriculture` ::
 You find dried kelp delicious and nutritious!
 
-#### <u>Dry</u>
+- `Dry` ::
 You dry out if you are out of water for too long.
 
-#### <u>Little Blob</u>
+- `Little Blob` ::
 You are a tiny little blob.
 
-#### <u>Ship Dweller</u>
+- `Ship Dweller` ::
 You spawn in warm oceans.
 
-#### <u>Stinger</u>
+- `Stinger` ::
 Your touch paralyzes and poisons upon contact.
 
-#### <u>Water Vision</u>
+- `Water Vision` ::
 You can see perfectly underwater.
 
 ***

@@ -1,8 +1,8 @@
-_Specialists in elemental magic, harnessing the energies of the creatures and environment around you._
+Specialists in elemental magic, harnessing the energies of the creatures and environment around you.
 
 ### Powers
 
-#### <u>Magic Wielder</u>
+- `Magic Wielder` ::
 You can wield various types of magical attacks. Cycle through the different abilities by using [Secondary]. Use [Primary] to activate an ability. Every ability uses up a specific ammo type (see below)—put items in your offhand to be used as ammo.
 
 > OFFENSIVE ABILITIES:
@@ -17,13 +17,13 @@ You can wield various types of magical attacks. Cycle through the different abil
 - Resistance Buff: (Ammo: 1 Shield)
 - Golem Reinforcement: (Ammo: 1 Iron Block)
 
-#### <u>Spell Ingredient</u>
+- `Spell Ingredient` ::
 You cannot eat golden apples as you use them for your spells.
 
-#### <u>Agility Over Defense</u>
+- `Agility Over Defense` ::
 You prefer being able to move around rather than wearing heavy armor. You cannot wear chestplates or leggings of any kind. However, your base movement speed is higher than that of a normal player.
 
-#### <u>Untrained Warrior</u>
+- `Untrained Warrior` ::
 You are not very good with physical weapons, so you have permanent Weakness II when using swords or axes.
 
 ***

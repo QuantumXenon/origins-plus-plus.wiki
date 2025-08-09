@@ -1,17 +1,17 @@
-_Created as weapons of war, these sentient beings of wood and metal now seek purpose beyond battle._
+Created as weapons of war, these sentient beings of wood and metal now seek purpose beyond battle.
 
 ### Powers
 
-#### <u>Robotic Body</u>
+- `Robotic Body` ::
 You are immune to Poison.
 
-#### <u>Rust</u>
+- `Rust` ::
 You start to rust when wet, causing you to get Slowness and Weakness in water.
 
-#### <u>Night Vision</u>
+- `Night Vision` ::
 You have night vision, allowing you to see in the dark.
 
-#### <u>Weaponized Body</u>
+- `Weaponized Body` ::
 Your body is a weapon, allowing you to do more damage to enemies.
 
 ***

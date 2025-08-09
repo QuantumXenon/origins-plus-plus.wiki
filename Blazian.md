@@ -1,35 +1,35 @@
-_A better version of the Blazeborn origin!_
+A better version of the Blazeborn origin!
 
 ### Powers
 
-#### <u>Blazing Leap</u>
+- `Blazing Leap` ::
 Launch yourself into the air and gain Slow Falling until you hit the ground.
 
-#### <u>Charge Barrage</u>
+- `Charge Barrage` ::
 Throw a flurry of fire charges.
 
-#### <u>Damn! It's Cold Out Here</u>
+- `Damn! It's Cold Out Here` ::
 When in a cold environment, you are majorly slowed, and are inflicted with Weakness II.
 
-#### <u>Wow! This Place Sucks...</u>
+- `Wow! This Place Sucks...` ::
 You spawn in a Nether Fortress.
 
-#### <u>Hot Hands Blazes</u>
+- `Hot Hands Blazes` ::
 You cannot use bows, crossbows, or tridents.
 
-#### <u>Pool Party</u>
+- `Pool Party` ::
 You can swim through lava.
 
-#### <u>No Place Like Home</u>
+- `No Place Like Home` ::
 When in the Nether you have Speed II, Strength, and no mobs will attack you.
 
-#### <u>It Sucks Up Here!</u>
+- `It Sucks Up Here!` ::
 You gain Weakness when you are in the Overworld.
 
-#### <u>Particles</u>
+- `Particles` ::
 Flame particles emit from your body.
 
-#### <u>Flaming Body</u>
+- `Flaming Body` ::
 Your body is made up of flames, so it can set enemies on fire just by punching them, and you have flames around you.
 
 ***

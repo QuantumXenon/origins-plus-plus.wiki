@@ -1,26 +1,26 @@
-_Mystery... puzzles... trickery... You make people live in fear and question their own sanity._
+Mystery... puzzles... trickery... You make people live in fear and question their own sanity.
 
 ### Powers
 
-#### <u>Behind You</u>
+- `Behind You` ::
 [Save Toolbar Activator] Nothing can evade you... Use this ability to teleport behind anyone.
 
-#### <u>Clone</u>
+- `Clone` ::
 Summon a clone at your place and become invisible. If it is hit, become visible again and create an explosion that deals damage at the clone, killing it. Press the same key while your clone is alive to kill it.
 
-#### <u>Hated</u>
+- `Hated` ::
 They all betray us. Villagers will not trade with us, and we cannot tame anyone.
 
-#### <u>No Fighting</u>
+- `No Fighting` ::
 You can only stare people down to death. No swords or axes...! You can punch people to death too, though.
 
-#### <u>Phase</u>
+- `Phase` ::
 You can pass through blocks (but it is too unstable to phase for long).
 
-#### <u>Good Sight</u>
+- `Good Sight` ::
 Sneak to see all players, even through walls. You also have permanent night vision.
 
-#### <u>Staring Contest</u>
+- `Staring Contest` ::
 Staring at an entity for a long enough time will kill it. When you begin looking at it, it will be afflicted with Slowness and Weakness. Later on, your stare will inflict Blindness and Nausea. This can be toggled on/off with [Load Toolbar Activator].
 
 ***

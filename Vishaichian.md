@@ -1,35 +1,35 @@
-_A combat-hardened warrior of ancient lineage, unmatched in battle._
+A combat-hardened warrior of ancient lineage, unmatched in battle.
 
 ### Powers
 
-#### <u>Fire Weakness</u>
+- `Fire Weakness` ::
 Fire deals much more damage to you. Additionally, when on fire, you are afflicted with Blindness and Weakness.
 
-#### <u>Health</u>
+- `Health` ::
 You have two more hearts because you fight a lot.
 
-#### <u>High Prices</u>
+- `High Prices` ::
 The Vishaichian love shiny objects; it is difficult for them to trade them away, annoying villagers, which oftentimes results in them increasing prices.
 
-#### <u>Natural Strength</u>
+- `Natural Strength` ::
 You are a skilled warrior, and therefore you possess abilities that increase your melee attack damage.
 
-#### <u>Poison Spit</u>
+- `Poison Spit` ::
 Spit poison at your enemies.
 
-#### <u>Raw Diet</u>
+- `Raw Diet` ::
 You can only properly process raw meat.
 
-#### <u>Evoker Fangs</u>
+- `Evoker Fangs` ::
 You summon up to [3] evoker fangs on enemies around you!
 
-#### <u>Better Health</u>
+- `Better Health` ::
 You have more health than a human.
 
-#### <u>Jump</u>
+- `Jump` ::
 You jump higher.
 
-#### <u>Extra Strength</u>
+- `Extra Strength` ::
 You are a skilled warrior, and therefore you deal extra melee attack damage.
 
 ***

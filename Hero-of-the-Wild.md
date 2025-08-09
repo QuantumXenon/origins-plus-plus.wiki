@@ -1,23 +1,23 @@
-_A versatile explorer with abilities finely tuned for adventure._
+A versatile explorer with abilities finely tuned for adventure.
 
 ### Powers
 
-#### <u>Energy Wave</u>
+- `Energy Wave` ::
 While holding your sword, you are able to shoot an energy attack.
 
-#### <u>Epona</u>
+- `Epona` ::
 [Save Toolbar Activator] You can call your loyal horse to help on your travels.
 
-#### <u>Fast Metabolism</u>
+- `Fast Metabolism` ::
 You spend so much time running and climbing that your body exhausts faster.
 
-#### <u>Roll</u>
+- `Roll` ::
 [Load Toolbar Activator] You can roll to escape enemies.
 
-#### <u>Sink in water</u>
+- `Sink in water` ::
 You never learnt how to swim.
 
-#### <u>The Sword of Evil's Bane</u>
+- `The Sword of Evil's Bane` ::
 You wield a magic sword forged to destroy evil.
 
 ***

@@ -1,32 +1,32 @@
-_You are a small critter of the night. You hunt and appear filthy to others._
+You are a small critter of the night. You hunt and appear filthy to others.
 
 ### Powers
 
-#### <u>Nimble Limbs</u>
+- `Nimble Limbs` ::
 You are a fast critter, being naturally faster than most and able to attack faster than others.
 
-#### <u>Nocturnal Eyes</u>
+- `Nocturnal Eyes` ::
 Your eyes are not used to the sunlight; if you are under daylight, you will be afflicted with Blindness.
 
-#### <u>Small Boi</u>
+- `Small Boi` ::
 You are one block tall.
 
-#### <u>Rat's Eyes</u>
+- `Rat's Eyes` ::
 Your eyes have adjusted well to the dark, allowing you to see perfectly. But water causes your vision to diminish.
 
-#### <u>Scavenger</u>
+- `Scavenger` ::
 Mobs drop more loot.
 
-#### <u>Slow Swimmer</u>
+- `Slow Swimmer` ::
 You are small and your paws are not made to swim; you are slower in the water.
 
-#### <u>Tail Whip</u>
+- `Tail Whip` ::
 You are able to give your attacks strong knockback.
 
-#### <u>Toxicity Evolved</u>
+- `Toxicity Evolved` ::
 Immune to poison effects caused by food.
 
-#### <u>Vicious Bite</u>
+- `Vicious Bite` ::
 You can use your inherent rat abilities to deliver a powerful bite.
 
 ***

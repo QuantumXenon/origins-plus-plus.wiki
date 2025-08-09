@@ -1,23 +1,23 @@
-_Winged, moth-like creatures that originally evolved in taiga biomes before adapting and spreading to the rest of the Overworld._
+Winged, moth-like creatures that originally evolved in taiga biomes before adapting and spreading to the rest of the Overworld.
 
 ### Powers
 
-#### <u>Wing Flap</u>
+- `Wing Flap` ::
 You can flap your wings to give you a small upwards movement when flying.
 
-#### <u>Lantern Light</u>
+- `Lantern Light` ::
 When nearby a lantern, you get Regeneration.
 
-#### <u>Moth Diet</u>
+- `Moth Diet` ::
 You can only eat leather and rabbit hide.
 
-#### <u>Moth-Like Body</u>
+- `Moth-Like Body` ::
 You are smaller and have fewer hearts.
 
-#### <u>Armor Weight</u>
+- `Armor Weight` ::
 Armor weighs you down; at most, you can only wear a mix of iron and chainmail.
 
-#### <u>Weakening Light</u>
+- `Weakening Light` ::
 When nearby a soul lantern, you get Mining Fatigue.
 
 ***

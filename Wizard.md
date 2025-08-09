@@ -1,53 +1,53 @@
-_Once a humble villager, your wisdom and magic now serve the greater good._
+Once a humble villager, your wisdom and magic now serve the greater good.
 
 ### Powers
 
-#### <u>Fireball Spell</u>
+- `Fireball Spell` ::
 With your magic you summon a fireball.
 
-#### <u>Witch's Broom</u>
+- `Witch's Broom` ::
 When holding a stick you get Slow Falling.
 
-#### <u>Flight... Kind Of...</u>
+- `Flight... Kind Of...` ::
 When holding a feather you gain Levitation.
 
-#### <u>Healthy?</u>
+- `Healthy?` ::
 The extra magic in your body goes to your health.
 
-#### <u>Magic Bounce</u>
+- `Magic Bounce` ::
 You are immune to Poison, Wither, and Weakness.
 
-#### <u>Lightning Spell</u>
+- `Lightning Spell` ::
 With a stick in your hand, you summon lightning on whoever you hit.
 
-#### <u>Magical Body</u>
+- `Magical Body` ::
 Due to your body constantly expelling magic, you have permanent Regeneration.
 
-#### <u>Melee... What's That?</u>
+- `Melee... What's That?` ::
 Your melee attacks are weaker.
 
-#### <u>Old</u>
+- `Old` ::
 You are slower due to being old, and your frail skin takes more damage from explosions.
 
-#### <u>Respect</u>
+- `Respect` ::
 Illagers respect you because of your wise knowledge and will not attack you.
 
-#### <u>Second Chance</u>
+- `Second Chance` ::
 When you receive a fatal blow, you have a totem-like effect (with a cooldown).
 
-#### <u>Sensitive Skin</u>
+- `Sensitive Skin` ::
 Due to your sensitive skin, you can only wear armor up to iron.
 
-#### <u>Skull Bomb Spell</u>
+- `Skull Bomb Spell` ::
 [Save Toolbar Activator] Summon a skull bomb.
 
-#### <u>Ghost Summoner</u>
+- `Ghost Summoner` ::
 Vexes love you because you are a kind wizard and so will protect you.
 
-#### <u>Relatives</u>
+- `Relatives` ::
 Villagers recognize you as a wise wizard, thus lowering their trades.
 
-#### <u>Why?</u>
+- `Why?` ::
 You cannot use totems because why should you? You can cheat death by yourself!
 
 ***

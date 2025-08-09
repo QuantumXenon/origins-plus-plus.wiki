@@ -1,53 +1,53 @@
-_An ancient race, now a rare sight in the modern age. Their history remains unknown, with few left to keep it alive._
+An ancient race, now a rare sight in the modern age. Their history remains unknown, with few left to keep it alive.
 
 ### Powers
 
-#### <u>Giant Heritage</u>
+- `Giant Heritage` ::
 Leather armor gives you as much protection as iron armor.
 
-#### <u>Super-Sized</u>
+- `Super-Sized` ::
 You are twice the size of a regular person.
 
-#### <u>Excessive Power</u>
+- `Excessive Power` ::
 You are unable to use any ranged weapons or shields.
 
-#### <u>Over-Sized Lungs</u>
+- `Over-Sized Lungs` ::
 You have much more oxygen than a human.
 
-#### <u>Huge Heart</u>
+- `Huge Heart` ::
 You have much more health than a human.
 
-#### <u>Massive Stomach</u>
+- `Massive Stomach` ::
 Your hunger drains faster.
 
-#### <u>Long Limbs</u>
+- `Long Limbs` ::
 You jump higher, have  more reach, projectiles go twice as far, and you do not slip on ice.
 
-#### <u>Piggyback</u>
+- `Piggyback` ::
 Other players can ride on top of you, you can pick up mobs, and you can throw your passenger.
 
-#### <u>Cumbersome</u>
+- `Cumbersome` ::
 You are unaffected by Levitation but are incapable of using an elytra.
 
-#### <u>Colossal Slam</u>
+- `Colossal Slam` ::
 You can slam into the ground, creating a small explosion and throwing off passengers.
 
-#### <u>Gigantic Bed</u>
+- `Gigantic Bed` ::
 You need to put four beds together to sleep.
 
-#### <u>Unwieldy Arms</u>
+- `Unwieldy Arms` ::
 You attack slower than most.
 
-#### <u>Arachnophobia</u>
+- `Arachnophobia` ::
 You take much more damage from arthropods.
 
-#### <u>Gargantuan Strength</u>
+- `Gargantuan Strength` ::
 You deal more melee damage and more knockback.
 
-#### <u>Extremely Sturdy</u>
+- `Extremely Sturdy` ::
 You take less fall damage and less knockback and mine faster.
 
-#### <u>Heavy</u>
+- `Heavy` ::
 You fall faster than normal, cannot float in water, and cannot ride any animals or vehicles.
 
 ***
