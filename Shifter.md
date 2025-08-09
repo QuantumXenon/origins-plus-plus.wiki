@@ -1,5 +1,3 @@
-Impact: ◉◉◉
-
 _You were just a normal human but you stole the powers from the original 9 origins, now you can switch between weaker forms of the original 9._
 
 
@@ -92,4 +90,4 @@ _You were just a normal human but you stole the powers from the original 9 origi
 * Shulker Like: You are pink, have 7 hearts, are 1 block tall and are slightly wider.
 
 ***
-_This origin was made by Rezbow#6227_
+_This origin was made by Rezbow#6227._
