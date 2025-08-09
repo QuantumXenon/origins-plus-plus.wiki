@@ -1,6 +1,4 @@
 ## Voidling
-Impact: ◉◉◉
-
 _A creature of the Void, born from the abyss and brought into the physical realm. (Evolve with 'Caves & Cliffs')_
 
 **Powers:**
@@ -13,8 +11,6 @@ _A creature of the Void, born from the abyss and brought into the physical realm
 ***
 
 ## Voidborne
-Impact: ◉◉◉
-
 _You are a descendant of the void. You have received the gift of flight, and the ability to escape the void. But don't stray too far from home. (Evolve with 'Free the End')_
 
 **Powers:**
@@ -31,8 +27,6 @@ _You are a descendant of the void. You have received the gift of flight, and the
 ***
 
 ## Supreme Voidborne
-Impact: ◉◉◉
-
 _You have slain The Beast, and have grown stronger, learning to shape the void._
 
 **Powers:**
@@ -49,4 +43,4 @@ _You have slain The Beast, and have grown stronger, learning to shape the void._
 - Winged Limits: You struggle to stay afloat when your health or hunger is too low, or when you're wearing heavy armor. Flying boosts will exhaust you more and propel you less when wearing heavy armor.
 
 ***
-_This origin was made by Overgrown#5799_
+_This origin was made by Overgrown#5799._
