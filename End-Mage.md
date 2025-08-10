@@ -24,4 +24,4 @@ You can teleport wherever you want (within 50 blocks).
 [Primary + Shift] You can teleport targeted players/mobs/items to you (within 50 blocks).
 
 ***
-_This origin was made by Amaranth_Red#1669._
+_This origin was originally made by Amaranth_Red#1669._
