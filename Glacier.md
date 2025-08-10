@@ -60,4 +60,4 @@ Your body emits snowflakes.
 When on snow and ice, you are able to run extremely fast.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
