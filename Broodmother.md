@@ -54,4 +54,4 @@ You can summon friendly cave spiders.
 Launch a web in the direction you are facing. Deals damage if it lands on the same block as an entity. (You cannot wear boots and must be on the ground for it to work).
 
 ***
-_This origin was originally made by Overgrown#5799._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)_
