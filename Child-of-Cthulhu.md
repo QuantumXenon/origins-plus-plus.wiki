@@ -30,4 +30,4 @@ You are granted with permanent Water Breathing.
 You have perfect underwater vision.
 
 ***
-_This origin was originally made by Overgrown#5799._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
