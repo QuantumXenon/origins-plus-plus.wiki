@@ -21,4 +21,4 @@ Being hit so many times has significantly weakened you, so you deal less damage.
 You are protected by a strange magical aura. When hit, the attacker will get damaged by one heart; this cannot be blocked by any type of armor or shield. You are also immune to thorns-based damage.
 
 ***
-_This origin was originally made by Beacon#4672._
+_This origin was originally made by beacontheeldritch (formerly Beacon#4672)._
