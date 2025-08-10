@@ -21,4 +21,4 @@ Your skin blends in with the sand.
 You can phase through sandy blocks.
 
 ***
-_This origin was made by LordEnder_Kitty#1078._
+_This origin was originally made by LordEnder_Kitty#1078._
