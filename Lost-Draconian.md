@@ -36,4 +36,4 @@ Due to your small nature, your health is slightly reduced.
 As a member of the draconian army, you were blessed with your own sword and shield, which were personalized for yourself; however, due to their age, they are now quite fragile.
 
 ***
-_This origin was made by Ghost Lights#5558._
+_This origin was originally made by Ghost Lights#5558._
