@@ -36,4 +36,4 @@ You can shoot a beam of condensed universal energy.
 Regeneration works differently for your kind.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
