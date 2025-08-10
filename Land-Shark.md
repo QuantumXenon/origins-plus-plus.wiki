@@ -21,4 +21,4 @@ You deal extra attack damage.
 You get Dolphins Grace while submerged in water.
 
 ***
-_This origin was made by BlueBen8#8888._
+_This origin was originally made by BlueBen8#8888._
