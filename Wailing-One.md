@@ -36,4 +36,4 @@ Applies Wither to anyone you hit.
 Sing your Death Knell to damage and wither all who stand in front of you!
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799) ._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
