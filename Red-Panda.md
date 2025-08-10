@@ -27,4 +27,4 @@ You spend most of your waking hours at night, allowing you to see better in the 
 Your claws and agility allow you to scale and climb blocks.
 
 ***
-_This origin was made by blips#0569._
+_This origin was originally made by blips#0569._
