@@ -24,4 +24,4 @@ Being a miserable tiny insect means you only have four hearts of health.
 You do not need much food to keep going.
 
 ***
-_This origin was originally made by agent#8449._
+_This origin was originally made by logosoperandi (formerly agent#8449)._
