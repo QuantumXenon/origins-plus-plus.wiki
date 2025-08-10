@@ -15,4 +15,4 @@ You have night vision, allowing you to see in the dark.
 Your body is a weapon, allowing you to do more damage to enemies.
 
 ***
-_This origin was originally made by Tetromine#2313._
+_This origin was originally made by tetromine (formerly Tetromine#2313)._
