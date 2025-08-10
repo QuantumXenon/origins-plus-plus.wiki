@@ -27,4 +27,4 @@ Your small stature allows you to move quicker.
 You are very small, so water slows you down.
 
 ***
-_This origin was originally made by Rachelle#6666._
+_This origin was originally made by notrachelle (formerly Rachelle#6666)._
