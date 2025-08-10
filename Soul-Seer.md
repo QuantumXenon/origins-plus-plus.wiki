@@ -36,4 +36,4 @@ Due to your soul-like body, you can teleport to any entity you can see.
 As a soul-like being, you are weak to the physical world. Your health is half of what those with flesh have.
 
 ***
-_This origin was originally made by Jackspyro123#4541._
+_This origin was originally made by jackspyro123 (formerly Jackspyro123#4541)._
