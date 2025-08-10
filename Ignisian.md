@@ -48,4 +48,4 @@ The retribution has weakened you greatly. Explosions, magic, and lightning bolts
 Your sluggish arms slow down your break and attack speed.
 
 ***
-_This origin was made by !OHYtheAwesome#9282._
+_This origin was originally made by !OHYtheAwesome#9282._
