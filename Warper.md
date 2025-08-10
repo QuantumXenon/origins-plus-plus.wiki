@@ -30,4 +30,4 @@ You come from and belong to the End.
 You have much less health than a human.
 
 ***
-_This origin was made by Devmon#7314._
+_This origin was originally made by Devmon#7314._
