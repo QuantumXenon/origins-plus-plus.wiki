@@ -24,4 +24,4 @@ Close proximity to farmland makes you feel at home and gives you Regeneration.
 You can summon a random passive or neutral mob.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
