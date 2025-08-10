@@ -21,4 +21,4 @@ Armor weighs you down; at most, you can only wear a mix of iron and chainmail.
 When nearby a soul lantern, you get Mining Fatigue.
 
 ***
-_This origin was originally made by devilkitten (formerly DevilKitten#2279)._
+_This origin was made by devilkitten (formerly DevilKitten#2279)._

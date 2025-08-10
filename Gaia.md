@@ -33,4 +33,4 @@ You are naturally smaller in size, being the size of a lovely rose.
 You have thorns all over your body, and the ones on your fists are designed to have a weak poison. This effect only triggers when punching with no items in hand.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._

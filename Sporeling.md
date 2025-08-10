@@ -63,4 +63,4 @@ Blast more spores into your cap to launch you higher upwards.
 You are faster in the air.
 
 ***
-_This origin was originally made by letterh. (formerly h. 🍄#6125)._
+_This origin was made by letterh. (formerly h. 🍄#6125)._

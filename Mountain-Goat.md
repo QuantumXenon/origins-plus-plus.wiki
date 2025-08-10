@@ -15,4 +15,4 @@ It is easier to live in colder biomes with your thick wool coat, making you fast
 You have more health than a human.
 
 ***
-_This origin was originally made by sneakyturtle\_\_ (formerly SneakyTurtle#0961)._
+_This origin was made by sneakyturtle\_\_ (formerly SneakyTurtle#0961)._

@@ -33,4 +33,4 @@ The higher your fury is, the more damage you deal with attacks.
 In the world you came from, you never earned EXP from killing mobs. You gain coins instead; after you gain enough coins, you can get an emerald.
 
 ***
-_This origin was originally made by morning.walking (formerly somnia ✦#3934)._
+_This origin was made by morning.walking (formerly somnia ✦#3934)._

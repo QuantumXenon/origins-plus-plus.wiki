@@ -30,4 +30,4 @@ Due to the way your lungs are formed, you can hold your breath underwater perman
 Dolphins can see underwater due to the way their eyes were made.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._

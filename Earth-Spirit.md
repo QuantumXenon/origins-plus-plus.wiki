@@ -30,4 +30,4 @@ Being rock-like, you become one with the rocks. You gain Strength, Resistance, a
 [Load Toolbar Activator] Leave your rock body and become spiritual.
 
 ***
-_This origin was originally made by FirTool#0089._
+_This origin was made by FirTool#0089._

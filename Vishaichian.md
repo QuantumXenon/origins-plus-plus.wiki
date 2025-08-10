@@ -33,4 +33,4 @@ You jump higher.
 You are a skilled warrior, and therefore you deal extra melee attack damage.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._

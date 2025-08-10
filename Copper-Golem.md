@@ -21,4 +21,4 @@ You are naturally half a block tall.
 You have a small permanent damage boost.
 
 ***
-_This origin was originally made by DOgDemO#3383._
+_This origin was made by DOgDemO#3383._

@@ -18,4 +18,4 @@ Being a ghost, you can phase through most blocks when you are in the Nether (thi
 You are slightly taller than the average player.
 
 ***
-_This origin was originally made by sneakyturtle\_\_ (formerly SneakyTurtle#0961)._
+_This origin was made by sneakyturtle\_\_ (formerly SneakyTurtle#0961)._

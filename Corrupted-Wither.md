@@ -15,4 +15,4 @@ You can cause any nearby projectiles to warp and slow down, allowing you to dodg
 You are a Wither Skeleton and thus deal an extra heart of damage with any type of sword.
 
 ***
-_This origin was originally made by badaxe2669 (formerly Badaxe#2669)._
+_This origin was made by badaxe2669 (formerly Badaxe#2669)._

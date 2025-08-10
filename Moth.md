@@ -24,4 +24,4 @@ Your eyes are only used to darkness and low light; the sun is too much for you t
 You are smaller than usual.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._

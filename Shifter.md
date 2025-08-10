@@ -81,4 +81,4 @@ You were just a normal human but you stole the powers from the original 9 origin
 * `Shulker Like` :: You are pink, have 7 hearts, are 1 block tall and are slightly wider.
 
 ***
-_This origin was originally made by rezbow8 (formerly Rezbow#6227)._
+_This origin was made by rezbow8 (formerly Rezbow#6227)._

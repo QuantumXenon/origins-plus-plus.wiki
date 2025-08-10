@@ -39,4 +39,4 @@ You are Translucent due to you being a demon.
 You can launch yourself due to your forced conditioning in Hell, forming a withering dust cloud as you launch.
 
 ***
-_This origin was originally made by sandwichsnail (formerly 🎷Snail🎷#6132)._
+_This origin was made by sandwichsnail (formerly 🎷Snail🎷#6132)._

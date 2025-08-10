@@ -30,4 +30,4 @@ You can store items in a chest-like compartment. These items do not drop on deat
 You do not require air to survive, allowing you to survive underwater indefinitely.
 
 ***
-_This origin was originally made by DOgDemO#3383._
+_This origin was made by DOgDemO#3383._

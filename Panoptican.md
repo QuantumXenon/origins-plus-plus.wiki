@@ -21,4 +21,4 @@ Aim at an entity to strike it with a sudden crippling terror, afflicting Wither.
 You can toggle seeing entities through blocks.
 
 ***
-_This origin was originally made by logosoperandi (formerly agent#8449)._
+_This origin was made by logosoperandi (formerly agent#8449)._

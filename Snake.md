@@ -15,4 +15,4 @@ You can intimidate your enemies by hissing.
 [Shift + Jump] Sneks can lunge onto prey.
 
 ***
-_This origin was originally made by Palindrome#5286._
+_This origin was made by Palindrome#5286._

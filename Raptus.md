@@ -21,4 +21,4 @@ As a descendant of the velociraptor, you are slightly smaller than the average h
 Because your body is smaller, you are more fragile.
 
 ***
-_This origin was originally made by bogdanasaurus (formerly Bogdanasaurus#5637)._
+_This origin was made by bogdanasaurus (formerly Bogdanasaurus#5637)._

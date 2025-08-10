@@ -18,4 +18,4 @@ When exposed to moonlight, you can see clearly at night.
 Being reduced to under half your health will send you into a rage, increasing your knockback resistance, speed, and toughness.
 
 ***
-_This origin was originally made by Luna Bold (PMC)._
+_This origin was made by Luna Bold (PMC)._

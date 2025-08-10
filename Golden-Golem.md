@@ -24,4 +24,4 @@ You naturally move slower.
 You sink in water. You will also move slower; however, you will not drown.
 
 ***
-_This origin was originally made by DOgDemO#3383._
+_This origin was made by DOgDemO#3383._

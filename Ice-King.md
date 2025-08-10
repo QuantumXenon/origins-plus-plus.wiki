@@ -33,4 +33,4 @@ When you respawn, your size gets randomly chosen between one and three blocks ta
 Warp to the entity you are looking at. If you miss, then you will warp to the closest entity instead.
 
 ***
-_This origin was originally made by mooseman2929 (formerly E_da_gamer#1541)._
+_This origin was made by mooseman2929 (formerly E_da_gamer#1541)._

@@ -9,4 +9,4 @@ You are immune to the Wither effect thanks to your (part) wither heritage.
 You can shoot a wither skull where you are looking.
 
 ***
-_This origin was originally made by LordEnder_Kitty#1078._
+_This origin was made by LordEnder_Kitty#1078._

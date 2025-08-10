@@ -39,4 +39,4 @@ You have increased saturation from meats thanks to how your body breaks down the
 Your non-solid skin means that you cannot use shields or any ranged weapons.
 
 ***
-_This origin was originally made by gooeygummi (formerly GooeyGummi#0026)._
+_This origin was made by gooeygummi (formerly GooeyGummi#0026)._

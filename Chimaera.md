@@ -27,4 +27,4 @@ Made to adapt, you take in potion effects one level stronger; however, this also
 Eldritch metal cancels out any G-forces on your body, making you immune to fall damage.
 
 ***
-_This origin was originally made by dark_warchief (formerly Dark_Warchief#6251)._
+_This origin was made by dark_warchief (formerly Dark_Warchief#6251)._

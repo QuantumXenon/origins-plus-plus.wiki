@@ -45,4 +45,4 @@ You gain wings that make you immune to fall damage and allow you to glide. Kill 
 [Save Toolbar Activator] Gives Wither effect to players within 5 blocks. Kill [120] mobs to use this ability.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._

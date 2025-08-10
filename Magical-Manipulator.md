@@ -27,4 +27,4 @@ You prefer being able to move around rather than wearing heavy armor. You cannot
 You are not very good with physical weapons, so you have permanent Weakness II when using swords or axes.
 
 ***
-_This origin was originally made by mattethesilliestmanalive (formerly Matt-E🍉🍉🍉#2152)._
+_This origin was made by mattethesilliestmanalive (formerly Matt-E🍉🍉🍉#2152)._

@@ -18,4 +18,4 @@ Because of your powerful metal arms, you can swim through lava with ease.
 Because of your incredibly hot body, your attacks instantly set enemies alight.
 
 ***
-_This origin was originally made by that_vibe_dude#1364._
+_This origin was made by that_vibe_dude#1364._

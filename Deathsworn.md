@@ -48,4 +48,4 @@ Using the power of [5] SOUL Energy and a petrified heart in your hand, summon it
 When at least two minions are nearby, they will sacrifice themselves to protect you from a fatal hit, dying to do so.
 
 ***
-_This origin was originally made by morning.walking (formerly somnia ✦#3934)._
+_This origin was made by morning.walking (formerly somnia ✦#3934)._

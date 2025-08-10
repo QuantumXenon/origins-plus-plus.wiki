@@ -21,4 +21,4 @@ You can launch yourself due to your strong legs and nature.
 As a special ability, you gain high speed for a short time.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._

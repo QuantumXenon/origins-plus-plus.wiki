@@ -57,4 +57,4 @@ When wet, you start transforming into some kind of puddle, making you slower and
 You receive 175% more XP from all sources. [Right-Click] while holding a book to gain [20] experience points.
 
 ***
-_This origin was originally made by hiimbloc (formerly 🄱🄻🄾🄲#7596)._
+_This origin was made by hiimbloc (formerly 🄱🄻🄾🄲#7596)._

@@ -30,4 +30,4 @@ Craft [9] sugar with nine sweet berries in a crafting table.
 When you have sugar in your offhand, you eat it and get sugar effects.
 
 ***
-_This origin was originally made by nuggetlordi (formerly Nugget#2961)._
+_This origin was made by nuggetlordi (formerly Nugget#2961)._

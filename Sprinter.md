@@ -24,4 +24,4 @@ You can use bows and crossbows to their maximum output, dealing more damage, kno
 [Save Toolbar Activator] If you are holding nothing in your mainhand, you can restore 10 HP.
 
 ***
-_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)._
