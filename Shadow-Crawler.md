@@ -21,4 +21,4 @@ You become a shadow, allowing you to instantly move [15] blocks in front of you.
 You are darker and more transparent than most entities.
 
 ***
-_This origin was originally made by ._.sisyphus._. (formerly DenvarK#0210)._
+_This origin was originally made by .\_.sisyphus.\_. (formerly DenvarK#0210)._
