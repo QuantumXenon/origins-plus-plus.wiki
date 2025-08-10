@@ -30,4 +30,4 @@ You one block tall but can jump and run faster and higher than most.
 Using your demonic powers, you manipulate your ice to bend light around you, going invisible for a short time.
 
 ***
-_This origin was made originally by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
