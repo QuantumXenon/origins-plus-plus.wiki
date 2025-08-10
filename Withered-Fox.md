@@ -39,4 +39,4 @@ You count as an undead mob, so you take increased damage from Smite and some pot
 Your claws are filled with a dangerous disease, so melee damage withers your enemies.
 
 ***
-_This origin was originally made by \_inverted (formerly _Inverted#4614)._
+_This origin was originally made by \_inverted (formerly \_Inverted#4614)._
