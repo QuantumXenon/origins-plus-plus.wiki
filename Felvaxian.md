@@ -15,4 +15,4 @@ Your scavenger nature allows you to find ways to store items and preserve them.
 Your raven-like aura makes your skin dark and black. It also scares away any pets, and villagers will not trade with you.
 
 ***
-_This origin was made by TrizzyTNT#6112._
+_This origin was originally made by TrizzyTNT#6112._
