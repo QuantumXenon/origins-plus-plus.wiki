@@ -12,4 +12,4 @@ Being a being of pure fondness gives you permanent luck and a warming aura.
 You do not need to use fireworks, as you can gain a forwards and upwards boost using your magic.
 
 ***
-_This origin was made by NABUptown#9103._
+_This origin was originally made by NABUptown#9103._
