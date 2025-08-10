@@ -39,4 +39,4 @@ Your scales reflect in the light.
 You can propel yourself forward with your wings to get high speed.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
