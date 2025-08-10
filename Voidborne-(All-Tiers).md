@@ -43,4 +43,4 @@ You have slain The Beast, and have grown stronger, learning to shape the void.
 - `Winged Limits` :: You struggle to stay afloat when your health or hunger is too low, or when you're wearing heavy armor. Flying boosts will exhaust you more and propel you less when wearing heavy armor.
 
 ***
-_This origin was originally made by Overgrown#5799._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
