@@ -24,4 +24,4 @@ Sneak to see all players, even through walls. You also have permanent night visi
 Staring at an entity for a long enough time will kill it. When you begin looking at it, it will be afflicted with Slowness and Weakness. Later on, your stare will inflict Blindness and Nausea. This can be toggled on/off with [Load Toolbar Activator].
 
 ***
-_This origin was originally made by somnia ✦#3934._
+_This origin was originally made by morning.walking (formerly somnia ✦#3934)._
