@@ -51,4 +51,4 @@ You take less fall damage and less knockback and mine faster.
 You fall faster than normal, cannot float in water, and cannot ride any animals or vehicles.
 
 ***
-_This origin was originally made by miniturebob#2679._
+_This origin was originally made by miniturebob (formerly miniturebob#2679)._
