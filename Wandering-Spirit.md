@@ -36,4 +36,4 @@ You can switch between small, normal, and large sizes.
 At night you are afraid of the dark, so you are inflicted with Slowness and Weakness (unless you have Night Vision).
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
