@@ -15,4 +15,4 @@ You feed off the souls of those you kill.
 Shoot wither skulls at your target.
 
 ***
-_This origin was made by TrolLikesPizza#6209._
+_This origin was originally made by TrolLikesPizza#6209._
