@@ -24,4 +24,4 @@ Kinetic damage is absorbed by your gelatinous form and does no harm to you.
 Take a guess.
 
 ***
-_This origin was made by logosoperandi (formerly agent#8449)._
+_This origin was made by logosoperandi (formerly agent#8449)_

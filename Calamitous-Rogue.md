@@ -40,4 +40,4 @@ Ambush strikes make your victim glow for a medium duration for you.
 Your stealth bar refills instantly after scoring a kill.
 
 ***
-_This origin was made by morning.walking (formerly somnia ✦#3934)._
+_This origin was made by morning.walking (formerly somnia ✦#3934)_

@@ -27,4 +27,4 @@ Your base attack damage is much higher than average.
 Your thick skin and weight reduces any received knockback or projectile damage.
 
 ***
-_This origin was made by dansotherclone (formerly Dan's Other Clone#8773)._
+_This origin was made by dansotherclone (formerly Dan's Other Clone#8773)_

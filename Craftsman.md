@@ -21,4 +21,4 @@ However much you train, you are not able to get over your fear of the undead.
 You lived a sheltered life; you never left the village growing up, so you spawn in a village.
 
 ***
-_This origin was made by AshBuny (PMC)._
+_This origin was made by AshBuny (PMC)_

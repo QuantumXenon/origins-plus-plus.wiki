@@ -27,4 +27,4 @@ You are a shadow, so you cannot eat food.
 The sun produces a lot of light, meaning you are weak to it. You gain Slowness and Weakness and start to burn when exposed to its harsh rays.
 
 ***
-_This origin was made by quackmeansquack (formerly QuackMeansQuack#3162)._
+_This origin was made by quackmeansquack (formerly QuackMeansQuack#3162)_

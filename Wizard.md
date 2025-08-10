@@ -51,4 +51,4 @@ Villagers recognize you as a wise wizard, thus lowering their trades.
 You cannot use totems because why should you? You can cheat death by yourself!
 
 ***
-_This origin was made by \_inverted (formerly \_Inverted#4614)._
+_This origin was made by \_inverted (formerly \_Inverted#4614)_

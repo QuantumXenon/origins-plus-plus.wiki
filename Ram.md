@@ -18,4 +18,4 @@ You can only eat flowers, leaves, grass, saplings, wheat, and hay bales for satu
 If you attack someone while sprinting, you ram them, giving you bonus knockback on that attack.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_

@@ -39,4 +39,4 @@ Since you are made of ice, you spawn in a snowy biome.
 You get Water Breathing as you have no nose.
 
 ***
-_This origin was made by arcticbonn (formerly ArcticBonn#0648)._
+_This origin was made by arcticbonn (formerly ArcticBonn#0648)_

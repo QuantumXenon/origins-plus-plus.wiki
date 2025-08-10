@@ -48,4 +48,4 @@ Your natural bulk gives you increased health and armor.
 You can summon a vex to fight for you, but they will die after some time.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_

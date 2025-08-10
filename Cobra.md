@@ -24,4 +24,4 @@ Your scales provide natural protection, giving you a slight armor boost.
 You are naturally stronger because of the heat; you gain Strength during the day and in the Nether.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_

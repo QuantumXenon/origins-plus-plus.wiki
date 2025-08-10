@@ -49,4 +49,4 @@ Fire a ray that reanimates the first painting it hits, turning the entities in t
 Witches are passive to you.
 
 ***
-_This origin was made by morning.walking (formerly somnia ✦#3934)._
+_This origin was made by morning.walking (formerly somnia ✦#3934)_

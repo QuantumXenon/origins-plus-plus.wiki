@@ -30,4 +30,4 @@ Because of your lineage, you have slightly more health.
 You are able to boost with the flames that surround you.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_

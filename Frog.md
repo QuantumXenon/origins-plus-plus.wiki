@@ -15,4 +15,4 @@ Your skin produces a toxin that you can use to poison others.
 You can breathe underwater.
 
 ***
-_This origin was made by goofysullivan (formerly GoofySullivan#9434)._
+_This origin was made by goofysullivan (formerly GoofySullivan#9434)_

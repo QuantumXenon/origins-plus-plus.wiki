@@ -33,4 +33,4 @@ With an amethyst shard and stone bricks, you can create a purpur block.
 Water breaks down your skin, making you get hungry very fast. When there is no hunger to deplete, health will be taken instead.
 
 ***
-_This origin was made by morning.walking (formerly somnia ✦#3934)._
+_This origin was made by morning.walking (formerly somnia ✦#3934)_

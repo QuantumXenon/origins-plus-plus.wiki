@@ -45,4 +45,4 @@ The density of water restricts your movements. You swim three times slower.
 The cold weakens your protection against the curse. The decay by the curse deals damage to you.
 
 ***
-_This origin was made by ohytheawesome (formerly !OHYtheAwesome#9282)._
+_This origin was made by ohytheawesome (formerly !OHYtheAwesome#9282)_

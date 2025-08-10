@@ -18,4 +18,4 @@ You can pass through blocks (but it is too unstable to phase for long).
 When you take damage from anything (other than water), you randomly teleport nearby.
 
 ***
-_This origin was made by quackmeansquack (formerly QuackMeansQuack#3162)._
+_This origin was made by quackmeansquack (formerly QuackMeansQuack#3162)_

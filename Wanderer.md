@@ -21,4 +21,4 @@ During the night you become faster but also weaker. Weakness can be combated by 
 You are merchant; prices go down when you are around.
 
 ***
-_This origin was made by AshBuny (PMC)._
+_This origin was made by AshBuny (PMC)_

@@ -38,4 +38,4 @@ You have mastered the art of illusion and have unlocked your true potential
 - `Pillager Hate` :: Because you are a pillager, villagers won't trade with you
 
 ***
-_This origin was made by alloguy (formerly allo#9733)._
+_This origin was made by alloguy (formerly allo#9733)_

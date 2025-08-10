@@ -24,4 +24,4 @@ You are used to being under taller roofs, so when you are right under a block, y
 Because your arms are weak, you cannot really wear netherite armor and so are afflicted with Slowness II when wearing it.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_

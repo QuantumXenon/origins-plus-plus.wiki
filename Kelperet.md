@@ -36,4 +36,4 @@ You are thinner than others, making you able to fit in tight spaces.
 [Load Toolbar Activator] With your core being a heart of the sea, you permanently have the effects of a conduit when in water.
 
 ***
-_This origin was made by prismaticpinky (formerly The Pinky#5282)._
+_This origin was made by prismaticpinky (formerly The Pinky#5282)_

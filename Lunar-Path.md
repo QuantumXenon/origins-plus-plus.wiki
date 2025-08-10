@@ -36,4 +36,4 @@ Your skin is fragile when it comes to daylight, causing you to burn when under i
 You take double damage from all mobs.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_

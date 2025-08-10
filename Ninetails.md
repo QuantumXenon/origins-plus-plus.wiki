@@ -12,4 +12,4 @@ You can store up to [9] items in your mouth that you keep upon death.
 [Save Toolbar Activator] You are able to shoot fireballs.
 
 ***
-_This origin was made by quackmeansquack (formerly QuackMeansQuack#3162)._
+_This origin was made by quackmeansquack (formerly QuackMeansQuack#3162)_

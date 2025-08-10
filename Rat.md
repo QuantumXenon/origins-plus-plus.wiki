@@ -30,4 +30,4 @@ Immune to poison effects caused by food.
 You can use your inherent rat abilities to deliver a powerful bite.
 
 ***
-_This origin was made by 0vergrown (formerly Overgrown#5799)._
+_This origin was made by 0vergrown (formerly Overgrown#5799)_
