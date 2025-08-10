@@ -30,4 +30,4 @@ You have a mana bar that can be used to cast spells. If you run out of mana, you
 You have permanent Slowness.
 
 ***
-_This origin was originally made by Amaranth_Red#1669._
+_This origin was originally made by amaranth_red (formerly Amaranth_Red#1669)._
