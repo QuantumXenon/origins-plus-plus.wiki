@@ -42,4 +42,4 @@ You move a little faster than most
 You cannot use shields or ranged weapons.
 
 ***
-_This origin was made by Dimsunset#7190._
+_This origin was originally made by Dimsunset#7190._
