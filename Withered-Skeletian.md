@@ -24,4 +24,4 @@ You are naturally taller than humans.
 Inflicts Wither on your opponent for a short period of time after hitting them.
 
 ***
-_This origin was originally made by Overgrown#5799._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
