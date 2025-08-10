@@ -18,4 +18,4 @@ You have a special connection with this object, allowing you to see entities thr
 You do not require air to survive, allowing you to survive underwater indefinitely.
 
 ***
-_This origin was made by Steboot#5199._
+_This origin was originally made by Steboot#5199._
