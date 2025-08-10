@@ -33,4 +33,4 @@ Small birb has fewer hearts.
 [Save Toolbar Activator] Birbs love to repeat what other things near them say, and now with that ability, they can find where the sound is coming from to know where things are nearby!
 
 ***
-_This origin was originally made by [Author Missing]._
+_This origin was originally made by bogdanasaurus (formerly Bogdanasaurus#5637)._
