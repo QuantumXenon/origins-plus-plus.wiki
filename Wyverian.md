@@ -27,4 +27,4 @@ Your wings get heavier when they are wet, causing you to be afflicted with Slown
 You can use your large wings to flap!
 
 ***
-_This origin was originally made by Quetzalcoatll_#1191._
+_This origin was originally made by quetzalcoatll\_ (formerly Quetzalcoatll\_#1191)._
