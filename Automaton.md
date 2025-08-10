@@ -24,4 +24,4 @@ You do not need to eat, and you cannot heal naturally either.
 Be warned! This uses a lot of steam!
 
 ***
-_This origin was originally made by Sealey#0001._
+_This origin was originally made by poivle (formerly Sealey#0001)._
