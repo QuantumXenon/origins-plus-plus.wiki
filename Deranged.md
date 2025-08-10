@@ -36,4 +36,4 @@ You have learnt to convince and persuade many people over the years. Now, you ca
 When your derangement bar is lesser than or equal to [25], it will put you in a tranquil state. While tranquil, you are as fit as a fiddle. Being tranquil gives you Speed II and Jump Boost.
 
 ***
-_This origin was made by Stan#9651._
+_This origin was originally made by Stan#9651._
