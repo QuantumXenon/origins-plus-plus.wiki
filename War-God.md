@@ -33,4 +33,4 @@ Swords feel natural—you are very skilled with bladed weaponry, so deal more da
 Adrenaline rushes through your veins when the thought of a good battle comes to mind, causing you to deal more damage.
 
 ***
-_This origin was originally made by Overgrown#5799._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
