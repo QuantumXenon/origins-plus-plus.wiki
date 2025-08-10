@@ -27,4 +27,4 @@ You can pass through blocks (but it is too unstable to phase for long).
 You can only eat raw food.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
