@@ -21,4 +21,4 @@ You never learnt how to swim.
 You wield a magic sword forged to destroy evil.
 
 ***
-_This origin was originally made by GoofySullivan#9434._
+_This origin was originally made by goofysullivan (formerly GoofySullivan#9434)._
