@@ -15,4 +15,4 @@ You take additional fire damage.
 Drink honey bottles or use [Primary] with a honey block in your offhand to increase your sugar level. As you get more sugary, you increase in size, health, and attack damage, but get slower.
 
 ***
-_This origin was made by Purple_LT#0011._
+_This origin was originally made by Purple_LT#0011._
