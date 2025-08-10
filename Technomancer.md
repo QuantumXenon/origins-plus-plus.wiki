@@ -32,4 +32,4 @@ As a Technomancer, your power to perform spells comes from natural energy source
 Learning Technomancy is a craft of patience and sacrifice. No longer in your prime, your body worn by time, you move slower and have fewer hearts than most.
 
 ***
-_This origin was originally made by Overgrown#5799._
+_This origin was originally made by 0vergrown (formerly Overgrown#5799)._
