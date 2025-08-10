@@ -30,4 +30,4 @@ When hit, you have a chance of dropping bones.
 Any items imbued with a curse can seal you inside the weapon when you are hit and kill you.
 
 ***
-_This origin was made by Devmon#7314._
+_This origin was originally made by Devmon#7314._
