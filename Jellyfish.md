@@ -21,4 +21,4 @@ Your touch paralyzes and poisons upon contact.
 You can see perfectly underwater.
 
 ***
-_This origin was made by Overgrown#5799._
+_This origin was originally made by Overgrown#5799._
