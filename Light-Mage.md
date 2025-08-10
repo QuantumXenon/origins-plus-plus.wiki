@@ -36,4 +36,4 @@ You cannot use ranged weapons.
 You have a mana bar—if you run out of mana, you die.
 
 ***
-_This origin was made by Amaranth_Red#1669._
+_This origin was originally made by Amaranth_Red#1669._
